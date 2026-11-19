@@ -23,6 +23,15 @@ featured:
   Genrich: Peak caller with replicate handling and an ATAC mode
   TFBSFootprinter: Multi-evidence TFBS scoring combining conservation, CAGE, eQTL and chromatin data
 corrections:
+  scenic:
+    homepage: https://github.com/aertslab/SCENIC
+    note: url reviewed 2026-11-19; bio.tools pointed at the GENIE3 package
+  macs:
+    homepage: https://github.com/macs3-project/MACS
+    note: url reviewed 2026-11-19; liulab.dfci.harvard.edu no longer resolves
+  tcgabiolinksgui:
+    homepage: https://bioconductor.org/packages/TCGAbiolinksGUI
+    note: url reviewed 2026-11-19; bio.tools pointed at the parent TCGAbiolinks package
   fimo:
     note: bio.tools annotates FIMO with "Genotyping"; it is a motif scanner
     categories:
@@ -698,6 +707,13 @@ publications:
   rtnsurvival: doi:10.1093/bioinformatics/btz229
   gothic: doi:10.1371/journal.pone.0174744
   tigre: doi:10.1093/bioinformatics/btr057
+  # SCENIC, AUCell, GENIE3 and RcisTarget all record the SCENIC paper, so the
+  # shared-paper guard blanked SCENIC's own 7,101. AUCell and RcisTarget were
+  # introduced in that paper and stay blank; GENIE3 has its own 2010 paper.
+  scenic: doi:10.1038/nmeth.4463
+  genie3: doi:10.1371/journal.pone.0012776
+  # bio.tools records the parent TCGAbiolinks paper (4,631); this is the GUI's own.
+  tcgabiolinksgui: doi:10.12688/f1000research.14197.1
   chippeakanno: doi:10.1186/1471-2105-11-237
   diffbind: doi:10.1038/nature10730
   bindsc: doi:10.1186/s13059-022-02679-x

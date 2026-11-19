@@ -120,6 +120,8 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 
 *Predicting transcription-factor binding sites, including sequence-based ML models.*
 
+- **[SCENIC](https://github.com/aertslab/SCENIC)**: Single-cell regulatory network inference; regulons rather than raw correlations
+  <sub>[bio.tools](https://bio.tools/scenic) · [paper](https://doi.org/10.1038/nmeth.4463) · `7,101 cites`</sub>
 - **[JASPAR](http://jaspar.genereg.net/)**: The default open motif database; six taxonomic groups, versioned releases
   <sub>[code](https://github.com/asntech/pyjaspar) · [bio.tools](https://bio.tools/jaspar) · [paper](https://pubmed.ncbi.nlm.nih.gov/34850907/) · `38 stars | 2,171 cites, 11,177 across 9 papers`</sub>
 - **[Enformer](https://github.com/google-deepmind/deepmind-research/tree/master/enformer)**: Long-range sequence-to-expression model; a common baseline for regulatory prediction
@@ -136,8 +138,6 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
   <sub>[bio.tools](https://bio.tools/rsat) · [paper](https://pubmed.ncbi.nlm.nih.gov/10641039/) · `180 cites`</sub>
 - **[UniBind](https://unibind.uio.no/)**: TFBS predictions restricted to ChIP-seq-supported, high-confidence sites
   <sub>[code](https://github.com/UniBind/UniBind) · [bio.tools](https://bio.tools/unibind) · [paper](https://doi.org/10.1186/s12864-021-07760-6) · `117 cites`</sub>
-- **[SCENIC](https://bioconductor.org/packages/GENIE3)**: Single-cell regulatory network inference; regulons rather than raw correlations
-  <sub>[bio.tools](https://bio.tools/scenic) · [paper](https://doi.org/10.1038/nmeth.4463)</sub>
 
 <sub>[+ 713 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=tfbs-prediction)</sub>
 
@@ -213,10 +213,10 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 
 *Inferring and analysing TF-target networks and regulons.*
 
+- **[SCENIC](https://github.com/aertslab/SCENIC)**: Single-cell regulatory network inference; regulons rather than raw correlations
+  <sub>[bio.tools](https://bio.tools/scenic) · [paper](https://doi.org/10.1038/nmeth.4463) · `7,101 cites`</sub>
 - **[pySCENIC](https://github.com/aertslab/pySCENIC)**: Fast implementation of SCENIC
   <sub>[code](https://github.com/aertslab/pySCENIC) · [paper](https://doi.org/10.1038/s41596-020-0336-2) · `628 stars | 1,579 cites`</sub>
-- **[SCENIC](https://bioconductor.org/packages/GENIE3)**: Single-cell regulatory network inference; regulons rather than raw correlations
-  <sub>[bio.tools](https://bio.tools/scenic) · [paper](https://doi.org/10.1038/nmeth.4463)</sub>
 
 <sub>[+ 535 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=grn-inference)</sub>
 
@@ -321,7 +321,7 @@ Two design decisions are worth stating, because they are where most tool tables 
 - **1605 (52%) have a resolvable source repository.** bio.tools rarely records one directly, so repositories are also recovered from Bioconductor, CRAN and PyPI metadata, from bioconda recipes and from links on the tool's own homepage. Every candidate is validated against the tool's description before it is used: matching on name alone resolves MEME to a meme generator and MEDUSA to a genome scaffolder that merely shares the name. Near-misses are listed in [`docs/repo-review.md`](docs/repo-review.md) rather than applied. Publication links get the same treatment in [`docs/link-check.md`](docs/link-check.md), which records every preprint upgraded to its published version and every DOI that does not resolve.
 
 **If you maintain a tool listed here and its link is wrong, please say so.** Of the 1605 links shown, 1242 are recorded upstream, 255 are hand-verified and 108 are *inferred* from a homepage or a GitHub search. Inferred links are marked with a dotted underline on the [catalog site](https://thirtysix.github.io/awesome-regulatory-genomics/) and carry a one-click report button; there are [issue templates](.github/ISSUE_TEMPLATE) for a wrong repository and for a wrong category, description or scope decision. Correcting the entry at [bio.tools](https://bio.tools) instead fixes it here on the next refresh, and for every other consumer of that registry.
-- **1954 (63%) have a website of their own**, meaning a project page, web server or database front end that is not just their source repository. The rest live on a code host alone. The catalog site shows this as a sortable *Site* column, so "web-only resource" and "code, no documentation site" are both answerable questions.
+- **1952 (63%) have a website of their own**, meaning a project page, web server or database front end that is not just their source repository. The rest live on a code host alone. The catalog site shows this as a sortable *Site* column, so "web-only resource" and "code, no documentation site" are both answerable questions.
 - **587 can be installed from a package registry** (Bioconductor, CRAN, PyPI, conda or Docker), shown as a sortable *Install* column. "Can I install this today?" is a more useful maintenance signal than a star count, and it is not a question bio.tools answers. A package is only linked when its description agrees with the tool's, never on a matching name: bioconda's `medusa` is a genome scaffolder, and this catalog's MEDUSA is a motif model.
 - **143 links are known to be dead** and are struck through on the catalog site rather than quietly left to disappoint. Every homepage is checked (`make check-links`), which matters because nearly half this catalog has no repository, only a homepage, and academic URLs rot. Only a 404 or 410 counts: a timeout is as often a slow institutional host as a departed one, and 429 means the server is up and busy. The full grading is in [`docs/homepage-check.md`](docs/homepage-check.md).
 - **2002 have a publication year**, recovered from OpenAlex where the registry did not record one.

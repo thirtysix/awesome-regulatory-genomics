@@ -804,6 +804,10 @@ def main() -> None:
             # Signac pointed at its Nature Methods paper while still reporting
             # the bioRxiv preprint's 164 rather than 1,889.
             row["citations"] = cites.get(cache_key(pub_overrides[key]))
+            # The note goes with the count too: an override that fills one must not
+            # leave "primary publication shared by N tools" beside it (SCENIC).
+            if row["citations"] is not None:
+                row["citation_note"] = ""
         if key in verified_pubs:
             note = apply_verified_publications(row, verified_pubs[key], cites)
             if note:
