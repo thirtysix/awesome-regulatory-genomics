@@ -1,10 +1,10 @@
 # Coverage audit
 
-Generated 2026-08-29 by `make audit`, against [`curation/benchmark.yaml`](../curation/benchmark.yaml).
+Generated 2026-11-19 by `make audit`, against [`curation/benchmark.yaml`](../curation/benchmark.yaml).
 
 The benchmark is a hand-written list of resources the field treats as standard. It is not a ranking and not exhaustive. It exists so that "did the pipeline find the obvious things?" is a measurement rather than an impression.
 
-**171 of 221 benchmark tools present (77%).** Catalog size: 2184 tools.
+**179 of 221 benchmark tools present (81%).** Catalog size: 3115 tools.
 
 ## Misses
 
@@ -14,7 +14,7 @@ Each of these is a bug, and the diagnosis says which kind. *Never harvested* mea
 | --- | --- | --- |
 | motif comparison and visualisation | Tomtom | absent from bio.tools; add to `seeds.yaml` |
 | motif comparison and visualisation | MoSBAT | absent from bio.tools; add to `seeds.yaml` |
-| motif comparison and visualisation | universalmotif | absent from bio.tools; add to `seeds.yaml` |
+| motif comparison and visualisation | universalmotif | a bio.tools record is *named* `bioconductor-universalmotif` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
 | nucleosome and chromatin state | iNPS | a bio.tools record is *named* `inps` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
 | nucleosome and chromatin state | NucTools | absent from bio.tools; add to `seeds.yaml` |
 | single-cell regulatory genomics | MAESTRO | a bio.tools record is *named* `maestro` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
@@ -36,28 +36,20 @@ Each of these is a bug, and the diagnosis says which kind. *Never harvested* mea
 | harder gene regulatory networks | FigR | absent from bio.tools; add to `seeds.yaml` |
 | harder regulatory variants | deltaSVM | absent from bio.tools; add to `seeds.yaml` |
 | harder peak annotation | PAVIS | absent from bio.tools; add to `seeds.yaml` |
-| DNA methylation | DSS | a bio.tools record is *named* `dss` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
-| DNA methylation | MOABS | absent from bio.tools; add to `seeds.yaml` |
-| DNA methylation | metilene | absent from bio.tools; add to `seeds.yaml` |
 | DNA methylation | minfi | a bio.tools record is *named* `minfi` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
-| DNA methylation | ChAMP | harvested as `champ` but not selected; check `select_domain.py` |
 | DNA methylation | methylpy | absent from bio.tools; add to `seeds.yaml` |
-| 3D genome and chromatin interactions | Juicer | a bio.tools record is *named* `juicer` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
 | 3D genome and chromatin interactions | HiC-Pro | a bio.tools record is *named* `hic-pro` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
 | 3D genome and chromatin interactions | cooler | absent from bio.tools; add to `seeds.yaml` |
 | 3D genome and chromatin interactions | TADbit | harvested as `tadbit`, then rejected (no-match); selection rule too strict |
 | 3D genome and chromatin interactions | HiCCUPS | absent from bio.tools; add to `seeds.yaml` |
 | 3D genome and chromatin interactions | Arrowhead | absent from bio.tools; add to `seeds.yaml` |
-| 3D genome and chromatin interactions | HiCRep | a bio.tools record is *named* `hicrep` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
 | 3D genome and chromatin interactions | CHESS | absent from bio.tools; add to `seeds.yaml` |
 | histone modifications | ROSE | absent from bio.tools; add to `seeds.yaml` |
 | histone modifications | epilogos | absent from bio.tools; add to `seeds.yaml` |
-| histone modifications | chromswitch | a bio.tools record is *named* `chromswitch` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
 | histone modifications | EpiCSeq | absent from bio.tools; add to `seeds.yaml` |
 | reporter assays | mpralm | absent from bio.tools; add to `seeds.yaml` |
 | reporter assays | MPRAflow | absent from bio.tools; add to `seeds.yaml` |
 | reporter assays | CRADLE | absent from bio.tools; add to `seeds.yaml` |
-| molecular QTL | Matrix eQTL | a bio.tools record is *named* `matrix_eqtl` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
 | molecular QTL | FastQTL | absent from bio.tools; add to `seeds.yaml` |
 | molecular QTL | tensorQTL | absent from bio.tools; add to `seeds.yaml` |
 | molecular QTL | mashr | absent from bio.tools; add to `seeds.yaml` |
@@ -96,7 +88,7 @@ Each of these is a bug, and the diagnosis says which kind. *Never harvested* mea
 | TFBSTools | ✅ | TFBSTools | bio.tools |
 | motifmatchr | ✅ | motifmatchr | curated seed |
 | PWMEnrich | ✅ | PWMEnrich | bio.tools |
-| monaLisa | ✅ | monaLisa | curated seed |
+| monaLisa | ✅ | monaLisa | bio.tools |
 
 ### motif and TF databases: 15/15
 
@@ -207,7 +199,7 @@ Each of these is a bug, and the diagnosis says which kind. *Never harvested* mea
 | STAMP | ✅ | STAMP | bio.tools |
 | MoSBAT | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
 | matrix-clustering | ✅ | matrix-clustering | bio.tools |
-| universalmotif | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
+| universalmotif | ❌ |  | a bio.tools record is *named* `bioconductor-universalmotif` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
 | ggseqlogo | ✅ | ggseqlogo | bio.tools |
 | Logolas | ✅ | Logolas | bio.tools |
 | seqLogo | ✅ | seqLogo | bio.tools |
@@ -222,7 +214,7 @@ Each of these is a bug, and the diagnosis says which kind. *Never harvested* mea
 | DANPOS | ✅ | DANPOS | bio.tools |
 | iNPS | ❌ |  | a bio.tools record is *named* `inps` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
 | NucTools | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
-| nucleR | ✅ | nucleR | curated seed |
+| nucleR | ✅ | nucleR | bio.tools |
 | NuPoP | ✅ | NuPoP | bio.tools |
 
 ### single-cell regulatory genomics: 9/10
@@ -235,7 +227,7 @@ Each of these is a bug, and the diagnosis says which kind. *Never harvested* mea
 | cisTopic | ✅ | cisTopic | bio.tools |
 | scBasset | ✅ | scBasset | bio.tools |
 | MAESTRO | ❌ |  | a bio.tools record is *named* `maestro` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
-| Cicero | ✅ | Cicero | curated seed |
+| Cicero | ✅ | cicero | bio.tools |
 | chromVAR | ✅ | chromVAR | bio.tools |
 | scATAC-pro | ✅ | scATAC-pro | bio.tools |
 | PeakVI | ✅ | PeakVI | curated seed |
@@ -322,36 +314,36 @@ Each of these is a bug, and the diagnosis says which kind. *Never harvested* mea
 | Benchmark tool | Present | Catalog entry | Source / diagnosis |
 | --- | :---: | --- | --- |
 | Cistrome DB | ✅ | Cistrome | bio.tools |
-| SEdb | ✅ | SEdb 2.0 | bio.tools |
+| SEdb | ✅ | SEdb | curated seed |
 | dbSUPER | ✅ | dbSUPER | bio.tools |
 | ChIPBase | ✅ | ChIPBase | bio.tools |
 | CistromeMap | ✅ | CistromeMap | curated seed |
 | hmChIP | ✅ | hmChIP | curated seed |
 
-### DNA methylation: 8/14
+### DNA methylation: 12/14
 
 | Benchmark tool | Present | Catalog entry | Source / diagnosis |
 | --- | :---: | --- | --- |
 | Bismark | ✅ | Bismark | bio.tools |
 | methylKit | ✅ | methylKit | bio.tools |
-| DSS | ❌ |  | a bio.tools record is *named* `dss` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
+| DSS | ✅ | DSS | bio.tools |
 | BS-Seeker2 | ✅ | BS-Seeker2 | bio.tools |
-| MOABS | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
-| metilene | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
+| MOABS | ✅ | MOABS | curated seed |
+| metilene | ✅ | metilene | curated seed |
 | DMRcate | ✅ | DMRcate | bio.tools |
 | minfi | ❌ |  | a bio.tools record is *named* `minfi` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
-| ChAMP | ❌ |  | harvested as `champ` but not selected; check `select_domain.py` |
+| ChAMP | ✅ | ChAMP | bio.tools |
 | MethylDackel | ✅ | MethylDackel | bio.tools |
 | RnBeads | ✅ | RnBeads | bio.tools |
 | SeSAMe | ✅ | SeSAMe | bio.tools |
 | MethylSeekR | ✅ | MethylSeekR | bio.tools |
 | methylpy | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
 
-### 3D genome and chromatin interactions: 8/16
+### 3D genome and chromatin interactions: 10/16
 
 | Benchmark tool | Present | Catalog entry | Source / diagnosis |
 | --- | :---: | --- | --- |
-| Juicer | ❌ |  | a bio.tools record is *named* `juicer` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
+| Juicer | ✅ | Juicer | bio.tools |
 | HiC-Pro | ❌ |  | a bio.tools record is *named* `hic-pro` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
 | cooler | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
 | cooltools | ✅ | cooltools | bio.tools |
@@ -363,12 +355,12 @@ Each of these is a bug, and the diagnosis says which kind. *Never harvested* mea
 | mustache | ✅ | Mustache | bio.tools |
 | Peakachu | ✅ | Peakachu | bio.tools |
 | FitHiC | ✅ | FitHiC | bio.tools |
-| HiCRep | ❌ |  | a bio.tools record is *named* `hicrep` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
+| HiCRep | ✅ | hicrep | bio.tools |
 | CHESS | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
 | coolpup.py | ✅ | coolpup.py | bio.tools |
 | MoDLE | ✅ | MoDLE | bio.tools |
 
-### histone modifications: 4/8
+### histone modifications: 5/8
 
 | Benchmark tool | Present | Catalog entry | Source / diagnosis |
 | --- | :---: | --- | --- |
@@ -376,9 +368,9 @@ Each of these is a bug, and the diagnosis says which kind. *Never harvested* mea
 | Segway | ✅ | Segway | bio.tools |
 | ROSE | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
 | dbSUPER | ✅ | dbSUPER | bio.tools |
-| SEdb | ✅ | SEdb 2.0 | bio.tools |
+| SEdb | ✅ | SEdb | curated seed |
 | epilogos | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
-| chromswitch | ❌ |  | a bio.tools record is *named* `chromswitch` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
+| chromswitch | ✅ | chromswitch | bio.tools |
 | EpiCSeq | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
 
 ### reporter assays: 3/6
@@ -392,16 +384,16 @@ Each of these is a bug, and the diagnosis says which kind. *Never harvested* mea
 | CRADLE | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
 | BasicStarrSeq | ✅ | BasicSTARRseq | bio.tools |
 
-### molecular QTL: 4/9
+### molecular QTL: 5/9
 
 | Benchmark tool | Present | Catalog entry | Source / diagnosis |
 | --- | :---: | --- | --- |
-| Matrix eQTL | ❌ |  | a bio.tools record is *named* `matrix_eqtl` but was never harvested. **Open it before acting**: the match is on name alone, and roughly a third of these are a different tool. If it is the right one, add it to `SEED_BIOTOOLS_IDS`; if not, it belongs in `seeds.yaml` |
+| Matrix eQTL | ✅ | Matrix eQTL | bio.tools |
 | FastQTL | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
 | QTLtools | ✅ | QTLtools | bio.tools |
 | tensorQTL | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
 | RASQUAL | ✅ | RASQUAL | bio.tools |
 | mashr | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
-| coloc | ✅ | COLOCdb | bio.tools |
+| coloc | ✅ | ColocQuiaL | bio.tools |
 | SuSiE | ❌ |  | absent from bio.tools; add to `seeds.yaml` |
 | QTLbase | ✅ | QTLbase | bio.tools |

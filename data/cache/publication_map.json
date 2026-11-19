@@ -1,4 +1,11 @@
 {
+ "10.1101/018788": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Fine-mapping cellular QTLs with RASQUAL and ATAC-seq",
+  "type": "posted-content"
+ },
  "10.1101/027227": {
   "journal": "",
   "published_doi": null,
@@ -48,6 +55,20 @@
   "title": "Optimized functional annotation of ChIP-seq data",
   "type": "posted-content"
  },
+ "10.1101/087338": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "diffloop: a computational framework for identifying and analyzing differential DNA loops from sequencing data",
+  "type": "posted-content"
+ },
+ "10.1101/192302": {
+  "journal": "",
+  "published_doi": "10.1038/nmeth.4583",
+  "state": "ok",
+  "title": "hichipper: A preprocessing pipeline for assessing library quality and DNA loops from HiChIP data",
+  "type": "posted-content"
+ },
  "10.1101/196394": {
   "journal": "",
   "published_doi": null,
@@ -83,6 +104,13 @@
   "title": "Chromosome-level quality scaffolding of brown algal genomes using InstaGRAAL, a proximity ligation-based scaffolder",
   "type": "posted-content"
  },
+ "10.1101/2020.01.02.891291": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "LocusFocus: A web-based colocalization tool for the annotation and functional follow-up of GWAS",
+  "type": "posted-content"
+ },
  "10.1101/2020.01.07.896894": {
   "journal": "",
   "published_doi": null,
@@ -97,6 +125,13 @@
   "title": "SparkINFERNO: A scalable high-throughput pipeline for inferring molecular mechanisms of non-coding genetic variants",
   "type": "posted-content"
  },
+ "10.1101/2020.01.08.898387": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "4DNvestigator: Time Series Genomic Data Analysis Toolbox",
+  "type": "posted-content"
+ },
  "10.1101/2020.01.08.899633": {
   "journal": "",
   "published_doi": null,
@@ -104,11 +139,32 @@
   "title": "MSIsensor-pro: fast, accurate and matched-normal-sample-free detection of microsatellite instability",
   "type": "posted-content"
  },
+ "10.1101/2020.01.20.911982": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Chinese Glioma Genome Atlas (CGGA): A Comprehensive Resource with Functional Genomic Data for Chinese Glioma Patients",
+  "type": "posted-content"
+ },
  "10.1101/2020.01.21.913418": {
   "journal": "",
   "published_doi": null,
   "state": "ok",
   "title": "PathExt: a general framework for path-based mining of omics-integrated biological networks",
+  "type": "posted-content"
+ },
+ "10.1101/2020.01.28.887430": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "CloudASM: an ultra-efficient cloud-based pipeline for mapping allele-specific DNA methylation",
+  "type": "posted-content"
+ },
+ "10.1101/2020.01.29.924266": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "eQTL Catalogue: a compendium of uniformly processed human gene expression and splicing QTLs",
   "type": "posted-content"
  },
  "10.1101/2020.01.30.925917": {
@@ -130,6 +186,27 @@
   "published_doi": "10.1080/15476286.2020.1740470",
   "state": "ok",
   "title": "rG4-seeker enables high-confidence identification of novel and non-canonical rG4 motifs from rG4-seq experiments",
+  "type": "posted-content"
+ },
+ "10.1101/2020.02.03.931923": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Targeted nanopore sequencing by real-time mapping of raw electrical signal with UNCALLED",
+  "type": "posted-content"
+ },
+ "10.1101/2020.02.03.932517": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "FAN-C: A Feature-rich Framework for the Analysis and Visualisation of C data",
+  "type": "posted-content"
+ },
+ "10.1101/2020.02.09.941013": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "MethPanel: a parallel pipeline and interactive analysis tool for multiplex bisulphite PCR sequencing to assess DNA methy",
   "type": "posted-content"
  },
  "10.1101/2020.02.10.942623": {
@@ -209,6 +286,13 @@
   "title": "EAT-UpTF: Enrichment Analysis Tool for Upstream Transcription Fctors of a gene group",
   "type": "posted-content"
  },
+ "10.1101/2020.03.22.002030": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "<i>F5N</i>\n                  : Nanopore Sequence Analysis Toolkit for Android Smartphones",
+  "type": "posted-content"
+ },
  "10.1101/2020.03.30.015784": {
   "journal": "",
   "published_doi": null,
@@ -221,6 +305,13 @@
   "published_doi": null,
   "state": "ok",
   "title": "AutoRELACS: Automated Generation And Analysis Of Ultra-parallel ChIP-seq",
+  "type": "posted-content"
+ },
+ "10.1101/2020.04.02.013656": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "RANDOMIZE: A Web Server for Data Randomization",
   "type": "posted-content"
  },
  "10.1101/2020.04.03.023002": {
@@ -328,6 +419,13 @@
   "title": "Abasy Atlas v2.2: The most comprehensive and up-to-date inventory of meta-curated, historical, bacterial regulatory netw",
   "type": "posted-content"
  },
+ "10.1101/2020.05.07.083386": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Reverse regression increases power for detecting trans-eQTLs",
+  "type": "posted-content"
+ },
  "10.1101/2020.05.13.093674": {
   "journal": "",
   "published_doi": null,
@@ -340,6 +438,13 @@
   "published_doi": null,
   "state": "ok",
   "title": "DCI: Learning Causal Differences between Gene Regulatory Networks",
+  "type": "posted-content"
+ },
+ "10.1101/2020.05.13.093997": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "SeqEnhDL: sequence-based classification of cell type-specific enhancers using deep learning models",
   "type": "posted-content"
  },
  "10.1101/2020.05.16.097865": {
@@ -356,6 +461,20 @@
   "title": "CATA: a comprehensive chromatin accessibility database for cancer",
   "type": "posted-content"
  },
+ "10.1101/2020.05.20.089474": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Neighbor QTL: an interval mapping method for quantitative trait loci underlying plant neighborhood effects",
+  "type": "posted-content"
+ },
+ "10.1101/2020.05.23.043448": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "AmpliconDesign \u2013 An interactive web server for the design of high-throughput targeted DNA methylation assays",
+  "type": "posted-content"
+ },
  "10.1101/2020.05.29.122200": {
   "journal": "",
   "published_doi": null,
@@ -368,6 +487,20 @@
   "published_doi": null,
   "state": "ok",
   "title": "NIMBus: a Negative Binomial Regression based Integrative Method for Mutation Burden Analysis",
+  "type": "posted-content"
+ },
+ "10.1101/2020.05.30.107094": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "CUE: CpG impUtation Ensemble for DNA Methylation Levels Across the Human Methylation450 (HM450) and EPIC (HM850) BeadChi",
+  "type": "posted-content"
+ },
+ "10.1101/2020.05.31.125880": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "TreeMap: A Structured Approach to Fine Mapping of eQTL Variants",
   "type": "posted-content"
  },
  "10.1101/2020.06.02.129445": {
@@ -389,6 +522,20 @@
   "published_doi": null,
   "state": "ok",
   "title": "ANANSE: An enhancer network-based computational approach for predicting key transcription factors in cell fate determina",
+  "type": "posted-content"
+ },
+ "10.1101/2020.06.07.138271": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "scASK: A novel ensemble framework for classifying cell types based on single-cell RNA-seq data",
+  "type": "posted-content"
+ },
+ "10.1101/2020.06.13.149666": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "CTDPathSim: Cell line-tumor deconvoluted pathway-based similarity in the context of precision medicine in cancer\n       ",
   "type": "posted-content"
  },
  "10.1101/2020.06.13.150201": {
@@ -417,6 +564,20 @@
   "published_doi": null,
   "state": "ok",
   "title": "Crinet: A computational tool to infer genome-wide competing endogenous RNA (ceRNA) interactions",
+  "type": "posted-content"
+ },
+ "10.1101/2020.06.23.137091": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "epiGBS2: an improved protocol and automated snakemake workflow for highly multiplexed reduced representation bisulfite s",
+  "type": "posted-content"
+ },
+ "10.1101/2020.06.23.167312": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "IMIX: A multivariate mixture model approach to integrative analysis of multiple types of omics data",
   "type": "posted-content"
  },
  "10.1101/2020.06.25.171850": {
@@ -454,6 +615,20 @@
   "title": "COCOA: Coordinate covariation analysis of epigenetic heterogeneity",
   "type": "posted-content"
  },
+ "10.1101/2020.07.10.196816": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "scMET: Bayesian modelling of DNA methylation heterogeneity at single-cell resolution",
+  "type": "posted-content"
+ },
+ "10.1101/2020.07.16.206193": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "ARPEGGIO: Automated Reproducible Polyploid EpiGenetic GuIdance workflOw",
+  "type": "posted-content"
+ },
  "10.1101/2020.07.20.211391": {
   "journal": "",
   "published_doi": null,
@@ -466,6 +641,13 @@
   "published_doi": null,
   "state": "ok",
   "title": "DeepG4 : A deep learning approach to predict active G-quadruplexes from DNA",
+  "type": "posted-content"
+ },
+ "10.1101/2020.07.23.206391": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "A novel haplotype-based eQTL approach identifies genetic associations not detected through conventional SNP-based method",
   "type": "posted-content"
  },
  "10.1101/2020.07.24.220335": {
@@ -489,11 +671,25 @@
   "title": "SubFeat: Feature Subspacing Ensemble Classifier for Function Prediction of DNA, RNA and Protein Sequences",
   "type": "posted-content"
  },
+ "10.1101/2020.08.13.249110": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "circHiC: circular visualization of Hi-C data and integration of genomic data",
+  "type": "posted-content"
+ },
  "10.1101/2020.08.13.250118": {
   "journal": "",
   "published_doi": null,
   "state": "ok",
   "title": "SEMplMe: A tool for integrating DNA methylation effects in transcription factor binding affinity predictions",
+  "type": "posted-content"
+ },
+ "10.1101/2020.08.14.250720": {
+  "journal": "",
+  "published_doi": "10.1371/journal.pgen.1009455",
+  "state": "ok",
+  "title": "MRLocus: identifying causal genes mediating a trait through Bayesian estimation of allelic heterogeneity",
   "type": "posted-content"
  },
  "10.1101/2020.08.14.251488": {
@@ -515,6 +711,13 @@
   "published_doi": null,
   "state": "ok",
   "title": "MotiMul: A significant discriminative sequence motif discovery algorithm with multiple testing correction",
+  "type": "posted-content"
+ },
+ "10.1101/2020.08.26.268268": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "eQTpLot: a user-friendly R package for the visualization and colocalization of eQTL and GWAS signals",
   "type": "posted-content"
  },
  "10.1101/2020.08.29.273698": {
@@ -580,11 +783,25 @@
   "title": "Large-Scale Hypothesis Testing for Causal Mediation Effects with Applications in Genome-wide Epigenetic Studies",
   "type": "posted-content"
  },
+ "10.1101/2020.09.22.307967": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "HiCRes: a computational method to estimate and predict the resolution of HiC libraries",
+  "type": "posted-content"
+ },
  "10.1101/2020.09.27.315382": {
   "journal": "",
   "published_doi": null,
   "state": "ok",
   "title": "Inductive Inference of Gene Regulatory Network Using Supervised and Semi-supervised Graph Neural Networks",
+  "type": "posted-content"
+ },
+ "10.1101/2020.09.28.315838": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Meta-analysis of genome-wide DNA methylation and integrative OMICs in human skeletal muscle",
   "type": "posted-content"
  },
  "10.1101/2020.09.28.315986": {
@@ -608,11 +825,25 @@
   "title": "SACSANN: identifying sequence-based determinants of chromosomal compartments",
   "type": "posted-content"
  },
+ "10.1101/2020.10.06.328559": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "BiSulfite Bolt: A BiSulfite Sequencing Analysis Platform",
+  "type": "posted-content"
+ },
  "10.1101/2020.10.06.328856": {
   "journal": "",
   "published_doi": null,
   "state": "ok",
   "title": "CardioPy: An open-source heart rate variability toolkit for single-lead EKG",
+  "type": "posted-content"
+ },
+ "10.1101/2020.10.17.343020": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "CpelTdm.jl: a Julia package for targeted differential DNA methylation analysis",
   "type": "posted-content"
  },
  "10.1101/2020.10.21.347054": {
@@ -664,6 +895,13 @@
   "title": "accuEnhancer: Accurate enhancer prediction by integration of multiple cell type data with deep learning",
   "type": "posted-content"
  },
+ "10.1101/2020.11.12.379941": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "THUNDER: A reference-free deconvolution method to infer cell type proportions from bulk Hi-C data",
+  "type": "posted-content"
+ },
  "10.1101/2020.11.13.382465": {
   "journal": "",
   "published_doi": null,
@@ -713,6 +951,13 @@
   "title": "Unbiased integration of single cell multi-omics data",
   "type": "posted-content"
  },
+ "10.1101/2020.12.15.422954": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "powerEQTL: An R package and shiny application for sample size and power calculation of bulk tissue and single-cell eQTL ",
+  "type": "posted-content"
+ },
  "10.1101/2020.12.17.423327": {
   "journal": "",
   "published_doi": null,
@@ -748,6 +993,13 @@
   "title": "Predicting genotype-specific gene regulatory networks",
   "type": "posted-content"
  },
+ "10.1101/2021.01.22.426874": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "FIVEx: an interactive multi-tissue eQTL browser",
+  "type": "posted-content"
+ },
  "10.1101/2021.01.22.427620": {
   "journal": "",
   "published_doi": "10.1093/nargab/lqab040",
@@ -760,6 +1012,13 @@
   "published_doi": null,
   "state": "ok",
   "title": "FILER: large-scale, harmonized FunctIonaL gEnomics Repository",
+  "type": "posted-content"
+ },
+ "10.1101/2021.01.22.427791": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Characterizing the properties of bisulfite sequencing data: maximizing power and sensitivity to identify between-group d",
   "type": "posted-content"
  },
  "10.1101/2021.01.25.428108": {
@@ -825,6 +1084,20 @@
   "title": "GRAFIMO: variant and haplotype aware motif scanning on pangenome graphs",
   "type": "posted-content"
  },
+ "10.1101/2021.02.11.430871": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "ParticleChromo3D: A Particle Swarm Optimization Algorithm for Chromosome and Genome 3D Structure Prediction from Hi-C Da",
+  "type": "posted-content"
+ },
+ "10.1101/2021.02.12.430289": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Sensitive and reproducible cell-free methylome quantification with synthetic spike-in controls",
+  "type": "posted-content"
+ },
  "10.1101/2021.02.17.431338": {
   "journal": "",
   "published_doi": null,
@@ -860,11 +1133,25 @@
   "title": "CellWalkR: An R Package for integrating single-cell and bulk data to resolve regulatory elements",
   "type": "posted-content"
  },
+ "10.1101/2021.02.24.432644": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "scMoC: Single-Cell Multi-omics clustering",
+  "type": "posted-content"
+ },
  "10.1101/2021.03.01.433444": {
   "journal": "",
   "published_doi": null,
   "state": "ok",
   "title": "Deciphering enhancer sequence using thermodynamics-based models and convolutional neural networks",
+  "type": "posted-content"
+ },
+ "10.1101/2021.03.01.433489": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "HiCzin: Normalizing metagenomic Hi-C data and detecting spurious contacts using zero-inflated negative binomial regressi",
   "type": "posted-content"
  },
  "10.1101/2021.03.09.434619": {
@@ -881,6 +1168,13 @@
   "title": "scTenifoldKnk: an efficient virtual knockout tool for gene function predictions via single-cell gene regulatory network ",
   "type": "posted-content"
  },
+ "10.1101/2021.03.22.436521": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "HiCBin: Binning metagenomic contigs and recovering metagenome-assembled genomes using Hi-C contact maps",
+  "type": "posted-content"
+ },
  "10.1101/2021.04.01.438059": {
   "journal": "",
   "published_doi": null,
@@ -893,6 +1187,13 @@
   "published_doi": null,
   "state": "ok",
   "title": "Cobolt: Joint analysis of multimodal single-cell sequencing data",
+  "type": "posted-content"
+ },
+ "10.1101/2021.04.09.439207": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "GEM-DeCan: Improved tumor immune microenvironment profiling through novel gene expression and DNA methylation signatures",
   "type": "posted-content"
  },
  "10.1101/2021.04.10.439287": {
@@ -914,6 +1215,13 @@
   "published_doi": null,
   "state": "ok",
   "title": "GeneCodis 4: Expanding the modular enrichment analysis to regulatory elements",
+  "type": "posted-content"
+ },
+ "10.1101/2021.04.16.440230": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Integrating unmatched scRNA-seq and scATAC-seq data and learning cross-modality relationship simultaneously",
   "type": "posted-content"
  },
  "10.1101/2021.04.17.440295": {
@@ -972,6 +1280,13 @@
   "title": "Classification of non-coding variants with high pathogenic impact",
   "type": "posted-content"
  },
+ "10.1101/2021.05.04.442575": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Meta-imputation of transcriptome from genotypes across multiple datasets using summary-level data",
+  "type": "posted-content"
+ },
  "10.1101/2021.05.06.442969": {
   "journal": "",
   "published_doi": null,
@@ -991,6 +1306,13 @@
   "published_doi": "10.1109/TCBB.2022.3142019",
   "state": "ok",
   "title": "SENIES: DNA Shape Enhanced Two-layer Deep Learning Predictor for the Identification of Enhancers and Their Strength",
+  "type": "posted-content"
+ },
+ "10.1101/2021.05.16.444378": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "TAPIOCA: Topological Attention and Predictive Inference of Chromatin Arrangement Using Epigenetic Features",
   "type": "posted-content"
  },
  "10.1101/2021.05.25.445606": {
@@ -1026,6 +1348,13 @@
   "published_doi": "10.1093/bioinformatics/btab746",
   "state": "ok",
   "title": "CpG Transformer for imputation of single-cell methylomes",
+  "type": "posted-content"
+ },
+ "10.1101/2021.06.10.447906": {
+  "journal": "",
+  "published_doi": "10.1016/j.gene.2022.146520",
+  "state": "ok",
+  "title": "Discovering single-cell eQTLs from scRNA-seq data only",
   "type": "posted-content"
  },
  "10.1101/2021.06.18.448997": {
@@ -1070,11 +1399,25 @@
   "title": "gpuZoo: Cost-effective estimation of gene regulatory networks using the Graphics Processing Unit",
   "type": "posted-content"
  },
+ "10.1101/2021.07.14.452385": {
+  "journal": "",
+  "published_doi": "10.1093/bib/bbab554",
+  "state": "ok",
+  "title": "Comethyl: A network-based methylome approach to investigate the multivariate nature of health and disease",
+  "type": "posted-content"
+ },
  "10.1101/2021.07.15.452422": {
   "journal": "",
   "published_doi": "10.1186/s13059-021-02450-8",
   "state": "ok",
   "title": "INFIMA leverages multi-omics model organism data to identify effector genes of human GWAS variants",
+  "type": "posted-content"
+ },
+ "10.1101/2021.07.16.452700": {
+  "journal": "",
+  "published_doi": "10.1016/j.xhgg.2021.100068",
+  "state": "ok",
+  "title": "TIGAR-V2: Efficient TWAS Tool with Nonparametric Bayesian eQTL Weights of 49 Tissue Types from GTEx V8",
   "type": "posted-content"
  },
  "10.1101/2021.07.26.453821": {
@@ -1112,11 +1455,25 @@
   "title": "epiRomics: a multi-omics R package to identify and visualize enhancers",
   "type": "posted-content"
  },
+ "10.1101/2021.08.19.457008": {
+  "journal": "",
+  "published_doi": "10.1111/1755-0998.13566",
+  "state": "ok",
+  "title": "Tools and applications for integrative analysis of DNA methylation in social insects",
+  "type": "posted-content"
+ },
  "10.1101/2021.09.02.458722": {
   "journal": "",
   "published_doi": null,
   "state": "ok",
   "title": "XSTREME: Comprehensive motif analysis of biological sequence datasets",
+  "type": "posted-content"
+ },
+ "10.1101/2021.09.06.459116": {
+  "journal": "",
+  "published_doi": "10.3389/fgene.2021.810985",
+  "state": "ok",
+  "title": "GMQN: A reference-based method for correcting batch effects as well as probes bias in HumanMethylation BeadChip",
   "type": "posted-content"
  },
  "10.1101/2021.09.14.460134": {
@@ -1140,6 +1497,13 @@
   "title": "Exploration and analysis of R-loop mapping data with\n                  <i>RLBase</i>",
   "type": "posted-content"
  },
+ "10.1101/2021.11.05.21265991": {
+  "journal": "",
+  "published_doi": "10.1093/bioinformatics/btac512",
+  "state": "ok",
+  "title": "ColocQuiaL: A QTL-GWAS colocalization pipeline",
+  "type": "posted-content"
+ },
  "10.1101/2021.11.22.469628": {
   "journal": "",
   "published_doi": "10.1016/j.isci.2022.105359",
@@ -1161,11 +1525,32 @@
   "title": "The Regulatory Mendelian Mutation score for GRCh38",
   "type": "posted-content"
  },
+ "10.1101/2022.05.19.492700": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Detection of outlier methylation from bisulfite sequencing data with novel Bioconductor package BOREALIS",
+  "type": "posted-content"
+ },
  "10.1101/2022.06.09.495093": {
   "journal": "",
   "published_doi": "10.1093/bioinformatics/btac808",
   "state": "ok",
   "title": "YaHS: yet another Hi-C scaffolding tool",
+  "type": "posted-content"
+ },
+ "10.1101/2022.06.30.498213": {
+  "journal": "",
+  "published_doi": "10.1093/gigascience/giad087",
+  "state": "ok",
+  "title": "epialleleR: an R/Bioconductor package for sensitive allele-specific methylation analysis in NGS data",
+  "type": "posted-content"
+ },
+ "10.1101/2023.05.14.23289949": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Prenatal\n                  <i>BRCA1</i>\n                  epimutations contribute significantly to triple-negative breas",
   "type": "posted-content"
  },
  "10.1101/2023.06.07.543805": {
@@ -1175,11 +1560,25 @@
   "title": "TMELand: An end-to-end pipeline for quantification and visualization of Waddington\u2019s epigenetic landscape based on gene ",
   "type": "posted-content"
  },
+ "10.1101/2023.11.20.567911": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "vmrseq: probabilistic modeling of single-cell methylation heterogeneity",
+  "type": "posted-content"
+ },
  "10.1101/2024.01.15.575795": {
   "journal": "",
   "published_doi": null,
   "state": "ok",
   "title": "MCLand: A Python program for drawing emerging shapes of Waddington\u2019s epigenetic landscape by Monte Carlo simulations",
+  "type": "posted-content"
+ },
+ "10.1101/2024.01.26.577518": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "yQTL Pipeline: a structured computational workflow for large scale quantitative trait loci discovery and downstream visu",
   "type": "posted-content"
  },
  "10.1101/2024.02.11.579821": {
@@ -1217,6 +1616,13 @@
   "title": "CWAS-Plus: Estimating category-wide association of rare noncoding variation from whole-genome sequencing data with cell-",
   "type": "posted-content"
  },
+ "10.1101/2024.04.26.591349": {
+  "journal": "",
+  "published_doi": "10.1186/s13059-025-03615-5",
+  "state": "ok",
+  "title": "Loop Catalog: a comprehensive HiChIP database of human and mouse samples",
+  "type": "posted-content"
+ },
  "10.1101/2024.05.03.592314": {
   "journal": "",
   "published_doi": "10.1016/j.csbj.2024.08.007",
@@ -1245,11 +1651,25 @@
   "title": "pyVIPER: A fast and scalable Python package for rank-based enrichment analysis of single-cell RNASeq data",
   "type": "posted-content"
  },
+ "10.1101/2024.11.06.622369": {
+  "journal": "",
+  "published_doi": "10.1016/j.jmb.2025.169155",
+  "state": "ok",
+  "title": "scHiCcompare: an R package for differential analysis of single-cell Hi-C data",
+  "type": "posted-content"
+ },
  "10.1101/2024.12.25.630221": {
   "journal": "",
   "published_doi": null,
   "state": "ok",
   "title": "ChromBPNet: bias factorized, base-resolution deep learning models of chromatin accessibility reveal cis-regulatory seque",
+  "type": "posted-content"
+ },
+ "10.1101/2025.01.18.25320755": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Efficient count-based models improve power and robustness for large-scale single-cell eQTL mapping",
   "type": "posted-content"
  },
  "10.1101/2025.01.29.635492": {
@@ -1273,6 +1693,13 @@
   "title": "An atlas of TF driven gene programs across human cells",
   "type": "posted-content"
  },
+ "10.1101/2025.07.28.667192": {
+  "journal": "",
+  "published_doi": "10.1093/bib/bbaf715",
+  "state": "ok",
+  "title": "Enhancing TFEA.ChIP with ENCODE Regulatory Maps for Generalizable Transcription Factor Enrichment",
+  "type": "posted-content"
+ },
  "10.1101/2025.08.27.672570": {
   "journal": "",
   "published_doi": "10.1038/s41540-026-00684-5",
@@ -1285,6 +1712,27 @@
   "published_doi": "10.1093/nar/gkaf1216",
   "state": "ok",
   "title": "Human-scATAC-Corpus: a comprehensive database of scATAC-seq data",
+  "type": "posted-content"
+ },
+ "10.1101/2025.09.09.674732": {
+  "journal": "",
+  "published_doi": "10.1093/bioadv/vbag091",
+  "state": "ok",
+  "title": "SMTrackR: a R/Bioconductor package for mapping protein binding at individual DNA molecules",
+  "type": "posted-content"
+ },
+ "10.1101/2025.09.16.676547": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Pylluminator: fast and scalable analysis of DNA methylation data in Python",
+  "type": "posted-content"
+ },
+ "10.1101/2025.09.19.677191": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Discovering cell types and states from reference atlases with heterogeneous single-cell ATAC-seq features",
   "type": "posted-content"
  },
  "10.1101/2025.09.23.678054": {
@@ -1301,6 +1749,13 @@
   "title": "Uniform processing and analysis of IGVF massively parallel reporter assay data with MPRAsnakeflow",
   "type": "posted-content"
  },
+ "10.1101/2025.10.13.680102": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "Genomic and regulatory basis of adaptation in Cameroonian Gudali and Simgud Cattle",
+  "type": "posted-content"
+ },
  "10.1101/2025.11.18.689002": {
   "journal": "",
   "published_doi": null,
@@ -1313,6 +1768,13 @@
   "published_doi": null,
   "state": "ok",
   "title": "A gene expression atlas of a juvenile nervous system",
+  "type": "posted-content"
+ },
+ "10.1101/226597": {
+  "journal": "",
+  "published_doi": "10.1186/s12859-018-2489-3",
+  "state": "ok",
+  "title": "A new sequence logo plot to highlight enrichment and depletion",
   "type": "posted-content"
  },
  "10.1101/257584": {
@@ -1350,6 +1812,20 @@
   "title": "MuGVRE. A virtual research environment for 3D/4D genomics",
   "type": "posted-content"
  },
+ "10.1101/618470": {
+  "journal": "",
+  "published_doi": "10.1186/s13072-019-0296-3",
+  "state": "ok",
+  "title": "Accurate ethnicity prediction from placental DNA methylation data",
+  "type": "posted-content"
+ },
+ "10.1101/622951": {
+  "journal": "",
+  "published_doi": "10.1534/genetics.120.303080",
+  "state": "ok",
+  "title": "Multiple QTL mapping in autopolyploids: a random-effect model approach with application in a hexaploid sweetpotato full-",
+  "type": "posted-content"
+ },
  "10.1101/623090": {
   "journal": "",
   "published_doi": "10.1016/j.csbj.2019.09.009",
@@ -1376,6 +1852,20 @@
   "published_doi": null,
   "state": "ok",
   "title": "A single cell brain atlas in human Alzheimer\u2019s disease",
+  "type": "posted-content"
+ },
+ "10.1101/635029": {
+  "journal": "",
+  "published_doi": "10.1093/bioinformatics/btz921",
+  "state": "ok",
+  "title": "Logomaker: Beautiful sequence logos in python",
+  "type": "posted-content"
+ },
+ "10.1101/638023": {
+  "journal": "",
+  "published_doi": "10.1186/s12859-020-3438-5",
+  "state": "ok",
+  "title": "Modeling methylation dynamics with simultaneous changes in CpG islands",
   "type": "posted-content"
  },
  "10.1101/646331": {
@@ -1411,6 +1901,13 @@
   "published_doi": "10.1093/bioadv/vbad031",
   "state": "ok",
   "title": "Motif elucidation in ChIP-seq datasets with a knockout control",
+  "type": "posted-content"
+ },
+ "10.1101/726182": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "xQTLImp: efficient and accurate xQTL summary statistics imputation",
   "type": "posted-content"
  },
  "10.1101/730358": {
@@ -1476,6 +1973,13 @@
   "title": "DLO Hi-C Tool for Digestion-Ligation-Only Hi-C Chromosome Conformation Capture Data Analysis",
   "type": "posted-content"
  },
+ "10.1101/766386": {
+  "journal": "",
+  "published_doi": "10.1093/database/baz149",
+  "state": "ok",
+  "title": "WormQTL2: an interactive platform for systems genetics in\n                  <i>Caenorhabditis elegans</i>",
+  "type": "posted-content"
+ },
  "10.1101/779587": {
   "journal": "",
   "published_doi": "10.1093/bioinformatics/btaa011",
@@ -1518,6 +2022,13 @@
   "title": "T-Gene: Improved target gene prediction",
   "type": "posted-content"
  },
+ "10.1101/803692": {
+  "journal": "",
+  "published_doi": "10.1093/gigascience/giaa076",
+  "state": "ok",
+  "title": "Imputing missing RNA-seq data from DNA methylation by using transfer learning based neural network",
+  "type": "posted-content"
+ },
  "10.1101/804625": {
   "journal": "",
   "published_doi": "10.1186/s12859-020-03621-3",
@@ -1553,11 +2064,25 @@
   "title": "scATAC-pro: a comprehensive workbench for single-cell chromatin accessibility sequencing data",
   "type": "posted-content"
  },
+ "10.1101/826107": {
+  "journal": "",
+  "published_doi": "10.1093/bioinformatics/btaa093",
+  "state": "ok",
+  "title": "Methplotlib: analysis of modified nucleotides from nanopore sequencing",
+  "type": "posted-content"
+ },
  "10.1101/829481": {
   "journal": "",
   "published_doi": "10.1038/s41467-021-21765-5",
   "state": "ok",
   "title": "AtacWorks: A deep convolutional neural network toolkit for epigenomics",
+  "type": "posted-content"
+ },
+ "10.1101/840504": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "RsQTL: correlation of expressed SNVs with splicing using RNA-sequencing data",
   "type": "posted-content"
  },
  "10.1101/840959": {
@@ -1600,6 +2125,13 @@
   "published_doi": "10.1186/s13059-020-02071-7",
   "state": "ok",
   "title": "Sierra: discovery of differential transcript usage from polyA-captured single-cell RNA-seq data",
+  "type": "posted-content"
+ },
+ "10.1101/867903": {
+  "journal": "",
+  "published_doi": "10.1186/s13059-019-1915-9",
+  "state": "ok",
+  "title": "RADAR: Differential analysis of MeRIP-seq data with a random effect model",
   "type": "posted-content"
  },
  "10.1101/869560": {
@@ -1847,6 +2379,13 @@
   "title": "An Order Independent Algorithm for Inferring Gene Regulatory Network Using Quantile Value for Conditional Independent Te",
   "type": "posted-content"
  },
+ "10.21203/RS.2.23416/V1": {
+  "journal": "",
+  "published_doi": "10.1186/s12859-020-03576-5",
+  "state": "ok",
+  "title": "Deconvolution of bulk blood eQTL effects into immune cell subpopulations",
+  "type": "posted-content"
+ },
  "10.21203/RS.3.RS-126986/V1": {
   "journal": "",
   "published_doi": null,
@@ -1875,6 +2414,13 @@
   "title": "m5CPred-SVM:\u00a0 A Novel Method for Predicting m5C Sites of RNA",
   "type": "posted-content"
  },
+ "10.21203/RS.3.RS-54194/V1": {
+  "journal": "",
+  "published_doi": null,
+  "state": "ok",
+  "title": "InterTADs: Integration of Multi-Omics Data on Topological Associated Domains",
+  "type": "posted-content"
+ },
  "10.21203/RS.3.RS-640669/V1": {
   "journal": "",
   "published_doi": null,
@@ -1888,6 +2434,10 @@
   "state": "ok",
   "title": "An Integrated CUT&amp;amp;RUN Quality Control Workflow for Histone Modifications and Transcription Factors",
   "type": "posted-content"
+ },
+ "10.48550/arXiv.1401.1129": {
+  "http": 404,
+  "state": "broken"
  },
  "10.48550/arXiv.2107.13247": {
   "http": 404,

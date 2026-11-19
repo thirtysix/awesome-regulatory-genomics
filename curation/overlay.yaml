@@ -669,6 +669,8 @@ exclude:
     EDAM 'Sequence motif discovery' alone
   varianttools: Tool is for genomic variant calling, not regulatory genomics; admitted on EDAM 'Sequence
     motif comparison' alone
+  psi-blast_rest: General protein/DNA sequence similarity search (BLAST); admitted on the text pattern
+    'position specific', and was the most-cited row in the catalog at 74,893
 publications:
   ep3: pmid:18096745
   pyPINTS: ''
@@ -676,6 +678,9 @@ publications:
   asseq: pmid:21838806
   nobai: pmid:18448469
   signac: pmid:34725479
+  # bio.tools lists HISAT (nmeth.3317, 26,699 cites) first among four papers,
+  # which made QuasR the second most-cited row; btu781 is QuasR's own.
+  quasr: doi:10.1093/bioinformatics/btu781
   archr: doi:10.1038/s41588-021-00790-6
   carrie: pmid:15215383
   mdscan: pmid:12101404
@@ -987,7 +992,7 @@ no_article:
   SPICEY: Bioconductor package with no paper of its own; cite the package
   annoLinker: Bioconductor package with no paper of its own; cite the package
   coMethDMR: Bioconductor package with no paper of its own; cite the package
-  damidBind: Bioconductor package with no paper of its own; cite the package
+  bioconductor-damidbind: Bioconductor package with no paper of its own; cite the package
   epiregulon.extra: Bioconductor package with no paper of its own; cite the package
   gVenn: Bioconductor package with no paper of its own; cite the package
   hicVennDiagram: Bioconductor package with no paper of its own; cite the package

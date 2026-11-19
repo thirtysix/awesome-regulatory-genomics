@@ -1,6 +1,51 @@
 {
- "count": 1682,
+ "count": 1729,
  "list": [
+  {
+   "biotoolsID": "rbpspot",
+   "name": "RBPSpot",
+   "reason": "hard-excluded:\\bRNA[- ]binding protein|\\bRBP",
+   "description": "Learning on Appropriate Contextual Information for RBP Binding Sites Discovery.",
+   "operations": [
+    "RNA secondary structure prediction",
+    "Sequence motif discovery",
+    "Sequence motif recognition"
+   ]
+  },
+  {
+   "biotoolsID": "deephage",
+   "name": "DeePhage",
+   "reason": "weak-operation, no corroboration",
+   "description": "DeePhage is a tool for identifying temperate phage-derived and virulent phage-derived sequence in metavirome data using deep learning. DeePhage is designed to identify metavirome sequences as temperat",
+   "operations": [
+    "Data handling",
+    "Essential dynamics",
+    "Sequence motif recognition",
+    "Virulence prediction"
+   ]
+  },
+  {
+   "biotoolsID": "shapeme",
+   "name": "ShapeME: Structural Motif Discovery Framework",
+   "reason": "hard-excluded:\\bprotein (sequence )?motif|\\b",
+   "description": "ShapeME is a comprehensive workflow designed for the de novo discovery of structural motifs (like minor groove width) underlying protein-DNA binding preferences. It accepts various data types (ChIP-se",
+   "operations": [
+    "DNA-binding protein prediction",
+    "Sequence motif discovery",
+    "Sequence motif recognition",
+    "Structural motif discovery"
+   ]
+  },
+  {
+   "biotoolsID": "abs-scan",
+   "name": "ABS-Scan",
+   "reason": "weak-operation, no corroboration",
+   "description": "Performs alanine scanning mutagenesis for a given protein-ligand complex.",
+   "operations": [
+    "Prediction and recognition",
+    "Sequence motif recognition"
+   ]
+  },
   {
    "biotoolsID": "imimic_iint",
    "name": "mimicINT",
@@ -175,16 +220,6 @@
     "Sequence motif recognition",
     "Taxonomic classification",
     "Transposon prediction"
-   ]
-  },
-  {
-   "biotoolsID": "abs-scan",
-   "name": "ABS-Scan",
-   "reason": "weak-operation, no corroboration",
-   "description": "Performs alanine scanning mutagenesis for a given protein-ligand complex.",
-   "operations": [
-    "Prediction and recognition",
-    "Sequence motif recognition"
    ]
   },
   {
@@ -686,17 +721,6 @@
    ]
   },
   {
-   "biotoolsID": "rbpspot",
-   "name": "RBPSpot",
-   "reason": "hard-excluded:\\bRNA[- ]binding protein|\\bRBP",
-   "description": "Learning on Appropriate Contextual Information for RBP Binding Sites Discovery.",
-   "operations": [
-    "RNA secondary structure prediction",
-    "Sequence motif discovery",
-    "Sequence motif recognition"
-   ]
-  },
-  {
    "biotoolsID": "biapss",
    "name": "BIAPSS",
    "reason": "weak-operation, no corroboration",
@@ -742,18 +766,6 @@
     "Nucleic acid design",
     "Sequence alignment",
     "Sequence motif recognition"
-   ]
-  },
-  {
-   "biotoolsID": "deephage",
-   "name": "DeePhage",
-   "reason": "weak-operation, no corroboration",
-   "description": "DeePhage is a tool for identifying temperate phage-derived and virulent phage-derived sequence in metavirome data using deep learning. DeePhage is designed to identify metavirome sequences as temperat",
-   "operations": [
-    "Data handling",
-    "Essential dynamics",
-    "Sequence motif recognition",
-    "Virulence prediction"
    ]
   },
   {
@@ -847,6 +859,15 @@
    ]
   },
   {
+   "biotoolsID": "pindel",
+   "name": "Pindel",
+   "reason": "weak-operation, no corroboration",
+   "description": "A pattern growth approach to detect break points of large deletions and medium sized insertions from paired end short reads.",
+   "operations": [
+    "Sequence motif recognition"
+   ]
+  },
+  {
    "biotoolsID": "RRMdb",
    "name": "RRMdb",
    "reason": "weak-operation, no corroboration",
@@ -854,15 +875,6 @@
    "operations": [
     "Fold recognition",
     "Protein domain recognition",
-    "Sequence motif recognition"
-   ]
-  },
-  {
-   "biotoolsID": "pindel",
-   "name": "Pindel",
-   "reason": "weak-operation, no corroboration",
-   "description": "A pattern growth approach to detect break points of large deletions and medium sized insertions from paired end short reads.",
-   "operations": [
     "Sequence motif recognition"
    ]
   },
@@ -928,6 +940,17 @@
    "description": "Search tool for generating probe and primer hit tables.",
    "operations": [
     "Sequence motif recognition"
+   ]
+  },
+  {
+   "biotoolsID": "PeSA",
+   "name": "PeSA",
+   "reason": "hard-excluded:\\bpeptides?\\b",
+   "description": "The Software Tool for Peptide Specificity Analysis (PeSA) is an open-source software designed as a tool to use in the analysis of peptide arrays, permutation arrays and OPALs. The analysis can be used",
+   "operations": [
+    "Peptide identification",
+    "Quantification",
+    "Sequence motif discovery"
    ]
   },
   {
@@ -1083,17 +1106,6 @@
     "Nucleic acid feature detection",
     "RNA binding site prediction",
     "RNA-binding protein prediction",
-    "Sequence motif discovery"
-   ]
-  },
-  {
-   "biotoolsID": "PeSA",
-   "name": "PeSA",
-   "reason": "hard-excluded:\\bpeptides?\\b",
-   "description": "The Software Tool for Peptide Specificity Analysis (PeSA) is an open-source software designed as a tool to use in the analysis of peptide arrays, permutation arrays and OPALs. The analysis can be used",
-   "operations": [
-    "Peptide identification",
-    "Quantification",
     "Sequence motif discovery"
    ]
   },
@@ -1346,6 +1358,43 @@
    ]
   },
   {
+   "biotoolsID": "lrsomatic",
+   "name": "LRSomatic",
+   "reason": "excluded:\\bstructural variant|\\bcopy[- ]n",
+   "description": "LRSomatic is a Nextflow-based pipeline designed for comprehensive somatic variant calling in long-read sequencing data (PacBio HiFi and ONT). It supports SNV, indel, structural variant, and CNV callin",
+   "operations": [
+    "Sequencing quality control",
+    "Transcriptional regulatory element prediction",
+    "Variant calling"
+   ]
+  },
+  {
+   "biotoolsID": "peargrn",
+   "name": "PearGRN",
+   "reason": "hard-excluded:\\bdocking\\b|\\bmolecular dynami",
+   "description": "PearGRN is a web-based database portal that integrates multi-omics regulatory networks for pear (Pyrus), providing tools for gene search, expression profiling, gene regulatory network analysis, and pr",
+   "operations": [
+    "Gene expression profiling",
+    "Gene regulatory network analysis",
+    "Gene regulatory network prediction",
+    "Protein interaction network prediction",
+    "Transcriptional regulatory element prediction"
+   ]
+  },
+  {
+   "biotoolsID": "mirlab",
+   "name": "miRLAB",
+   "reason": "excluded:\\bmiRNA[- ]target|\\bmicroRNA tar",
+   "description": "Provide tools exploring miRNA-mRNA relationships, including popular miRNA target prediction methods, ensemble methods that integrate individual methods, functions to get data from online resources, fu",
+   "operations": [
+    "Pathway or network analysis",
+    "Pathway or network prediction",
+    "Statistical modelling",
+    "Transcriptional regulatory element prediction",
+    "miRNA expression analysis"
+   ]
+  },
+  {
    "biotoolsID": "starbase",
    "name": "starBase",
    "reason": "excluded:\\bmiRNA[- ]target|\\bmicroRNA tar",
@@ -1433,19 +1482,6 @@
    ]
   },
   {
-   "biotoolsID": "mirlab",
-   "name": "miRLAB",
-   "reason": "excluded:\\bmiRNA[- ]target|\\bmicroRNA tar",
-   "description": "Provide tools exploring miRNA-mRNA relationships, including popular miRNA target prediction methods, ensemble methods that integrate individual methods, functions to get data from online resources, fu",
-   "operations": [
-    "Pathway or network analysis",
-    "Pathway or network prediction",
-    "Statistical modelling",
-    "Transcriptional regulatory element prediction",
-    "miRNA expression analysis"
-   ]
-  },
-  {
    "biotoolsID": "ortholugedb",
    "name": "OrtholugeDB",
    "reason": "hard-excluded:\\bortholog(y|ue|s)? (inference",
@@ -1467,6 +1503,17 @@
     "Gene expression profiling",
     "Query and retrieval",
     "Transcriptional regulatory element prediction"
+   ]
+  },
+  {
+   "biotoolsID": "riboflow-switches",
+   "name": "riboflow",
+   "reason": "hard-excluded:\\briboswitch|\\bribosome profil",
+   "description": "using deep learning to classify riboswitches with ~99% accuracy.\n\nClassifying Putative Riboswitch Sequences.\n\nRIBOFLOW - classifying riboswitches with >99% accuracy.\n\nriboflow is a python package for ",
+   "operations": [
+    "Expression analysis",
+    "Sequence assembly",
+    "cis-regulatory element prediction"
    ]
   },
   {
@@ -1505,17 +1552,6 @@
    ]
   },
   {
-   "biotoolsID": "riboflow-switches",
-   "name": "riboflow",
-   "reason": "hard-excluded:\\briboswitch|\\bribosome profil",
-   "description": "using deep learning to classify riboswitches with ~99% accuracy.\n\nClassifying Putative Riboswitch Sequences.\n\nRIBOFLOW - classifying riboswitches with >99% accuracy.\n\nriboflow is a python package for ",
-   "operations": [
-    "Expression analysis",
-    "Sequence assembly",
-    "cis-regulatory element prediction"
-   ]
-  },
-  {
    "biotoolsID": "CircRiC",
    "name": "CircRiC",
    "reason": "hard-excluded:\\bcircular RNA|\\bcircRNA",
@@ -1523,6 +1559,17 @@
    "operations": [
     "Expression analysis",
     "cis-regulatory element prediction",
+    "trans-regulatory element prediction"
+   ]
+  },
+  {
+   "biotoolsID": "teffectbayes",
+   "name": "TEffectBayes",
+   "reason": "excluded:\\bretroposon|\\bretrotransposon|\\",
+   "description": "TEffectBayes is a Nextflow-based pipeline that uses a multi-omic Bayesian network model to systematically infer directional, probabilistic regulatory dependencies between transposable elements (TEs), ",
+   "operations": [
+    "Gene regulatory network analysis",
+    "Gene regulatory network prediction",
     "trans-regulatory element prediction"
    ]
   },
@@ -1632,6 +1679,17 @@
    ]
   },
   {
+   "biotoolsID": "pirouette",
+   "name": "pirouette",
+   "reason": "weak-operation, no corroboration",
+   "description": "Pirouette is an R package that assesses the inference error made by Bayesian phylogenetics for a given macroevolutionary diversification model. pirouette makes use of BEAST2, but its philosophy applie",
+   "operations": [
+    "Phylogenetic footprinting",
+    "Phylogenetic tree editing",
+    "Phylogenetic tree reconstruction"
+   ]
+  },
+  {
    "biotoolsID": "mosca",
    "name": "MOSCA",
    "reason": "weak-operation, no corroboration",
@@ -1670,17 +1728,6 @@
     "Phylogenetic footprinting",
     "Phylogenetic reconstruction",
     "Species tree construction"
-   ]
-  },
-  {
-   "biotoolsID": "pirouette",
-   "name": "pirouette",
-   "reason": "weak-operation, no corroboration",
-   "description": "Pirouette is an R package that assesses the inference error made by Bayesian phylogenetics for a given macroevolutionary diversification model. pirouette makes use of BEAST2, but its philosophy applie",
-   "operations": [
-    "Phylogenetic footprinting",
-    "Phylogenetic tree editing",
-    "Phylogenetic tree reconstruction"
    ]
   },
   {
@@ -1751,6 +1798,17 @@
     "Phylogenetic species tree construction",
     "Relation inference",
     "Species frequency estimation"
+   ]
+  },
+  {
+   "biotoolsID": "exomepeak2",
+   "name": "exomePeak2",
+   "reason": "excluded:\\bepitranscriptom|\\bRNA methylat",
+   "description": "exomePeak2 is a computational tool for comprehensively analyzing the m6A epitranscriptome using MeRIP-seq data. It features a novel statistical model to detect m6A sites and perform differential methy",
+   "operations": [
+    "Gene expression profiling",
+    "Methylation calling",
+    "Peak calling"
    ]
   },
   {
@@ -1906,6 +1964,30 @@
    ]
   },
   {
+   "biotoolsID": "apodhin",
+   "name": "APODHIN",
+   "reason": "hard-excluded:\\bmass spectrometr|\\bLC-MS\\b|\\",
+   "description": "Analysis of Pan-Omics Data in Human Interactome Network (APODHIN) is a platform where users can upload and map multiple types of 'omics' data such as genomics, transcriptomics, proteomics, metabolomic",
+   "operations": [
+    "Expression profile pathway mapping",
+    "Gene regulatory network analysis",
+    "Metabolic network modelling",
+    "Network visualisation",
+    "Protein interaction network analysis"
+   ]
+  },
+  {
+   "biotoolsID": "cosmos-omics",
+   "name": "COSMOS",
+   "reason": "hard-excluded:\\bmass spectrometr|\\bLC-MS\\b|\\",
+   "description": "COSMOS (Causal Oriented Search of Multi-Omic Space) is a method that integrates phosphoproteomics, transcriptomics, and metabolomics data sets. COSMOS leverages extensive prior knowledge of signaling ",
+   "operations": [
+    "Gene regulatory network analysis",
+    "Quantification",
+    "Text mining"
+   ]
+  },
+  {
    "biotoolsID": "CyTargetLinker",
    "name": "CyTargetLinker",
    "reason": "excluded:\\bmiRNA[- ]target|\\bmicroRNA tar",
@@ -1930,17 +2012,6 @@
    ]
   },
   {
-   "biotoolsID": "cosmos-omics",
-   "name": "COSMOS",
-   "reason": "hard-excluded:\\bmass spectrometr|\\bLC-MS\\b|\\",
-   "description": "COSMOS (Causal Oriented Search of Multi-Omic Space) is a method that integrates phosphoproteomics, transcriptomics, and metabolomics data sets. COSMOS leverages extensive prior knowledge of signaling ",
-   "operations": [
-    "Gene regulatory network analysis",
-    "Quantification",
-    "Text mining"
-   ]
-  },
-  {
    "biotoolsID": "asdmir",
    "name": "ASDmiR",
    "reason": "excluded:\\bmiRNA[- ]target|\\bmicroRNA tar",
@@ -1950,19 +2021,6 @@
     "Gene-set enrichment analysis",
     "miRNA expression analysis",
     "miRNA target prediction"
-   ]
-  },
-  {
-   "biotoolsID": "apodhin",
-   "name": "APODHIN",
-   "reason": "hard-excluded:\\bmass spectrometr|\\bLC-MS\\b|\\",
-   "description": "Analysis of Pan-Omics Data in Human Interactome Network (APODHIN) is a platform where users can upload and map multiple types of 'omics' data such as genomics, transcriptomics, proteomics, metabolomic",
-   "operations": [
-    "Expression profile pathway mapping",
-    "Gene regulatory network analysis",
-    "Metabolic network modelling",
-    "Network visualisation",
-    "Protein interaction network analysis"
    ]
   },
   {
@@ -2263,6 +2321,41 @@
    ]
   },
   {
+   "biotoolsID": "iptdfold",
+   "name": "IPTDFold",
+   "reason": "hard-excluded:\\bprotein (crystall|folding|st",
+   "description": "IPTDFold is a de novo protein structure prediction by iterative partition sampling, topology adjustment, and residue-level distance deviation optimization.",
+   "operations": [
+    "Ab initio structure prediction",
+    "Loop modelling",
+    "Residue contact prediction",
+    "Residue distance calculation"
+   ]
+  },
+  {
+   "biotoolsID": "qfit_3",
+   "name": "qFit 3",
+   "reason": "no-match",
+   "description": "Protein and ligand multiconformer modeling for X-ray crystallographic and single-particle cryo-EM density maps.\n\nqFit is a collection of programs for modeling multi-conformer protein structures.\n\nElec",
+   "operations": [
+    "Backbone modelling",
+    "Loop modelling",
+    "Protein structure validation",
+    "Side chain modelling"
+   ]
+  },
+  {
+   "biotoolsID": "transphire",
+   "name": "TranSPHIRE",
+   "reason": "no-match",
+   "description": "Automated and feedback-optimized on-the-fly processing for cryo-EM.",
+   "operations": [
+    "Loop modelling",
+    "Sequence trimming",
+    "Single particle alignment and classification"
+   ]
+  },
+  {
    "biotoolsID": "alphalasso",
    "name": "AlphaLasso",
    "reason": "no-match",
@@ -2490,29 +2583,6 @@
    ]
   },
   {
-   "biotoolsID": "iptdfold",
-   "name": "IPTDFold",
-   "reason": "hard-excluded:\\bprotein (crystall|folding|st",
-   "description": "IPTDFold is a de novo protein structure prediction by iterative partition sampling, topology adjustment, and residue-level distance deviation optimization.",
-   "operations": [
-    "Ab initio structure prediction",
-    "Loop modelling",
-    "Residue contact prediction",
-    "Residue distance calculation"
-   ]
-  },
-  {
-   "biotoolsID": "transphire",
-   "name": "TranSPHIRE",
-   "reason": "no-match",
-   "description": "Automated and feedback-optimized on-the-fly processing for cryo-EM.",
-   "operations": [
-    "Loop modelling",
-    "Sequence trimming",
-    "Single particle alignment and classification"
-   ]
-  },
-  {
    "biotoolsID": "deeph3",
    "name": "DeepH3",
    "reason": "no-match",
@@ -2556,18 +2626,6 @@
    ]
   },
   {
-   "biotoolsID": "qfit_3",
-   "name": "qFit 3",
-   "reason": "no-match",
-   "description": "Protein and ligand multiconformer modeling for X-ray crystallographic and single-particle cryo-EM density maps.\n\nqFit is a collection of programs for modeling multi-conformer protein structures.\n\nElec",
-   "operations": [
-    "Backbone modelling",
-    "Loop modelling",
-    "Protein structure validation",
-    "Side chain modelling"
-   ]
-  },
-  {
    "biotoolsID": "PlaSMo",
    "name": "PlaSMo",
    "reason": "no-match",
@@ -2601,13 +2659,51 @@
    ]
   },
   {
-   "biotoolsID": "undo",
-   "name": "UNDO",
+   "biotoolsID": "easyomics",
+   "name": "EasyOmics",
    "reason": "no-match",
-   "description": "UNDO is an R package for unsupervised deconvolution of tumor and stromal mixed expression data. It detects marker genes and deconvolutes the mixing expression data without any prior knowledge.",
+   "description": "EasyOmics is an R Shiny application designed for population-scale omics data association, integration, and visualization, accessible via Docker containers. It provides a user-friendly interface for we",
    "operations": [
     "Gene expression QTL analysis",
-    "Gene expression clustering"
+    "Genetic mapping",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "CoMM-S",
+   "name": "CoMM-S",
+   "reason": "no-match",
+   "description": "Collaborative mixed model to dissecting genetic contributions to complex traits by leveraging regulatory information.",
+   "operations": [
+    "Gene expression QTL analysis",
+    "Genotyping",
+    "Imputation"
+   ]
+  },
+  {
+   "biotoolsID": "mostwas",
+   "name": "MOSTWAS",
+   "reason": "no-match",
+   "description": "Multi-Omic Strategies for Transcriptome-Wide Association Studies.",
+   "operations": [
+    "Collapsing methods",
+    "Gene expression QTL analysis",
+    "Genotyping",
+    "Imputation",
+    "Variant prioritisation"
+   ]
+  },
+  {
+   "biotoolsID": "genome_database_vaccinium",
+   "name": "Genome Database for Vaccinium (GDV)",
+   "reason": "no-match",
+   "description": "GDV is a comprehensive knowledgebase for genetics, genomics, and breeding research focused on the Vaccinium genus (blueberry, cranberry, bilberry, lingonberry). It centralizes diverse data types, incl",
+   "operations": [
+    "Data retrieval",
+    "Database search",
+    "Gene expression QTL analysis",
+    "Genetic mapping",
+    "Genotyping"
    ]
   },
   {
@@ -2629,6 +2725,16 @@
     "Gene expression QTL analysis",
     "RNA-Seq quantification",
     "SNP detection"
+   ]
+  },
+  {
+   "biotoolsID": "undo",
+   "name": "UNDO",
+   "reason": "no-match",
+   "description": "UNDO is an R package for unsupervised deconvolution of tumor and stromal mixed expression data. It detects marker genes and deconvolutes the mixing expression data without any prior knowledge.",
+   "operations": [
+    "Gene expression QTL analysis",
+    "Gene expression clustering"
    ]
   },
   {
@@ -2665,17 +2771,6 @@
     "Gene expression QTL analysis",
     "Genetic mapping",
     "Image analysis"
-   ]
-  },
-  {
-   "biotoolsID": "easyomics",
-   "name": "EasyOmics",
-   "reason": "no-match",
-   "description": "EasyOmics is an R Shiny application designed for population-scale omics data association, integration, and visualization, accessible via Docker containers. It provides a user-friendly interface for we",
-   "operations": [
-    "Gene expression QTL analysis",
-    "Genetic mapping",
-    "Visualisation"
    ]
   },
   {
@@ -3239,19 +3334,6 @@
    ]
   },
   {
-   "biotoolsID": "mostwas",
-   "name": "MOSTWAS",
-   "reason": "no-match",
-   "description": "Multi-Omic Strategies for Transcriptome-Wide Association Studies.",
-   "operations": [
-    "Collapsing methods",
-    "Gene expression QTL analysis",
-    "Genotyping",
-    "Imputation",
-    "Variant prioritisation"
-   ]
-  },
-  {
    "biotoolsID": "deepwas",
    "name": "DeepWAS",
    "reason": "no-match",
@@ -3393,17 +3475,6 @@
    ]
   },
   {
-   "biotoolsID": "CoMM-S",
-   "name": "CoMM-S",
-   "reason": "no-match",
-   "description": "Collaborative mixed model to dissecting genetic contributions to complex traits by leveraging regulatory information.",
-   "operations": [
-    "Gene expression QTL analysis",
-    "Genotyping",
-    "Imputation"
-   ]
-  },
-  {
    "biotoolsID": "MultiXcan",
    "name": "MultiXcan",
    "reason": "no-match",
@@ -3436,6 +3507,17 @@
    ]
   },
   {
+   "biotoolsID": "Funmap2",
+   "name": "Funmap2",
+   "reason": "no-match",
+   "description": "R package for QTL mapping using longitudinal phenotypes.",
+   "operations": [
+    "Gene expression QTL analysis",
+    "Genetic mapping",
+    "Genotyping"
+   ]
+  },
+  {
    "biotoolsID": "LncVar",
    "name": "LncVar",
    "reason": "no-match",
@@ -3451,17 +3533,6 @@
    "name": "QHOT",
    "reason": "no-match",
    "description": "Statistical procedure for genome-wide detection of QTL hotspots using public databases.",
-   "operations": [
-    "Gene expression QTL analysis",
-    "Genetic mapping",
-    "Genotyping"
-   ]
-  },
-  {
-   "biotoolsID": "Funmap2",
-   "name": "Funmap2",
-   "reason": "no-match",
-   "description": "R package for QTL mapping using longitudinal phenotypes.",
    "operations": [
     "Gene expression QTL analysis",
     "Genetic mapping",
@@ -3548,13 +3619,1196 @@
    ]
   },
   {
-   "biotoolsID": "deepnci",
-   "name": "DeepNCI",
+   "biotoolsID": "tximeta",
+   "name": "tximeta",
    "reason": "no-match",
-   "description": "A multimodal deep learning model, DeepNCI, is proposed for improving noncovalent interactions (NCIs) calculated via density functional theory (DFT).",
+   "description": "Transcript quantification import from Salmon and other quantifiers with automatic attachment of transcript ranges and release information, and other associated metadata. De novo transcriptomes can be ",
+   "operations": [
+    "De-novo assembly",
+    "Protein quantification",
+    "RNA-Seq quantification"
+   ]
+  },
+  {
+   "biotoolsID": "vss",
+   "name": "VSS",
+   "reason": "no-match",
+   "description": "Variance-stabilized signals for sequencing-based genomic signals.\nVariance-stabilized signals (VSS) is a signal transformation approach used for eliminating the dependency of data variance from its me",
+   "operations": [
+    "Imputation",
+    "Regression analysis",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "transcriptomereconstructor",
+   "name": "TranscriptomeReconstructoR",
+   "reason": "no-match",
+   "description": "Data-Driven Annotation of Complex Transcriptomes.\n\nTranscriptomeReconstructoR is an R package for data-driven annotation of transcriptomes.",
+   "operations": [
+    "Sequence tag mapping",
+    "Transcriptome assembly",
+    "de Novo sequencing"
+   ]
+  },
+  {
+   "biotoolsID": "trackosome",
+   "name": "Trackosome",
+   "reason": "no-match",
+   "description": "a computational toolbox to study the spatiotemporal dynamics of centrosomes, nuclear envelope and cellular membrane.",
+   "operations": [
+    "Principal component visualisation",
+    "Quantification",
+    "Simulation analysis"
+   ]
+  },
+  {
+   "biotoolsID": "torte",
+   "name": "TORTE",
+   "reason": "no-match",
+   "description": "Toolkit for Oscillatory Real-time Tracking and Estimation (TORTE).",
+   "operations": [
+    "Phasing"
+   ]
+  },
+  {
+   "biotoolsID": "tensorpac",
+   "name": "Tensorpac",
+   "reason": "no-match",
+   "description": "Tensorpac is an Python open-source toolbox for computing Phase-Amplitude Coupling (PAC) using tensors and parallel computing for an efficient, and highly flexible modular implementation of PAC metrics",
+   "operations": [
+    "Data retrieval",
+    "Phasing",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "ssam-lite",
+   "name": "SSAM-lite",
+   "reason": "no-match",
+   "description": "A light-weight web app for rapid analysis of spatially resolved transcriptomics data.",
+   "operations": [
+    "Aggregation",
+    "Gene expression profiling",
+    "Information extraction",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "ss3d",
+   "name": "SS3D",
+   "reason": "no-match",
+   "description": "Sequence similarity in 3D for comparison of protein families.\n\nSS3D is a bioinformatics tool for combining sequence and structure alignment data, evaluating the Sequence Similarity in 3D space between",
+   "operations": [
+    "Pairwise sequence alignment",
+    "Protein threading",
+    "Structure alignment"
+   ]
+  },
+  {
+   "biotoolsID": "simnibs",
+   "name": "SimNIBS",
+   "reason": "no-match",
+   "description": "SimNIBS is an open-source software package for simulating non-invasive brain stimulation, allowing for realistic calculations of electric fields induced by TMS and TES. It includes a lead-free optimiz",
+   "operations": [
+    "Backbone modelling",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "sigtools",
+   "name": "SigTools",
+   "reason": "no-match",
+   "description": "Sigtools is an R-based visualization package, designed to enable the users with limited programming experience to produce statistical plots of continuous genomic data. It consists of several statistic",
+   "operations": [
+    "Aggregation",
+    "Genome annotation",
+    "Genome visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "searchpv",
+   "name": "SearcHPV",
+   "reason": "no-match",
+   "description": "SearcHPV detects HPV fusion sites on both human genome and HPV genome.\n\nSearcHPV is able to provide locally assembled contigs for each integration events. It will report at least one and at most two c",
+   "operations": [
+    "PCR primer design",
+    "Sequence assembly",
+    "Structural variation detection"
+   ]
+  },
+  {
+   "biotoolsID": "sceccdnadb",
+   "name": "scEccDNAdb",
+   "reason": "no-match",
+   "description": "scEccDNAdb is a database containing single-cell eccDNA data from human and mouse, providing comprehensive annotations and online analysis tools. It aims to facilitate research and analysis of eccDNA a",
+   "operations": [
+    "Data retrieval",
+    "Database search",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "rvgwas",
+   "name": "rvGWAS",
+   "reason": "no-match",
+   "description": "Efficient and Flexible Integration of Variant Characteristics in Rare Variant Association Studies Using Integrated Nested Laplace Approximation.",
+   "operations": [
+    "Collapsing methods",
+    "Essential dynamics",
+    "Genotyping",
+    "Variant filtering"
+   ]
+  },
+  {
+   "biotoolsID": "rb1",
+   "name": "RB1-LOVD",
+   "reason": "no-match",
+   "description": "The RB1-LOVD database catalogs variants in the RB1 gene, correlating them with pRB protein domains and clinical presentation. It provides data for researchers studying retinoblastoma.",
+   "operations": [
+    "Database search",
+    "Variant calling"
+   ]
+  },
+  {
+   "biotoolsID": "pybindingcurve",
+   "name": "PyBindingCurve",
+   "reason": "no-match",
+   "description": "PyBindingCurve, simulation and curve fitting to complex binding systems at equilibrium.\n\nPyBindingCurve is a Python package for simulation, plotting and fitting of experimental parameters to protein-l",
+   "operations": [
+    "Protein-ligand docking"
+   ]
+  },
+  {
+   "biotoolsID": "phastsim",
+   "name": "phastSim",
+   "reason": "no-match",
+   "description": "phastSim is a Python package for efficient simulation of sequence evolution for pandemic-scale datasets. Fast sequence evolution simulation for SARS-CoV-2 phylogenies and other genomic epidemiological",
+   "operations": [
+    "Phylogenetic inference",
+    "Phylogenetic tree comparison",
+    "Phylogenetic tree editing"
+   ]
+  },
+  {
+   "biotoolsID": "mutanthuntwgs",
+   "name": "MutantHuntWGS",
+   "reason": "no-match",
+   "description": "A Pipeline for Identifying Saccharomyces cerevisiae Mutations.\n\nA bioinformatics pipeline for identification and characterization of mutations in Saccharomyces cerevisiae. MutantHuntWGS compares data,",
+   "operations": [
+    "Genotyping",
+    "Variant calling",
+    "Variant effect prediction"
+   ]
+  },
+  {
+   "biotoolsID": "mcsplicer",
+   "name": "McSplicer",
+   "reason": "no-match",
+   "description": "A probabilistic model for estimating splice site usage from RNA-seq data.\n\nMcSplicer is a probabilistic model for estimating splice site usages, rather than modeling an individual outcome of a splicin",
+   "operations": [
+    "Alternative splicing prediction",
+    "Exonic splicing enhancer prediction",
+    "RNA-Seq quantification",
+    "Sequence merging",
+    "Splice site prediction"
+   ]
+  },
+  {
+   "biotoolsID": "kwarg",
+   "name": "KwARG",
+   "reason": "no-match",
+   "description": "Parsimonious Reconstruction of Ancestral Recombination Graphs with Recurrent Mutation.\n\nSoftware implementing a parsimony-based heuristic algorithm for reconstructing ancestral recombination graphs (A",
+   "operations": [
+    "Ancestral reconstruction",
+    "Recombination detection"
+   ]
+  },
+  {
+   "biotoolsID": "hippounit",
+   "name": "HippoUnit",
+   "reason": "no-match",
+   "description": "A software tool for the automated testing and systematic comparison of detailed models of hippocampal neurons based on electrophysiological data.\n\nThis package contains validation tests for models of ",
+   "operations": [
+    "Neurite measurement",
+    "Quantification",
+    "Validation"
+   ]
+  },
+  {
+   "biotoolsID": "fm-index",
+   "name": "FM-index",
+   "reason": "no-match",
+   "description": "An optimized FM-index library for nucleotide and amino acid search.\n\nA fast, AVX2 accelerated FM-index library that utilizes windows of SIMD registers to quickly locate exact match kmers in genetic da",
+   "operations": [
+    "Database search",
+    "Genome indexing",
+    "Taxonomic classification",
+    "Text mining",
+    "k-mer counting"
+   ]
+  },
+  {
+   "biotoolsID": "flanker",
+   "name": "Flanker",
+   "reason": "no-match",
+   "description": "A tool for comparative genomics of gene flanking regions.\n\n\nFlanker is a tool for studying the homology of gene-flanking sequences. It will annotate FASTA/multi-FASTA files for specified genes, then w",
+   "operations": [
+    "Gene tree construction",
+    "Sequence assembly",
+    "Sequence clustering"
+   ]
+  },
+  {
+   "biotoolsID": "eyeris",
+   "name": "eyeris",
+   "reason": "no-match",
+   "description": "eyeris is an R framework designed for flexible, extensible, and reproducible pupillometry preprocessing. It provides a complete workflow and addresses the need for standardized and FAIR data handling ",
+   "operations": [
+    "Aggregation",
+    "Splitting",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "ehreact",
+   "name": "EHreact",
+   "reason": "no-match",
+   "description": "Extended Hasse Diagrams for the Extraction and Scoring of Enzymatic Reaction Templates.\n\nA Python package for extracting and scoring reaction templates based on extended Hasse diagrams.",
+   "operations": [
+    "Active site prediction"
+   ]
+  },
+  {
+   "biotoolsID": "diana_fda",
+   "name": "DiAna",
+   "reason": "no-match",
+   "description": "Standardization of drug names in the FDA adverse event reporting system.",
+   "operations": [
+    "Data retrieval",
+    "Imputation",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "cellmaptracer",
+   "name": "CellMAPtracer",
+   "reason": "no-match",
+   "description": "A user-friendly tracking tool for long-term migratory and proliferating cells.",
+   "operations": [
+    "Cell migration analysis",
+    "Phasing",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "calango",
+   "name": "CALANGO",
+   "reason": "hard-excluded:\\bPROSITE\\b|\\bHAMAP\\b|\\bPfam\\b",
+   "description": "CALANGO is a first-principles, phylogeny-aware comparative genomics package to search for annotation terms (e.g Pfam IDs, GO terms or superfamilies), formally described in a dictionary-like structure ",
+   "operations": [
+    "Data retrieval",
+    "Genome annotation",
+    "Genotyping",
+    "Phylogenetic tree annotation"
+   ]
+  },
+  {
+   "biotoolsID": "c-time",
+   "name": "C-TIME",
+   "reason": "no-match",
+   "description": "A System for Predicting Mortality of Patients with COVID-19 Pneumonia at the Time They Require Mechanical Ventilation.",
+   "operations": [
+    "Incident curve plotting",
+    "Peptide immunogenicity prediction",
+    "Regression analysis"
+   ]
+  },
+  {
+   "biotoolsID": "bion-2",
+   "name": "BION-2",
+   "reason": "no-match",
+   "description": "The BION-2 web server predicts non-specifically surface-bound ions. Ions are essential component of the cell and frequently are found bound to various macromolecules, in particular to proteins. A bind",
+   "operations": [
+    "Molecular dynamics",
+    "Phasing",
+    "Protein interaction prediction"
+   ]
+  },
+  {
+   "biotoolsID": "bindkin",
+   "name": "BINDKIN",
+   "reason": "no-match",
+   "description": "BINDKIN (effect of point mutations on the BINDing affinity of protein KINase:ligand complexes) benchmark, contains a of available wild type and mutant kinase:ligand complexes.",
+   "operations": [
+    "Protein modelling",
+    "Variant effect prediction",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "bayesfactorfmri",
+   "name": "BayesFactorFMRI",
+   "reason": "no-match",
+   "description": "Implementing Bayesian second-level fMRI analysis with multiple comparison correction and Bayesian meta-analysis of fMRI images with multiprocessing.",
+   "operations": []
+  },
+  {
+   "biotoolsID": "bait-er",
+   "name": "Bait-ER",
+   "reason": "no-match",
+   "description": "A fully Bayesian approach to estimate selection coefficients from Evolve-and-Resequence time series data.",
+   "operations": [
+    "Genotyping",
+    "Standardisation and normalisation",
+    "Statistical inference"
+   ]
+  },
+  {
+   "biotoolsID": "amvoc",
+   "name": "AMVOC",
+   "reason": "no-match",
+   "description": "AMVOC (Analysis of Mouse VOcal Communication) A deep, unsupervised method for rapid detection, analysis, and classification of ultrasonic vocalizations.",
+   "operations": [
+    "Clustering",
+    "Data retrieval",
+    "Feature extraction"
+   ]
+  },
+  {
+   "biotoolsID": "aimera",
+   "name": "aiMeRA",
+   "reason": "no-match",
+   "description": "A generic modular response analysis R package and its application to estrogen and retinoic acid receptors crosstalk.",
    "operations": [
     "Network analysis",
+    "Quantification"
+   ]
+  },
+  {
+   "biotoolsID": "PRIGSA2",
+   "name": "PRIGSA2",
+   "reason": "no-match",
+   "description": "Improved version of Protein Repeat Identification by Graph Spectral Analysis.\n\nProtein Repeat Identification by Graph Spectral Analysis.\n\nPRIGSA2 is a graph based algorithm which implements knowledge-",
+   "operations": [
+    "Ab initio structure prediction",
+    "Fold recognition",
+    "Protein secondary structure prediction",
+    "Protein structural motif recognition",
+    "Spectral analysis"
+   ]
+  },
+  {
+   "biotoolsID": "OCTAVVS",
+   "name": "OCTAVVS",
+   "reason": "no-match",
+   "description": "A graphical toolbox for high-throughput preprocessing and analysis of vibrational spectroscopy imaging data.\n\nOpen Chemometrics Toolkit for Analysis and Visualization of Vibrational Spectroscopy data.",
+   "operations": [
+    "Clustering",
+    "Image analysis",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "CNAtra",
+   "name": "CNAtra",
+   "reason": "no-match",
+   "description": "Hierarchical Discovery of Large-scale and Focal Copy Number Alterations in Low-coverage Cancer Genomes.",
+   "operations": [
+    "Genotyping"
+   ]
+  },
+  {
+   "biotoolsID": "thoraxe",
+   "name": "ThorAxe",
+   "reason": "no-match",
+   "description": "Assessing Conservation of Alternative Splicing with Evolutionary Splicing Graphs.",
+   "operations": [
+    "Alternative splicing prediction",
+    "Global alignment",
+    "Phylogenetic reconstruction"
+   ]
+  },
+  {
+   "biotoolsID": "surfmap",
+   "name": "SURFMAP",
+   "reason": "no-match",
+   "description": "SURFMAP is a free standalone and easy-to-use software that enables the fast and automated 2-D projection of either predefined features of protein surface (electrostatic potential, Kyte-Doolittle hydro",
+   "operations": [
+    "Mapping",
+    "Molecular surface calculation",
+    "Molecular surface comparison",
+    "Quantification"
+   ]
+  },
+  {
+   "biotoolsID": "pheniqs",
+   "name": "Pheniqs",
+   "reason": "no-match",
+   "description": "Pheniqs is a flexible generic barcode classifier for high-throughput next-gen sequencing that caters to a wide variety of experimental designs and has been designed for efficient data processing. It i",
+   "operations": [
+    "Base-calling",
+    "DNA barcoding",
+    "Demultiplexing"
+   ]
+  },
+  {
+   "biotoolsID": "peppro-rna",
+   "name": "PEPPRO",
+   "reason": "no-match",
+   "description": "Quality control and processing of nascent RNA profiling data.\n\nPEPPRO is a pipeline for nascent RNA sequencing data. It can process PRO-seq, GRO-seq, and ChRO-seq data and is optimized on unique featu",
+   "operations": [
+    "Expression analysis",
+    "Sequence trimming",
+    "Validation",
+    "k-mer counting"
+   ]
+  },
+  {
+   "biotoolsID": "pantax",
+   "name": "PanTax",
+   "reason": "no-match",
+   "description": "PanTax is a pangenome graph-based taxonomic profiler designed for strain-level metagenomic profiling, compatible with both short and long reads and capable of analyzing single or multiple species. It ",
+   "operations": [
+    "Expression analysis",
+    "Genotyping",
+    "Haplotype mapping",
+    "Taxonomic classification",
+    "k-mer counting"
+   ]
+  },
+  {
+   "biotoolsID": "odc-tbi",
+   "name": "ODC-TBI",
+   "reason": "no-match",
+   "description": "ODC-TBI is a Open Data Commons for Preclinical Traumatic Brain Injury Research. The ODC-TBI accelerates progress in pre-clinical TBI research through sharing and re-using data generated by the ODC-TBI",
+   "operations": [
+    "Aggregation",
+    "Essential dynamics",
+    "Principal component visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "nmj-analyser",
+   "name": "NMJ-Analyser",
+   "reason": "no-match",
+   "description": "High-throughput morphological screening of neuromuscular junctions identifies subtle changes in mouse neuromuscular disease models.\n\nNMJ-Analyser requires NMJs to be separated by at least 20um. Images",
+   "operations": [
+    "Principal component visualisation",
+    "Quantification",
+    "Splitting"
+   ]
+  },
+  {
+   "biotoolsID": "konezumi-aid",
+   "name": "KOnezumi-AID",
+   "reason": "no-match",
+   "description": "KOnezumi-AID is a command-line tool designed for gRNA design in Target-AID mediated genome editing, facilitating the creation of multiplex knockouts by inducing premature termination codons or exon sk",
+   "operations": []
+  },
+  {
+   "biotoolsID": "fabric-cancer-portal",
+   "name": "FABRIC Cancer Portal",
+   "reason": "no-match",
+   "description": "FABRIC Cancer Portal is a comprehensive catalogue of human coding genes in cancer based on the FABRIC framework. FABRIC quantifies the selection of genes in tumor and weighs their evidence for being c",
+   "operations": [
+    "Database search",
+    "Gene prediction"
+   ]
+  },
+  {
+   "biotoolsID": "biometall",
+   "name": "BioMetAll",
+   "reason": "no-match",
+   "description": "BioMetAll is a command line application to allow the identification of metal-binding sites in proteins from backbone preorganization.",
+   "operations": [
+    "Backbone modelling",
+    "Ligand-binding site prediction",
+    "Metal-binding site prediction",
+    "Molecular docking"
+   ]
+  },
+  {
+   "biotoolsID": "batman-scrna",
+   "name": "BATMAN",
+   "reason": "no-match",
+   "description": "BATMAN is a novel tool for batch effect correction (integration) of single-cell RNA-Seq datasets.",
+   "operations": [
+    "Expression analysis",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "I-Impute",
+   "name": "I-Impute",
+   "reason": "no-match",
+   "description": "A self-consistent method to impute single cell RNA sequencing data | I-Impute is a \u201cself-consistent\u201d method method to impute scRNA-seq data. I-Impute leverages continuous similarities and dropout prob",
+   "operations": [
+    "Essential dynamics",
+    "Imputation"
+   ]
+  },
+  {
+   "biotoolsID": "varlociraptor",
+   "name": "varlociraptor",
+   "reason": "no-match",
+   "description": "Enhancing sensitivity and controlling false discovery rate in somatic indel discovery | Varlociraptor is a flexible, uncertainty-aware variant calling framework with parameter free filtration via FDR ",
+   "operations": [
+    "Indel detection",
+    "Variant calling",
+    "Variant filtering"
+   ]
+  },
+  {
+   "biotoolsID": "talc",
+   "name": "TALC",
+   "reason": "no-match",
+   "description": "Transcript-level Aware Long Read Correction.\n\nTALC: Transcription-Aware Long Read Correction.",
+   "operations": [
+    "De-novo assembly",
+    "Transcriptome assembly",
+    "k-mer counting"
+   ]
+  },
+  {
+   "biotoolsID": "strspy",
+   "name": "STRspy",
+   "reason": "no-match",
+   "description": "A alignment and quantification-based state-of-the-art method, short tandem repeat (STR) detection calling tool designed specifically for long-read sequencing reads such as from Oxford nanopore technol",
+   "operations": [
+    "Base-calling",
+    "Genotyping",
+    "SNP detection"
+   ]
+  },
+  {
+   "biotoolsID": "rMSIcleanup",
+   "name": "rMSIcleanup",
+   "reason": "hard-excluded:\\bmass spectrometr|\\bLC-MS\\b|\\",
+   "description": "An open-source tool for matrix-related peak annotation in mass spectrometry imaging and its application to silver-assisted laser desorption/ionization.\n\nAutomated annotation of matrix-related signals ",
+   "operations": [
+    "Essential dynamics",
+    "Image annotation",
+    "Peak detection",
+    "Principal component visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "pacific",
+   "name": "PACIFIC",
+   "reason": "no-match",
+   "description": "A lightweight deep-learning classifier of SARS-CoV-2 and co-infecting RNA viruses.\n\nPACIFIC: A lightweight deep-learning classifier of SARS-CoV-2 and co-infecting viral sequences.",
+   "operations": [
+    "Data handling",
+    "PCR primer design",
+    "Reverse complement"
+   ]
+  },
+  {
+   "biotoolsID": "kincore",
+   "name": "Kincore",
+   "reason": "no-match",
+   "description": "A web resource for structural classification of protein kinases and their inhibitors.\n\nUse the following command to create a virtual enviroment and install the necessary packages.",
+   "operations": [
+    "Molecular dynamics",
+    "Residue distance calculation",
+    "Salt bridge calculation",
+    "Side chain modelling",
+    "Structure classification"
+   ]
+  },
+  {
+   "biotoolsID": "havoc",
+   "name": "HaVoC",
+   "reason": "no-match",
+   "description": "Bioinformatic pipeline for reference-based consensus assembly and lineage assignment for SARS-CoV-2 sequences.\n\nHAVoC, a bioinformatic pipeline for reference-based consensus assembly and lineage assig",
+   "operations": [
+    "Query and retrieval",
+    "Sequence alignment",
+    "Sequence assembly",
+    "Variant calling"
+   ]
+  },
+  {
+   "biotoolsID": "enzymclass",
+   "name": "EnZymClass",
+   "reason": "no-match",
+   "description": "Substrate specificity prediction tool of plant acyl-ACP thioesterases based on Ensemble Learning.",
+   "operations": [
+    "Feature extraction",
+    "PTM site prediction",
+    "Protein function prediction"
+   ]
+  },
+  {
+   "biotoolsID": "3D-Cardiomics",
+   "name": "3D-Cardiomics",
+   "reason": "no-match",
+   "description": "3D Cardiomics is a web application that enables the viewing of the 3D transcriptome of the human heart.",
+   "operations": [
+    "Differential gene expression analysis",
+    "Expression profile clustering",
+    "Treemap visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "strongestpath",
+   "name": "StrongestPath",
+   "reason": "no-match",
+   "description": "a Cytoscape application for protein-protein interaction analysis.\n\nAn application for protein-protein interaction analysis.\n\n\n\nStrongestPath is a Cytoscape 3 application that enables to look for one o",
+   "operations": [
+    "Network analysis",
+    "Protein-protein binding site prediction",
+    "Protein-protein interaction analysis"
+   ]
+  },
+  {
+   "biotoolsID": "pydca",
+   "name": "pydca",
+   "reason": "no-match",
+   "description": "a comprehensive software for Direct Coupling Analysis of RNA and Protein Sequences.\n\nDirect coupling analysis software for protein and RNA sequences.\n\npydca is Python implementation of direct coupling",
+   "operations": [
+    "Data retrieval",
+    "Residue contact prediction",
+    "Sequence trimming"
+   ]
+  },
+  {
+   "biotoolsID": "amfinder",
+   "name": "AMFinder",
+   "reason": "no-match",
+   "description": "The Automatic Mycorrhiza Finder (AMFinder) allows for automatic computer vision-based identification and quantification of AM fungal colonisation and intraradical hyphal structures on ink-stained root",
+   "operations": [
+    "Image annotation",
+    "Network analysis",
+    "Quantification"
+   ]
+  },
+  {
+   "biotoolsID": "Rhapsody",
+   "name": "Rhapsody",
+   "reason": "no-match",
+   "description": "Pathogenicity prediction of human missense variants based on protein sequence, structure and dynamics | computationally predicting effects of saturation mutagenesis | In silico saturation mutagenesis ",
+   "operations": [
+    "Protein modelling",
+    "Variant effect prediction",
+    "Virulence prediction"
+   ]
+  },
+  {
+   "biotoolsID": "vimic",
+   "name": "ViMIC",
+   "reason": "no-match",
+   "description": "A Database of Human Disease-related Virus Mutations, Integration Sites and Cis-effects.\n\n Molecular mechanisms of virus-related diseases involve multiple factors, including viral mutation accumulation",
+   "operations": [
+    "Data retrieval",
+    "Database search",
+    "Genome visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "pyinknife2",
+   "name": "PyInKnife2",
+   "reason": "no-match",
+   "description": "PyInteraph2 and PyInKnife2 to analyze networks in protein structural ensembles.\n\nPyInKnife2 is a set of Python scripts to run an updated version of the PyInKnife pipeline [ for Protein Structure Netwo",
+   "operations": [
+    "Aggregation",
+    "Network visualisation",
+    "Protein interaction network analysis",
+    "Salt bridge calculation",
+    "Simulation analysis"
+   ]
+  },
+  {
+   "biotoolsID": "predector-pathogens",
+   "name": "Predector",
+   "reason": "no-match",
+   "description": "Predector is an automated and combinative method for the predictive ranking of candidate effector proteins of fungal plant-pathogens.",
+   "operations": [
+    "Aggregation",
+    "Protein feature detection",
+    "Subcellular localisation prediction",
+    "Virulence prediction"
+   ]
+  },
+  {
+   "biotoolsID": "foldgo",
+   "name": "FoldGO",
+   "reason": "no-match",
+   "description": "FoldGO is a web tool for fold-change-specific functional enrichment analysis of transcriptome. FoldGO identifies gene ontology (GO) terms specifically enriched in sets of genes with a similar fold-cha",
+   "operations": [
+    "Differential gene expression analysis",
+    "Gene-set enrichment analysis",
+    "Quantification"
+   ]
+  },
+  {
+   "biotoolsID": "dnascent",
+   "name": "DNAscent",
+   "reason": "no-match",
+   "description": "DNAscent is a software for detecting contiguous regions of base analogues incorporated in Oxford Nanopore reads. It is able to detect replication forks in Nanopore sequencing data with deep learning.",
+   "operations": []
+  },
+  {
+   "biotoolsID": "apa-scan",
+   "name": "APA-Scan",
+   "reason": "no-match",
+   "description": "APA-Scan detects the potential Alternative Polyadenylation (APA) events in the downstream 3'-UTR of a gene among two different biological conditions.\n\nAPA-Scan is a python tool which can be downloaded",
+   "operations": [
+    "PolyA signal detection",
+    "RNA-Seq quantification",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "deerect-apa",
+   "name": "DeeReCT-APA",
+   "reason": "no-match",
+   "description": "DeeReCT-APA is a tool for prediction of alternative polyadenylation site usage through deep learning.",
+   "operations": [
+    "PolyA signal detection",
+    "Quantification",
+    "Regression analysis",
+    "Variant effect prediction"
+   ]
+  },
+  {
+   "biotoolsID": "penguin",
+   "name": "Penguin",
+   "reason": "excluded:\\bepitranscriptom|\\bRNA methylat",
+   "description": "Penguin is a tool for predicting pseudouridine sites in direct RNA nanopore sequencing data. The penguin tool needs as input a fast5 path and if you don't provide a sam file you have to provide a refe",
+   "operations": [
+    "Base-calling",
+    "Feature extraction",
+    "Splitting"
+   ]
+  },
+  {
+   "biotoolsID": "okseqhmm",
+   "name": "OKseqHMM",
+   "reason": "no-match",
+   "description": "A R package for profiling OK-Seq data to study the genome-wide DNA Replication Fork Directionality (RFD).",
+   "operations": [
+    "Gene expression profiling",
+    "Splitting",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "proteinfer",
+   "name": "ProteInfer",
+   "reason": "no-match",
+   "description": "ProteInfer is an approach for predicting the functional properties of protein sequences using deep neural networks.",
+   "operations": [
+    "Network analysis",
+    "Protein function prediction",
+    "Protein identification"
+   ]
+  },
+  {
+   "biotoolsID": "epidope",
+   "name": "EpiDope",
+   "reason": "hard-excluded:\\bMHC (class )?(I|II)\\b|\\bepit",
+   "description": "EpiDope is a deep neural network for linear B-cell epitope prediction.",
+   "operations": [
+    "Epitope mapping",
+    "Network analysis",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "ltr-finder-p",
+   "name": "LTR-FINDER-P",
+   "reason": "hard-excluded:\\bretroposon|\\bretrotransposon",
+   "description": "Parallelization of LTR_FINDER enabling rapid identification of long terminal repeat retrotransposons | A parallel wrapper for LTR_FINDER | ~ ~ ~ Run LTR_FINDER in parallel ~ ~ ~ | This is a Perl wrapp",
+   "operations": []
+  },
+  {
+   "biotoolsID": "grad-seq",
+   "name": "Grad-seq",
+   "reason": "no-match",
+   "description": "Analysis of a photosynthetic cyanobacterium rich in internal membrane systems via gradient profiling by sequencing (Grad-seq).\n\nAnalysis-of-a-photosynthetic-cyanobacterium-rich-in-internal-membrane-sy",
+   "operations": [
+    "Expression analysis",
+    "Sequence trimming",
+    "Target-Decoy"
+   ]
+  },
+  {
+   "biotoolsID": "decrippter",
+   "name": "decRiPPter",
+   "reason": "no-match",
+   "description": "Integration of machine learning and pan-genomics expands the biosynthetic landscape of RiPP natural products.\n\ndecRiPPter (Data-driven Exploratory Class-independent RiPP TrackER).\n\nAlexander M. Kloost",
+   "operations": [
+    "Clustering",
+    "Fold recognition",
+    "Operon prediction"
+   ]
+  },
+  {
+   "biotoolsID": "TEsorter",
+   "name": "TEsorter",
+   "reason": "excluded:\\bretroposon|\\bretrotransposon|\\",
+   "description": "lineage-level classification of transposable elements using conserved protein domains.\n\nNote: do not move or hard link TEsorter.py alone to anywhere else, as it rely on database/ and bin/. You can add",
+   "operations": [
+    "Phylogenetic tree reconstruction"
+   ]
+  },
+  {
+   "biotoolsID": "Nanocompore",
+   "name": "Nanocompore",
+   "reason": "no-match",
+   "description": "RNA modifications detection by comparative Nanopore direct RNA sequencing.\n\nRNA modifications detection from Nanopore dRNA-Seq data.\n\nNanocompore identifies differences in ONT nanopore sequencing raw ",
+   "operations": [
+    "Genotyping",
+    "PolyA signal detection",
+    "Post-translation modification site prediction",
+    "k-mer counting"
+   ]
+  },
+  {
+   "biotoolsID": "movics",
+   "name": "MOVICS",
+   "reason": "no-match",
+   "description": "An R package for multi-omics integration and visualization in cancer subtyping.\n\nMulti-Omics integration and VIsualization in Cancer Subtyping.\n\nThe goal of MOVICS is to provide a unified interface fo",
+   "operations": [
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "cellpose",
+   "name": "Cellpose",
+   "reason": "no-match",
+   "description": "Cellpose is a generalist algorithm for cellular segmentation.",
+   "operations": [
+    "Microscope image visualisation",
+    "Neurite measurement",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "cellrank",
+   "name": "CellRank",
+   "reason": "no-match",
+   "description": "CellRank is a package for mapping the fate of single cells in diverse scenarios, including perturbations such as regeneration or disease, for which direction is unknown. The approach combines the robu",
+   "operations": [
+    "Essential dynamics",
+    "Expression analysis",
+    "Mapping",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "lmabc",
+   "name": "lmabc (Linear Regression with Abundance-Based Constraints)",
+   "reason": "no-match",
+   "description": "lmabc is an R package implementing an estimation scheme using Abundance-Based Constraints (ABCs) for linear regression, enabling the discovery of heterogeneous, group-specific effects (e.g., by race o",
+   "operations": [
+    "Power test",
+    "Regression analysis",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "asreview",
+   "name": "ASReview: AI-assisted Systematic Review Screening Tool",
+   "reason": "no-match",
+   "description": "ASReview is an open-source, AI-assisted tool designed to streamline large-scale evidence synthesis by automating systematic review screening. It uses machine learning to screen vast numbers of records",
+   "operations": [
+    "Anonymisation",
+    "Data retrieval",
+    "Phasing"
+   ]
+  },
+  {
+   "biotoolsID": "velot",
+   "name": "VelOT: Kinetic-free RNA velocity inference",
+   "reason": "no-match",
+   "description": "VelOT is a kinetic-free framework that infers RNA velocity by treating cellular dynamics as a geometry and transport problem. It uses optimal transport, flow-field smoothing, and VAMP coarse-graining ",
+   "operations": [
+    "Gene expression profiling",
+    "Quantification"
+   ]
+  },
+  {
+   "biotoolsID": "smurf",
+   "name": "SMURF: Soft-Segmentation for Spatial Transcriptomics",
+   "reason": "no-match",
+   "description": "SMURF is a deep learning framework that performs soft segmentation of VisiumHD spatial transcriptomic data. It accurately assigns gene transcripts from capture spots to nearby nuclei and unrolls compl",
+   "operations": [
+    "Essential dynamics",
+    "Expression profile clustering",
+    "Gene expression profiling"
+   ]
+  },
+  {
+   "biotoolsID": "cyclevi",
+   "name": "CycleVI",
+   "reason": "no-match",
+   "description": "CycleVI is a deep generative model that disentangles cell cycle-driven variation from other signals in single-cell RNA sequencing (scRNA-seq) data using a dedicated circular latent subspace. It provid",
+   "operations": [
+    "Phasing",
     "Protein structure validation",
+    "Regression analysis"
+   ]
+  },
+  {
+   "biotoolsID": "minimorph",
+   "name": "miniMORPH: Morphometry Pipeline for Low-Field MRI in Infants",
+   "reason": "no-match",
+   "description": "miniMORPH is an open-source pipeline for automated brain volumetry, specifically designed for ultra-low-field (ULF) T2-weighted MRI scans acquired across infancy and toddlerhood.",
+   "operations": [
+    "Image analysis"
+   ]
+  },
+  {
+   "biotoolsID": "aegis",
+   "name": "AEGIS: Annotation Extraction Genomic Integration Suite",
+   "reason": "hard-excluded:\\bortholog(y|ue|s)? (inference",
+   "description": "AEGIS is a Python-based toolkit designed for the manipulation, standardization, and integration of complex genomic annotations (GFF3/GTF). It facilitates advanced comparative genomic analysis, includi",
+   "operations": [
+    "Data retrieval",
+    "Genome annotation",
+    "Scaffolding"
+   ]
+  },
+  {
+   "biotoolsID": "te-seq",
+   "name": "TE-Seq: Analysis of LINE-1 Retrotransposon Activity in Senescence",
+   "reason": "hard-excluded:\\bretroposon|\\bretrotransposon",
+   "description": "TE-Seq is a pipeline designed to analyze full-length intergenic LINE-1 retrotransposon elements (L1HS) using Nanopore DNA sequencing data. It facilitates the characterization of retrotransposition com",
+   "operations": [
+    "Differential gene expression profiling",
+    "Heat map generation",
+    "Pathway analysis"
+   ]
+  },
+  {
+   "biotoolsID": "namphora",
+   "name": "NAMPHORA: Northern African Pollen Database",
+   "reason": "no-match",
+   "description": "NAMPHORA is a comprehensive, machine-readable database compiling fossil and modern pollen records, alongside standardized plant functional traits and ecological information for Northern Africa. It sup",
+   "operations": [
+    "Data retrieval",
+    "Standardisation and normalisation",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "sequenoscope",
+   "name": "Sequenoscope",
+   "reason": "no-match",
+   "description": "Sequenoscope is a modular bioinformatics pipeline designed for analyzing Oxford Nanopore Technologies (ONT) adaptive sampling sequencing data. It features modules for filtering raw reads, generating s",
+   "operations": [
+    "DNA barcoding",
+    "Read mapping",
+    "Sample comparison",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "emusort",
+   "name": "EMUsort",
+   "reason": "no-match",
+   "description": "EMUsort is an enhanced software package designed for high-performance spike sorting of motor unit action potentials (MUAPs) from intramuscular recordings. It is an extension of Kilosort4 optimized for",
+   "operations": [
+    "Quantification",
+    "Scatter plot plotting"
+   ]
+  },
+  {
+   "biotoolsID": "metatracer",
+   "name": "MetaTracer: Nucleotide Alignment for Metatranscriptomic Analysis",
+   "reason": "no-match",
+   "description": "MetaTracer is a nucleotide alignment-based framework that analyzes complex bacterial metatranscriptomic data. It assigns reads to both taxonomic groups and expressed genes in a single pass, preserving",
+   "operations": [
+    "Differential gene expression profiling",
+    "Read mapping",
+    "Taxonomic classification"
+   ]
+  },
+  {
+   "biotoolsID": "vicast",
+   "name": "VICAST: Viral Genome Annotation and Variant Toolkit",
+   "reason": "no-match",
+   "description": "VICAST is an integrated software suite designed for viral cultured passage studies, combining semi-automated genome annotation with low-frequency variant calling. It supports diverse genome types and ",
+   "operations": [
+    "Genome annotation",
+    "Validation",
+    "Variant calling"
+   ]
+  },
+  {
+   "biotoolsID": "rinpy",
+   "name": "RinPy: Python Package for Residue Interaction Network Modeling",
+   "reason": "hard-excluded:\\bdocking\\b|\\bmolecular dynami",
+   "description": "RinPy is a Python package and GUI designed to analyze the residue interaction network (RIN) of protein structures and molecular dynamics trajectories. It calculates centrality measures (degree, closen",
+   "operations": [
+    "Ligand-binding site prediction",
+    "Molecular dynamics",
+    "Protein interaction network prediction",
+    "Residue contact prediction",
+    "Small molecule design"
+   ]
+  },
+  {
+   "biotoolsID": "sharkmer",
+   "name": "sharkmer",
+   "reason": "no-match",
+   "description": "sharkmer is a command-line tool that implements an in silico PCR (sPCR) method for the targeted assembly of specific genomic regions using raw sequence reads. It leverages PCR primer optimization to q",
+   "operations": [
+    "De-novo assembly",
+    "Genome assembly",
+    "PCR primer design",
+    "Sequence trimming",
+    "k-mer counting"
+   ]
+  },
+  {
+   "biotoolsID": "nclusion",
+   "name": "NCLUSION (Nonparametric Clustering for scRNA-seq)",
+   "reason": "no-match",
+   "description": "NCLUSION is a nonparametric infinite mixture model designed for single-cell RNA-seq data analysis. It performs scalable clustering and simultaneously identifies biologically robust marker genes for ch",
+   "operations": [
+    "Clustering",
+    "Enrichment analysis",
+    "Essential dynamics",
+    "Gene expression profiling",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "5pseq_explorer",
+   "name": "5PSeq Explorer",
+   "reason": "no-match",
+   "description": "5PSeq Explorer is a web-based platform for the systematic, interactive analysis of co-translational mRNA decay and ribosome dynamics using 5'P-tagged mRNA decay intermediates (Degradome sequencing/5PS",
+   "operations": [
+    "Codon usage table generation",
+    "Standardisation and normalisation",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "mmc",
+   "name": "MMC+: Modular Framework for Scalable Drift Monitoring",
+   "reason": "no-match",
+   "description": "MMC+ is a modular framework designed for continuous, scalable drift monitoring of AI models in medical imaging. It uses multi-modal data concordance (MMC) to detect data shifts in real-world healthcar",
+   "operations": [
+    "Aggregation"
+   ]
+  },
+  {
+   "biotoolsID": "dominosignal",
+   "name": "dominoSignal",
+   "reason": "no-match",
+   "description": "dominoSignal is an R package designed for single-cell RNA sequencing (scRNAseq) analysis, specifically for inferring and testing differential cell signaling and cell-cell communication through ligand-",
+   "operations": [
+    "Clustering",
+    "Gene expression profiling",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "mrangr",
+   "name": "mrangr: Mechanistic Metacommunity Simulator",
+   "reason": "no-match",
+   "description": "mrangr is an R package that provides a mechanistic, forward simulator for generating synthetic, spatially explicit metacommunity data. It allows researchers to test theoretical ecological models drive",
+   "operations": [
+    "Ecological modelling",
+    "Simulated gene expression data generation",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "metaconvert",
+   "name": "metaConvert: Automated Effect Size Calculation and Conversion",
+   "reason": "no-match",
+   "description": "metaConvert is an open-source R package and web tool suite designed for meta-analysis, automating the calculation and flexible conversion of multiple effect size measures and detecting data extraction",
+   "operations": [
+    "Aggregation",
+    "Data retrieval",
+    "Imputation",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "insitupy",
+   "name": "InSituPy",
+   "reason": "no-match",
+   "description": "InSituPy is a Python package designed for analyzing single-cell spatial transcriptomics data. It provides a structured framework for integrating diverse data modalities and enabling scalable, multi-sa",
+   "operations": [
+    "Gene expression profiling",
+    "Standardisation and normalisation",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "encori",
+   "name": "ENCORI",
+   "reason": "hard-excluded:\\bRNA[- ]binding protein|\\bRBP",
+   "description": "ENCORI (Encyclopedia of RNA Interactomes) is a web-accessible database portal for searching AGO CLIP- and RBP CLIP-supported RNA interactions across mRNAs, lncRNAs, circRNAs, pseudogenes, small RNAs a",
+   "operations": [
+    "Differential gene expression profiling",
+    "Expression correlation analysis",
+    "Gene-set enrichment analysis",
+    "Molecular docking",
+    "Weighted correlation network analysis"
+   ]
+  },
+  {
+   "biotoolsID": "dorm",
+   "name": "DORM",
+   "reason": "no-match",
+   "description": "DORM (Database of Recurrent Mutations) is a web application for browsing recurrent somatic mutations in cancers, derived exclusively from whole-genome and whole-exome sequencing data to provide unbias",
+   "operations": [
+    "Anonymisation",
+    "Data retrieval",
+    "Database search",
+    "Variant calling",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "cncfinder",
+   "name": "cncFinder",
+   "reason": "no-match",
+   "description": "cncFinder is a graph-attention-network-based web tool that identifies bifunctional long non-coding RNAs by transforming lncRNA sequences into k-mer graphs with Word2Vec-encoded node features, providin",
+   "operations": [
+    "Feature extraction",
+    "Network analysis",
+    "RNA secondary structure prediction"
+   ]
+  },
+  {
+   "biotoolsID": "gpcract",
+   "name": "GPCRact",
+   "reason": "no-match",
+   "description": "GPCRact is a structure-aware graph neural network framework that predicts ligand-induced GPCR activity by modeling allosteric communication from heavy-atom coordinates of binding- and allosteric-site ",
+   "operations": [
+    "Sequence classification",
+    "Transmembrane protein prediction",
+    "Virtual screening"
+   ]
+  },
+  {
+   "biotoolsID": "rnadecay",
+   "name": "RNAdecay",
+   "reason": "no-match",
+   "description": "RNA degradation is monitored through measurement of RNA abundance after inhibiting RNA synthesis. This package has functions and example scripts to facilitate (1) data normalization, (2) data modeling",
+   "operations": [
+    "Differential gene expression profiling",
+    "Regression analysis",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "ogre",
+   "name": "OGRE",
+   "reason": "no-match",
+   "description": "OGRE calculates overlap between user defined genomic region datasets. Any regions can be supplied i.e. genes, SNPs, or reads from sequencing experiments. Key numbers help analyse the extend of overlap",
+   "operations": [
+    "Data parsing",
+    "Genome annotation",
     "Visualisation"
    ]
   },
@@ -3570,14 +4824,14 @@
    ]
   },
   {
-   "biotoolsID": "tximeta",
-   "name": "tximeta",
+   "biotoolsID": "deepnci",
+   "name": "DeepNCI",
    "reason": "no-match",
-   "description": "Transcript quantification import from Salmon and other quantifiers with automatic attachment of transcript ranges and release information, and other associated metadata. De novo transcriptomes can be ",
+   "description": "A multimodal deep learning model, DeepNCI, is proposed for improving noncovalent interactions (NCIs) calculated via density functional theory (DFT).",
    "operations": [
-    "De-novo assembly",
-    "Protein quantification",
-    "RNA-Seq quantification"
+    "Network analysis",
+    "Protein structure validation",
+    "Visualisation"
    ]
   },
   {
@@ -3884,17 +5138,6 @@
    ]
   },
   {
-   "biotoolsID": "eyeris",
-   "name": "eyeris",
-   "reason": "no-match",
-   "description": "eyeris is an R framework designed for flexible, extensible, and reproducible pupillometry preprocessing. It provides a complete workflow and addresses the need for standardized and FAIR data handling ",
-   "operations": [
-    "Aggregation",
-    "Splitting",
-    "Standardisation and normalisation"
-   ]
-  },
-  {
    "biotoolsID": "prooverlap",
    "name": "ProOvErlap",
    "reason": "no-match",
@@ -3924,19 +5167,6 @@
     "Active site prediction",
     "Essential dynamics",
     "Post-translational modification site prediction"
-   ]
-  },
-  {
-   "biotoolsID": "pantax",
-   "name": "PanTax",
-   "reason": "no-match",
-   "description": "PanTax is a pangenome graph-based taxonomic profiler designed for strain-level metagenomic profiling, compatible with both short and long reads and capable of analyzing single or multiple species. It ",
-   "operations": [
-    "Expression analysis",
-    "Genotyping",
-    "Haplotype mapping",
-    "Taxonomic classification",
-    "k-mer counting"
    ]
   },
   {
@@ -4099,16 +5329,6 @@
    ]
   },
   {
-   "biotoolsID": "rb1",
-   "name": "RB1-LOVD",
-   "reason": "no-match",
-   "description": "The RB1-LOVD database catalogs variants in the RB1 gene, correlating them with pRB protein domains and clinical presentation. It provides data for researchers studying retinoblastoma.",
-   "operations": [
-    "Database search",
-    "Variant calling"
-   ]
-  },
-  {
    "biotoolsID": "sliver07",
    "name": "Sliver07",
    "reason": "no-match",
@@ -4176,16 +5396,6 @@
     "Expression profile clustering",
     "Gene expression profiling",
     "Scatter plot plotting"
-   ]
-  },
-  {
-   "biotoolsID": "simnibs",
-   "name": "SimNIBS",
-   "reason": "no-match",
-   "description": "SimNIBS is an open-source software package for simulating non-invasive brain stimulation, allowing for realistic calculations of electric fields induced by TMS and TES. It includes a lead-free optimiz",
-   "operations": [
-    "Backbone modelling",
-    "Standardisation and normalisation"
    ]
   },
   {
@@ -4271,13 +5481,6 @@
     "Sequence classification",
     "Transmembrane protein prediction"
    ]
-  },
-  {
-   "biotoolsID": "konezumi-aid",
-   "name": "KOnezumi-AID",
-   "reason": "no-match",
-   "description": "KOnezumi-AID is a command-line tool designed for gRNA design in Target-AID mediated genome editing, facilitating the creation of multiplex knockouts by inducing premature termination codons or exon sk",
-   "operations": []
   },
   {
    "biotoolsID": "2cwxy6",
@@ -4476,17 +5679,6 @@
     "PCR primer design",
     "Quantification",
     "Sequence trimming"
-   ]
-  },
-  {
-   "biotoolsID": "sceccdnadb",
-   "name": "scEccDNAdb",
-   "reason": "no-match",
-   "description": "scEccDNAdb is a database containing single-cell eccDNA data from human and mouse, providing comprehensive annotations and online analysis tools. It aims to facilitate research and analysis of eccDNA a",
-   "operations": [
-    "Data retrieval",
-    "Database search",
-    "Visualisation"
    ]
   },
   {
@@ -6388,17 +7580,6 @@
    ]
   },
   {
-   "biotoolsID": "okseqhmm",
-   "name": "OKseqHMM",
-   "reason": "no-match",
-   "description": "A R package for profiling OK-Seq data to study the genome-wide DNA Replication Fork Directionality (RFD).",
-   "operations": [
-    "Gene expression profiling",
-    "Splitting",
-    "Standardisation and normalisation"
-   ]
-  },
-  {
    "biotoolsID": "papolarity",
    "name": "Papolarity",
    "reason": "no-match",
@@ -6427,17 +7608,6 @@
     "Expression correlation analysis",
     "Gene-set enrichment analysis",
     "miRNA expression analysis"
-   ]
-  },
-  {
-   "biotoolsID": "c-time",
-   "name": "C-TIME",
-   "reason": "no-match",
-   "description": "A System for Predicting Mortality of Patients with COVID-19 Pneumonia at the Time They Require Mechanical Ventilation.",
-   "operations": [
-    "Incident curve plotting",
-    "Peptide immunogenicity prediction",
-    "Regression analysis"
    ]
   },
   {
@@ -7172,18 +8342,6 @@
    ]
   },
   {
-   "biotoolsID": "Nanocompore",
-   "name": "Nanocompore",
-   "reason": "no-match",
-   "description": "RNA modifications detection by comparative Nanopore direct RNA sequencing.\n\nRNA modifications detection from Nanopore dRNA-Seq data.\n\nNanocompore identifies differences in ONT nanopore sequencing raw ",
-   "operations": [
-    "Genotyping",
-    "PolyA signal detection",
-    "Post-translation modification site prediction",
-    "k-mer counting"
-   ]
-  },
-  {
    "biotoolsID": "palidis4",
    "name": "PaliDIS4",
    "reason": "no-match",
@@ -7551,17 +8709,6 @@
    ]
   },
   {
-   "biotoolsID": "diana_fda",
-   "name": "DiAna",
-   "reason": "no-match",
-   "description": "Standardization of drug names in the FDA adverse event reporting system.",
-   "operations": [
-    "Data retrieval",
-    "Imputation",
-    "Standardisation and normalisation"
-   ]
-  },
-  {
    "biotoolsID": "operon_finder",
    "name": "Operon Finder",
    "reason": "no-match",
@@ -7748,17 +8895,6 @@
     "PTM site prediction",
     "Parsing",
     "Scaffolding"
-   ]
-  },
-  {
-   "biotoolsID": "ogre",
-   "name": "OGRE",
-   "reason": "no-match",
-   "description": "OGRE calculates overlap between user defined genomic region datasets. Any regions can be supplied i.e. genes, SNPs, or reads from sequencing experiments. Key numbers help analyse the extend of overlap",
-   "operations": [
-    "Genome annotation",
-    "Parsing",
-    "Visualisation"
    ]
   },
   {
@@ -8601,30 +9737,6 @@
    ]
   },
   {
-   "biotoolsID": "ssam-lite",
-   "name": "SSAM-lite",
-   "reason": "no-match",
-   "description": "A light-weight web app for rapid analysis of spatially resolved transcriptomics data.",
-   "operations": [
-    "Aggregation",
-    "Gene expression profiling",
-    "Information extraction",
-    "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "surfmap",
-   "name": "SURFMAP",
-   "reason": "no-match",
-   "description": "SURFMAP is a free standalone and easy-to-use software that enables the fast and automated 2-D projection of either predefined features of protein surface (electrostatic potential, Kyte-Doolittle hydro",
-   "operations": [
-    "Mapping",
-    "Molecular surface calculation",
-    "Molecular surface comparison",
-    "Quantification"
-   ]
-  },
-  {
    "biotoolsID": "virusmed",
    "name": "virusMED",
    "reason": "no-match",
@@ -8665,29 +9777,6 @@
    "description": "A universal platform for annotating and analyzing non-classically secreted proteins of Gram-positive bacteria",
    "operations": [
     "Data handling"
-   ]
-  },
-  {
-   "biotoolsID": "proteinfer",
-   "name": "ProteInfer",
-   "reason": "no-match",
-   "description": "ProteInfer is an approach for predicting the functional properties of protein sequences using deep neural networks.",
-   "operations": [
-    "Network analysis",
-    "Protein function prediction",
-    "Protein identification"
-   ]
-  },
-  {
-   "biotoolsID": "calango",
-   "name": "CALANGO",
-   "reason": "hard-excluded:\\bPROSITE\\b|\\bHAMAP\\b|\\bPfam\\b",
-   "description": "CALANGO is a first-principles, phylogeny-aware comparative genomics package to search for annotation terms (e.g Pfam IDs, GO terms or superfamilies), formally described in a dictionary-like structure ",
-   "operations": [
-    "Data retrieval",
-    "Genome annotation",
-    "Genotyping",
-    "Phylogenetic tree annotation"
    ]
   },
   {
@@ -8855,17 +9944,6 @@
    ]
   },
   {
-   "biotoolsID": "sigtools",
-   "name": "SigTools",
-   "reason": "no-match",
-   "description": "Sigtools is an R-based visualization package, designed to enable the users with limited programming experience to produce statistical plots of continuous genomic data. It consists of several statistic",
-   "operations": [
-    "Aggregation",
-    "Genome annotation",
-    "Genome visualisation"
-   ]
-  },
-  {
    "biotoolsID": "sortn-seq",
    "name": "SorTn-seq",
    "reason": "no-match",
@@ -8967,17 +10045,6 @@
    ]
   },
   {
-   "biotoolsID": "amvoc",
-   "name": "AMVOC",
-   "reason": "no-match",
-   "description": "AMVOC (Analysis of Mouse VOcal Communication) A deep, unsupervised method for rapid detection, analysis, and classification of ultrasonic vocalizations.",
-   "operations": [
-    "Clustering",
-    "Data retrieval",
-    "Feature extraction"
-   ]
-  },
-  {
    "biotoolsID": "aimee",
    "name": "AIMEE",
    "reason": "no-match",
@@ -9029,29 +10096,6 @@
    ]
   },
   {
-   "biotoolsID": "predector-pathogens",
-   "name": "Predector",
-   "reason": "no-match",
-   "description": "Predector is an automated and combinative method for the predictive ranking of candidate effector proteins of fungal plant-pathogens.",
-   "operations": [
-    "Aggregation",
-    "Protein feature detection",
-    "Subcellular localisation prediction",
-    "Virulence prediction"
-   ]
-  },
-  {
-   "biotoolsID": "enzymclass",
-   "name": "EnZymClass",
-   "reason": "no-match",
-   "description": "Substrate specificity prediction tool of plant acyl-ACP thioesterases based on Ensemble Learning.",
-   "operations": [
-    "Feature extraction",
-    "PTM site prediction",
-    "Protein function prediction"
-   ]
-  },
-  {
    "biotoolsID": "eco-collectf",
    "name": "ECO-CollecTF",
    "reason": "no-match",
@@ -9091,17 +10135,6 @@
    "description": "Remote visualization environment for large numerical simulation datasets.",
    "operations": [
     "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "strspy",
-   "name": "STRspy",
-   "reason": "no-match",
-   "description": "A alignment and quantification-based state-of-the-art method, short tandem repeat (STR) detection calling tool designed specifically for long-read sequencing reads such as from Oxford nanopore technol",
-   "operations": [
-    "Base-calling",
-    "Genotyping",
-    "SNP detection"
    ]
   },
   {
@@ -9150,15 +10183,6 @@
    ]
   },
   {
-   "biotoolsID": "ehreact",
-   "name": "EHreact",
-   "reason": "no-match",
-   "description": "Extended Hasse Diagrams for the Extraction and Scoring of Enzymatic Reaction Templates.\n\nA Python package for extracting and scoring reaction templates based on extended Hasse diagrams.",
-   "operations": [
-    "Active site prediction"
-   ]
-  },
-  {
    "biotoolsID": "drugpy",
    "name": "DRUGpy",
    "reason": "no-match",
@@ -9190,39 +10214,6 @@
     "Differential gene expression profiling",
     "Essential dynamics",
     "Principal component visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "pheniqs",
-   "name": "Pheniqs",
-   "reason": "no-match",
-   "description": "Pheniqs is a flexible generic barcode classifier for high-throughput next-gen sequencing that caters to a wide variety of experimental designs and has been designed for efficient data processing. It i",
-   "operations": [
-    "Base-calling",
-    "DNA barcoding",
-    "Demultiplexing"
-   ]
-  },
-  {
-   "biotoolsID": "phastsim",
-   "name": "phastSim",
-   "reason": "no-match",
-   "description": "phastSim is a Python package for efficient simulation of sequence evolution for pandemic-scale datasets. Fast sequence evolution simulation for SARS-CoV-2 phylogenies and other genomic epidemiological",
-   "operations": [
-    "Phylogenetic inference",
-    "Phylogenetic tree comparison",
-    "Phylogenetic tree editing"
-   ]
-  },
-  {
-   "biotoolsID": "penguin",
-   "name": "Penguin",
-   "reason": "excluded:\\bepitranscriptom|\\bRNA methylat",
-   "description": "Penguin is a tool for predicting pseudouridine sites in direct RNA nanopore sequencing data. The penguin tool needs as input a fast5 path and if you don't provide a sam file you have to provide a refe",
-   "operations": [
-    "Base-calling",
-    "Feature extraction",
-    "Splitting"
    ]
   },
   {
@@ -9275,17 +10266,6 @@
    ]
   },
   {
-   "biotoolsID": "odc-tbi",
-   "name": "ODC-TBI",
-   "reason": "no-match",
-   "description": "ODC-TBI is a Open Data Commons for Preclinical Traumatic Brain Injury Research. The ODC-TBI accelerates progress in pre-clinical TBI research through sharing and re-using data generated by the ODC-TBI",
-   "operations": [
-    "Aggregation",
-    "Essential dynamics",
-    "Principal component visualisation"
-   ]
-  },
-  {
    "biotoolsID": "nibna",
    "name": "NIBNA",
    "reason": "no-match",
@@ -9318,15 +10298,6 @@
     "Data retrieval",
     "Database search",
     "Genome visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "torte",
-   "name": "TORTE",
-   "reason": "no-match",
-   "description": "Toolkit for Oscillatory Real-time Tracking and Estimation (TORTE).",
-   "operations": [
-    "Phasing"
    ]
   },
   {
@@ -9547,17 +10518,6 @@
    ]
   },
   {
-   "biotoolsID": "amfinder",
-   "name": "AMFinder",
-   "reason": "no-match",
-   "description": "The Automatic Mycorrhiza Finder (AMFinder) allows for automatic computer vision-based identification and quantification of AM fungal colonisation and intraradical hyphal structures on ink-stained root",
-   "operations": [
-    "Image annotation",
-    "Network analysis",
-    "Quantification"
-   ]
-  },
-  {
    "biotoolsID": "intermetaldb",
    "name": "InterMetalDB",
    "reason": "no-match",
@@ -9604,17 +10564,6 @@
    ]
   },
   {
-   "biotoolsID": "mutanthuntwgs",
-   "name": "MutantHuntWGS",
-   "reason": "no-match",
-   "description": "A Pipeline for Identifying Saccharomyces cerevisiae Mutations.\n\nA bioinformatics pipeline for identification and characterization of mutations in Saccharomyces cerevisiae. MutantHuntWGS compares data,",
-   "operations": [
-    "Genotyping",
-    "Variant calling",
-    "Variant effect prediction"
-   ]
-  },
-  {
    "biotoolsID": "inirf-imaging",
    "name": "Intravascular Near-Infrared Fluorescence (iNIRF) Imaging",
    "reason": "no-match",
@@ -9652,19 +10601,6 @@
     "Analysis",
     "Expression analysis",
     "Standardisation and normalisation"
-   ]
-  },
-  {
-   "biotoolsID": "fm-index",
-   "name": "FM-index",
-   "reason": "no-match",
-   "description": "An optimized FM-index library for nucleotide and amino acid search.\n\nA fast, AVX2 accelerated FM-index library that utilizes windows of SIMD registers to quickly locate exact match kmers in genetic da",
-   "operations": [
-    "Database search",
-    "Genome indexing",
-    "Taxonomic classification",
-    "Text mining",
-    "k-mer counting"
    ]
   },
   {
@@ -9711,19 +10647,6 @@
    ]
   },
   {
-   "biotoolsID": "kincore",
-   "name": "Kincore",
-   "reason": "no-match",
-   "description": "A web resource for structural classification of protein kinases and their inhibitors.\n\nUse the following command to create a virtual enviroment and install the necessary packages.",
-   "operations": [
-    "Molecular dynamics",
-    "Residue distance calculation",
-    "Salt bridge calculation",
-    "Side chain modelling",
-    "Structure classification"
-   ]
-  },
-  {
    "biotoolsID": "semicomprisks",
    "name": "SemiCompRisks",
    "reason": "no-match",
@@ -9732,17 +10655,6 @@
     "Clustering",
     "Incident curve plotting",
     "Regression analysis"
-   ]
-  },
-  {
-   "biotoolsID": "searchpv",
-   "name": "SearcHPV",
-   "reason": "no-match",
-   "description": "SearcHPV detects HPV fusion sites on both human genome and HPV genome.\n\nSearcHPV is able to provide locally assembled contigs for each integration events. It will report at least one and at most two c",
-   "operations": [
-    "PCR primer design",
-    "Sequence assembly",
-    "Structural variation detection"
    ]
   },
   {
@@ -9775,18 +10687,6 @@
     "Gene-set enrichment analysis",
     "Statistical inference",
     "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "havoc",
-   "name": "HaVoC",
-   "reason": "no-match",
-   "description": "Bioinformatic pipeline for reference-based consensus assembly and lineage assignment for SARS-CoV-2 sequences.\n\nHAVoC, a bioinformatic pipeline for reference-based consensus assembly and lineage assig",
-   "operations": [
-    "Query and retrieval",
-    "Sequence alignment",
-    "Sequence assembly",
-    "Variant calling"
    ]
   },
   {
@@ -9860,17 +10760,6 @@
    ]
   },
   {
-   "biotoolsID": "flanker",
-   "name": "Flanker",
-   "reason": "no-match",
-   "description": "A tool for comparative genomics of gene flanking regions.\n\n\nFlanker is a tool for studying the homology of gene-flanking sequences. It will annotate FASTA/multi-FASTA files for specified genes, then w",
-   "operations": [
-    "Gene tree construction",
-    "Sequence assembly",
-    "Sequence clustering"
-   ]
-  },
-  {
    "biotoolsID": "zdog",
    "name": "ZDOG",
    "reason": "no-match",
@@ -9913,17 +10802,6 @@
    ]
   },
   {
-   "biotoolsID": "grad-seq",
-   "name": "Grad-seq",
-   "reason": "no-match",
-   "description": "Analysis of a photosynthetic cyanobacterium rich in internal membrane systems via gradient profiling by sequencing (Grad-seq).\n\nAnalysis-of-a-photosynthetic-cyanobacterium-rich-in-internal-membrane-sy",
-   "operations": [
-    "Expression analysis",
-    "Sequence trimming",
-    "Target-Decoy"
-   ]
-  },
-  {
    "biotoolsID": "palms",
    "name": "PALMS",
    "reason": "no-match",
@@ -9931,17 +10809,6 @@
    "operations": [
     "Peak detection",
     "Standardisation and normalisation"
-   ]
-  },
-  {
-   "biotoolsID": "pacific",
-   "name": "PACIFIC",
-   "reason": "no-match",
-   "description": "A lightweight deep-learning classifier of SARS-CoV-2 and co-infecting RNA viruses.\n\nPACIFIC: A lightweight deep-learning classifier of SARS-CoV-2 and co-infecting viral sequences.",
-   "operations": [
-    "Data handling",
-    "PCR primer design",
-    "Reverse complement"
    ]
   },
   {
@@ -9955,17 +10822,6 @@
    ]
   },
   {
-   "biotoolsID": "vss",
-   "name": "VSS",
-   "reason": "no-match",
-   "description": "Variance-stabilized signals for sequencing-based genomic signals.\nVariance-stabilized signals (VSS) is a signal transformation approach used for eliminating the dependency of data variance from its me",
-   "operations": [
-    "Imputation",
-    "Regression analysis",
-    "Standardisation and normalisation"
-   ]
-  },
-  {
    "biotoolsID": "virusdip",
    "name": "VirusDIP",
    "reason": "no-match",
@@ -9974,17 +10830,6 @@
     "Data retrieval",
     "Database search",
     "Deposition"
-   ]
-  },
-  {
-   "biotoolsID": "vimic",
-   "name": "ViMIC",
-   "reason": "no-match",
-   "description": "A Database of Human Disease-related Virus Mutations, Integration Sites and Cis-effects.\n\n Molecular mechanisms of virus-related diseases involve multiple factors, including viral mutation accumulation",
-   "operations": [
-    "Data retrieval",
-    "Database search",
-    "Genome visualisation"
    ]
   },
   {
@@ -10019,17 +10864,6 @@
     "Coding region prediction",
     "Expression analysis",
     "Standardisation and normalisation"
-   ]
-  },
-  {
-   "biotoolsID": "foldgo",
-   "name": "FoldGO",
-   "reason": "no-match",
-   "description": "FoldGO is a web tool for fold-change-specific functional enrichment analysis of transcriptome. FoldGO identifies gene ontology (GO) terms specifically enriched in sets of genes with a similar fold-cha",
-   "operations": [
-    "Differential gene expression analysis",
-    "Gene-set enrichment analysis",
-    "Quantification"
    ]
   },
   {
@@ -10110,27 +10944,6 @@
    ]
   },
   {
-   "biotoolsID": "nmj-analyser",
-   "name": "NMJ-Analyser",
-   "reason": "no-match",
-   "description": "High-throughput morphological screening of neuromuscular junctions identifies subtle changes in mouse neuromuscular disease models.\n\nNMJ-Analyser requires NMJs to be separated by at least 20um. Images",
-   "operations": [
-    "Principal component visualisation",
-    "Quantification",
-    "Splitting"
-   ]
-  },
-  {
-   "biotoolsID": "fabric-cancer-portal",
-   "name": "FABRIC Cancer Portal",
-   "reason": "no-match",
-   "description": "FABRIC Cancer Portal is a comprehensive catalogue of human coding genes in cancer based on the FABRIC framework. FABRIC quantifies the selection of genes in tumor and weighs their evidence for being c",
-   "operations": [
-    "Database search",
-    "Gene prediction"
-   ]
-  },
-  {
    "biotoolsID": "expath",
    "name": "EXPath",
    "reason": "no-match",
@@ -10159,17 +10972,6 @@
    "description": "A Learning Framework for n-Bit Quantized Neural Networks Toward FPGAs.\n\nThis implementation supports cifar10/cifar100/imagenet.",
    "operations": [
     "Standardisation and normalisation"
-   ]
-  },
-  {
-   "biotoolsID": "epidope",
-   "name": "EpiDope",
-   "reason": "hard-excluded:\\bMHC (class )?(I|II)\\b|\\bepit",
-   "description": "EpiDope is a deep neural network for linear B-cell epitope prediction.",
-   "operations": [
-    "Epitope mapping",
-    "Network analysis",
-    "Visualisation"
    ]
   },
   {
@@ -10251,28 +11053,6 @@
    ]
   },
   {
-   "biotoolsID": "transcriptomereconstructor",
-   "name": "TranscriptomeReconstructoR",
-   "reason": "no-match",
-   "description": "Data-Driven Annotation of Complex Transcriptomes.\n\nTranscriptomeReconstructoR is an R package for data-driven annotation of transcriptomes.",
-   "operations": [
-    "Sequence tag mapping",
-    "Transcriptome assembly",
-    "de Novo sequencing"
-   ]
-  },
-  {
-   "biotoolsID": "trackosome",
-   "name": "Trackosome",
-   "reason": "no-match",
-   "description": "a computational toolbox to study the spatiotemporal dynamics of centrosomes, nuclear envelope and cellular membrane.",
-   "operations": [
-    "Principal component visualisation",
-    "Quantification",
-    "Simulation analysis"
-   ]
-  },
-  {
    "biotoolsID": "dnmf",
    "name": "dNMF",
    "reason": "no-match",
@@ -10283,13 +11063,6 @@
    ]
   },
   {
-   "biotoolsID": "dnascent",
-   "name": "DNAscent",
-   "reason": "no-match",
-   "description": "DNAscent is a software for detecting contiguous regions of base analogues incorporated in Oxford Nanopore reads. It is able to detect replication forks in Nanopore sequencing data with deep learning.",
-   "operations": []
-  },
-  {
    "biotoolsID": "dna-features-viewer",
    "name": "DNA Features Viewer",
    "reason": "no-match",
@@ -10298,27 +11071,6 @@
     "Parsing",
     "Sequence annotation",
     "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "movics",
-   "name": "MOVICS",
-   "reason": "no-match",
-   "description": "An R package for multi-omics integration and visualization in cancer subtyping.\n\nMulti-Omics integration and VIsualization in Cancer Subtyping.\n\nThe goal of MOVICS is to provide a unified interface fo",
-   "operations": [
-    "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "deerect-apa",
-   "name": "DeeReCT-APA",
-   "reason": "no-match",
-   "description": "DeeReCT-APA is a tool for prediction of alternative polyadenylation site usage through deep learning.",
-   "operations": [
-    "PolyA signal detection",
-    "Quantification",
-    "Regression analysis",
-    "Variant effect prediction"
    ]
   },
   {
@@ -10353,28 +11105,6 @@
     "Read pre-processing",
     "Regression analysis",
     "Sequence trimming"
-   ]
-  },
-  {
-   "biotoolsID": "thoraxe",
-   "name": "ThorAxe",
-   "reason": "no-match",
-   "description": "Assessing Conservation of Alternative Splicing with Evolutionary Splicing Graphs.",
-   "operations": [
-    "Alternative splicing prediction",
-    "Global alignment",
-    "Phylogenetic reconstruction"
-   ]
-  },
-  {
-   "biotoolsID": "tensorpac",
-   "name": "Tensorpac",
-   "reason": "no-match",
-   "description": "Tensorpac is an Python open-source toolbox for computing Phase-Amplitude Coupling (PAC) using tensors and parallel computing for an efficient, and highly flexible modular implementation of PAC metrics",
-   "operations": [
-    "Data retrieval",
-    "Phasing",
-    "Standardisation and normalisation"
    ]
   },
   {
@@ -10424,17 +11154,6 @@
    ]
   },
   {
-   "biotoolsID": "talc",
-   "name": "TALC",
-   "reason": "no-match",
-   "description": "Transcript-level Aware Long Read Correction.\n\nTALC: Transcription-Aware Long Read Correction.",
-   "operations": [
-    "De-novo assembly",
-    "Transcriptome assembly",
-    "k-mer counting"
-   ]
-  },
-  {
    "biotoolsID": "deepcla",
    "name": "DeepCLA",
    "reason": "no-match",
@@ -10454,28 +11173,6 @@
     "Feature extraction",
     "PTM site prediction",
     "Protein secondary structure prediction"
-   ]
-  },
-  {
-   "biotoolsID": "decrippter",
-   "name": "decRiPPter",
-   "reason": "no-match",
-   "description": "Integration of machine learning and pan-genomics expands the biosynthetic landscape of RiPP natural products.\n\ndecRiPPter (Data-driven Exploratory Class-independent RiPP TrackER).\n\nAlexander M. Kloost",
-   "operations": [
-    "Clustering",
-    "Fold recognition",
-    "Operon prediction"
-   ]
-  },
-  {
-   "biotoolsID": "strongestpath",
-   "name": "StrongestPath",
-   "reason": "no-match",
-   "description": "a Cytoscape application for protein-protein interaction analysis.\n\nAn application for protein-protein interaction analysis.\n\n\n\nStrongestPath is a Cytoscape 3 application that enables to look for one o",
-   "operations": [
-    "Network analysis",
-    "Protein-protein binding site prediction",
-    "Protein-protein interaction analysis"
    ]
   },
   {
@@ -10566,17 +11263,6 @@
    ]
   },
   {
-   "biotoolsID": "ss3d",
-   "name": "SS3D",
-   "reason": "no-match",
-   "description": "Sequence similarity in 3D for comparison of protein families.\n\nSS3D is a bioinformatics tool for combining sequence and structure alignment data, evaluating the Sequence Similarity in 3D space between",
-   "operations": [
-    "Pairwise sequence alignment",
-    "Protein threading",
-    "Structure alignment"
-   ]
-  },
-  {
    "biotoolsID": "spudnig",
    "name": "SPUDNIG",
    "reason": "no-match",
@@ -10652,19 +11338,6 @@
     "DNA barcoding",
     "Filtering",
     "Sorting"
-   ]
-  },
-  {
-   "biotoolsID": "mcsplicer",
-   "name": "McSplicer",
-   "reason": "no-match",
-   "description": "A probabilistic model for estimating splice site usage from RNA-seq data.\n\nMcSplicer is a probabilistic model for estimating splice site usages, rather than modeling an individual outcome of a splicin",
-   "operations": [
-    "Alternative splicing prediction",
-    "Exonic splicing enhancer prediction",
-    "RNA-Seq quantification",
-    "Sequence merging",
-    "Splice site prediction"
    ]
   },
   {
@@ -10849,16 +11522,6 @@
    ]
   },
   {
-   "biotoolsID": "kwarg",
-   "name": "KwARG",
-   "reason": "no-match",
-   "description": "Parsimonious Reconstruction of Ancestral Recombination Graphs with Recurrent Mutation.\n\nSoftware implementing a parsimony-based heuristic algorithm for reconstructing ancestral recombination graphs (A",
-   "operations": [
-    "Ancestral reconstruction",
-    "Recombination detection"
-   ]
-  },
-  {
    "biotoolsID": "clineplotr",
    "name": "ClinePlotR",
    "reason": "no-match",
@@ -10926,29 +11589,6 @@
    ]
   },
   {
-   "biotoolsID": "cellrank",
-   "name": "CellRank",
-   "reason": "no-match",
-   "description": "CellRank is a package for mapping the fate of single cells in diverse scenarios, including perturbations such as regeneration or disease, for which direction is unknown. The approach combines the robu",
-   "operations": [
-    "Essential dynamics",
-    "Expression analysis",
-    "Mapping",
-    "Standardisation and normalisation"
-   ]
-  },
-  {
-   "biotoolsID": "cellpose",
-   "name": "Cellpose",
-   "reason": "no-match",
-   "description": "Cellpose is a generalist algorithm for cellular segmentation.",
-   "operations": [
-    "Microscope image visualisation",
-    "Neurite measurement",
-    "Standardisation and normalisation"
-   ]
-  },
-  {
    "biotoolsID": "saambe-3d",
    "name": "SAAMBE-3D",
    "reason": "no-match",
@@ -10957,29 +11597,6 @@
     "Protein interaction prediction",
     "Protein-protein binding site prediction",
     "Variant effect prediction"
-   ]
-  },
-  {
-   "biotoolsID": "rvgwas",
-   "name": "rvGWAS",
-   "reason": "no-match",
-   "description": "Efficient and Flexible Integration of Variant Characteristics in Rare Variant Association Studies Using Integrated Nested Laplace Approximation.",
-   "operations": [
-    "Collapsing methods",
-    "Essential dynamics",
-    "Genotyping",
-    "Variant filtering"
-   ]
-  },
-  {
-   "biotoolsID": "cellmaptracer",
-   "name": "CellMAPtracer",
-   "reason": "no-match",
-   "description": "A user-friendly tracking tool for long-term migratory and proliferating cells.",
-   "operations": [
-    "Cell migration analysis",
-    "Phasing",
-    "Standardisation and normalisation"
    ]
   },
   {
@@ -11003,17 +11620,6 @@
     "Differential gene expression analysis",
     "Exonic splicing enhancer prediction",
     "Expression analysis"
-   ]
-  },
-  {
-   "biotoolsID": "bindkin",
-   "name": "BINDKIN",
-   "reason": "no-match",
-   "description": "BINDKIN (effect of point mutations on the BINDing affinity of protein KINase:ligand complexes) benchmark, contains a of available wild type and mutant kinase:ligand complexes.",
-   "operations": [
-    "Protein modelling",
-    "Variant effect prediction",
-    "Visualisation"
    ]
   },
   {
@@ -11114,29 +11720,6 @@
    ]
   },
   {
-   "biotoolsID": "bion-2",
-   "name": "BION-2",
-   "reason": "no-match",
-   "description": "The BION-2 web server predicts non-specifically surface-bound ions. Ions are essential component of the cell and frequently are found bound to various macromolecules, in particular to proteins. A bind",
-   "operations": [
-    "Molecular dynamics",
-    "Phasing",
-    "Protein interaction prediction"
-   ]
-  },
-  {
-   "biotoolsID": "biometall",
-   "name": "BioMetAll",
-   "reason": "no-match",
-   "description": "BioMetAll is a command line application to allow the identification of metal-binding sites in proteins from backbone preorganization.",
-   "operations": [
-    "Backbone modelling",
-    "Ligand-binding site prediction",
-    "Metal-binding site prediction",
-    "Molecular docking"
-   ]
-  },
-  {
    "biotoolsID": "bioaider",
    "name": "BioAider",
    "reason": "no-match",
@@ -11179,42 +11762,12 @@
    ]
   },
   {
-   "biotoolsID": "bayesfactorfmri",
-   "name": "BayesFactorFMRI",
-   "reason": "no-match",
-   "description": "Implementing Bayesian second-level fMRI analysis with multiple comparison correction and Bayesian meta-analysis of fMRI images with multiprocessing.",
-   "operations": []
-  },
-  {
-   "biotoolsID": "batman-scrna",
-   "name": "BATMAN",
-   "reason": "no-match",
-   "description": "BATMAN is a novel tool for batch effect correction (integration) of single-cell RNA-Seq datasets.",
-   "operations": [
-    "Expression analysis",
-    "Visualisation"
-   ]
-  },
-  {
    "biotoolsID": "quadmutnetex",
    "name": "QuaDMutNetEx",
    "reason": "no-match",
    "description": "a method for detecting cancer driver genes with low mutation frequency.\n\nCancer is caused by genetic mutations, but not all somatic mutations in human DNA drive the emergence or growth of cancers. Whi",
    "operations": [
     "Variant calling"
-   ]
-  },
-  {
-   "biotoolsID": "pyinknife2",
-   "name": "PyInKnife2",
-   "reason": "no-match",
-   "description": "PyInteraph2 and PyInKnife2 to analyze networks in protein structural ensembles.\n\nPyInKnife2 is a set of Python scripts to run an updated version of the PyInKnife pipeline [ for Protein Structure Netwo",
-   "operations": [
-    "Aggregation",
-    "Network visualisation",
-    "Protein interaction network analysis",
-    "Salt bridge calculation",
-    "Simulation analysis"
    ]
   },
   {
@@ -11242,26 +11795,6 @@
    ]
   },
   {
-   "biotoolsID": "pybindingcurve",
-   "name": "PyBindingCurve",
-   "reason": "no-match",
-   "description": "PyBindingCurve, simulation and curve fitting to complex binding systems at equilibrium.\n\nPyBindingCurve is a Python package for simulation, plotting and fitting of experimental parameters to protein-l",
-   "operations": [
-    "Protein-ligand docking"
-   ]
-  },
-  {
-   "biotoolsID": "hippounit",
-   "name": "HippoUnit",
-   "reason": "no-match",
-   "description": "A software tool for the automated testing and systematic comparison of detailed models of hippocampal neurons based on electrophysiological data.\n\nThis package contains validation tests for models of ",
-   "operations": [
-    "Neurite measurement",
-    "Quantification",
-    "Validation"
-   ]
-  },
-  {
    "biotoolsID": "pub2tools2020__herbipad",
    "name": "HerbiPAD",
    "reason": "no-match",
@@ -11270,17 +11803,6 @@
     "In vitro selection",
     "Quantification",
     "Sorting"
-   ]
-  },
-  {
-   "biotoolsID": "bait-er",
-   "name": "Bait-ER",
-   "reason": "no-match",
-   "description": "A fully Bayesian approach to estimate selection coefficients from Evolve-and-Resequence time series data.",
-   "operations": [
-    "Genotyping",
-    "Standardisation and normalisation",
-    "Statistical inference"
    ]
   },
   {
@@ -11324,17 +11846,6 @@
     "Hydrogen bond calculation",
     "Molecular surface calculation",
     "Virtual screening"
-   ]
-  },
-  {
-   "biotoolsID": "apa-scan",
-   "name": "APA-Scan",
-   "reason": "no-match",
-   "description": "APA-Scan detects the potential Alternative Polyadenylation (APA) events in the downstream 3'-UTR of a gene among two different biological conditions.\n\nAPA-Scan is a python tool which can be downloaded",
-   "operations": [
-    "PolyA signal detection",
-    "RNA-Seq quantification",
-    "Visualisation"
    ]
   },
   {
@@ -11460,18 +11971,6 @@
    ]
   },
   {
-   "biotoolsID": "peppro-rna",
-   "name": "PEPPRO",
-   "reason": "no-match",
-   "description": "Quality control and processing of nascent RNA profiling data.\n\nPEPPRO is a pipeline for nascent RNA sequencing data. It can process PRO-seq, GRO-seq, and ChRO-seq data and is optimized on unique featu",
-   "operations": [
-    "Expression analysis",
-    "Sequence trimming",
-    "Validation",
-    "k-mer counting"
-   ]
-  },
-  {
    "biotoolsID": "pcalistdb",
    "name": "PCaLiStDB",
    "reason": "no-match",
@@ -11534,16 +12033,6 @@
     "Clustering",
     "Network analysis",
     "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "aimera",
-   "name": "aiMeRA",
-   "reason": "no-match",
-   "description": "A generic modular response analysis R package and its application to estrogen and retinoic acid receptors crosstalk.",
-   "operations": [
-    "Network analysis",
-    "Quantification"
    ]
   },
   {
@@ -11759,24 +12248,6 @@
    ]
   },
   {
-   "biotoolsID": "ltr-finder-p",
-   "name": "LTR-FINDER-P",
-   "reason": "hard-excluded:\\bretroposon|\\bretrotransposon",
-   "description": "Parallelization of LTR_FINDER enabling rapid identification of long terminal repeat retrotransposons | A parallel wrapper for LTR_FINDER | ~ ~ ~ Run LTR_FINDER in parallel ~ ~ ~ | This is a Perl wrapp",
-   "operations": []
-  },
-  {
-   "biotoolsID": "3D-Cardiomics",
-   "name": "3D-Cardiomics",
-   "reason": "no-match",
-   "description": "3D Cardiomics is a web application that enables the viewing of the 3D transcriptome of the human heart.",
-   "operations": [
-    "Differential gene expression analysis",
-    "Expression profile clustering",
-    "Treemap visualisation"
-   ]
-  },
-  {
    "biotoolsID": "Dysdera",
    "name": "Dysdera silvatica genome",
    "reason": "no-match",
@@ -11902,17 +12373,6 @@
    ]
   },
   {
-   "biotoolsID": "OCTAVVS",
-   "name": "OCTAVVS",
-   "reason": "no-match",
-   "description": "A graphical toolbox for high-throughput preprocessing and analysis of vibrational spectroscopy imaging data.\n\nOpen Chemometrics Toolkit for Analysis and Visualization of Vibrational Spectroscopy data.",
-   "operations": [
-    "Clustering",
-    "Image analysis",
-    "Visualisation"
-   ]
-  },
-  {
    "biotoolsID": "Notch",
    "name": "Notch",
    "reason": "no-match",
@@ -11941,17 +12401,6 @@
    "description": "VIVA (VIsualization of VAriants) | Julia package powering VIVA, our tool for visualization of genomic variation data. Manual: | VIVA: A VCF File Visualization Tool and VariantVisualization.jl | VIVA C",
    "operations": [
     "Genotyping",
-    "Variant calling",
-    "Variant filtering"
-   ]
-  },
-  {
-   "biotoolsID": "varlociraptor",
-   "name": "varlociraptor",
-   "reason": "no-match",
-   "description": "Enhancing sensitivity and controlling false discovery rate in somatic indel discovery | Varlociraptor is a flexible, uncertainty-aware variant calling framework with parameter free filtration via FDR ",
-   "operations": [
-    "Indel detection",
     "Variant calling",
     "Variant filtering"
    ]
@@ -12052,15 +12501,6 @@
     "Read binning",
     "Sequence trimming",
     "Sequencing error detection"
-   ]
-  },
-  {
-   "biotoolsID": "TEsorter",
-   "name": "TEsorter",
-   "reason": "excluded:\\bretroposon|\\bretrotransposon|\\",
-   "description": "lineage-level classification of transposable elements using conserved protein domains.\n\nNote: do not move or hard link TEsorter.py alone to anywhere else, as it rely on database/ and bin/. You can add",
-   "operations": [
-    "Phylogenetic tree reconstruction"
    ]
   },
   {
@@ -12337,18 +12777,6 @@
    ]
   },
   {
-   "biotoolsID": "rMSIcleanup",
-   "name": "rMSIcleanup",
-   "reason": "hard-excluded:\\bmass spectrometr|\\bLC-MS\\b|\\",
-   "description": "An open-source tool for matrix-related peak annotation in mass spectrometry imaging and its application to silver-assisted laser desorption/ionization.\n\nAutomated annotation of matrix-related signals ",
-   "operations": [
-    "Essential dynamics",
-    "Image annotation",
-    "Peak detection",
-    "Principal component visualisation"
-   ]
-  },
-  {
    "biotoolsID": "RIPper",
    "name": "RIPper",
    "reason": "no-match",
@@ -12356,17 +12784,6 @@
    "operations": [
     "Quantification",
     "Scaffolding"
-   ]
-  },
-  {
-   "biotoolsID": "Rhapsody",
-   "name": "Rhapsody",
-   "reason": "no-match",
-   "description": "Pathogenicity prediction of human missense variants based on protein sequence, structure and dynamics | computationally predicting effects of saturation mutagenesis | In silico saturation mutagenesis ",
-   "operations": [
-    "Protein modelling",
-    "Variant effect prediction",
-    "Virulence prediction"
    ]
   },
   {
@@ -12458,16 +12875,6 @@
    ]
   },
   {
-   "biotoolsID": "I-Impute",
-   "name": "I-Impute",
-   "reason": "no-match",
-   "description": "A self-consistent method to impute single cell RNA sequencing data | I-Impute is a \u201cself-consistent\u201d method method to impute scRNA-seq data. I-Impute leverages continuous similarities and dropout prob",
-   "operations": [
-    "Essential dynamics",
-    "Imputation"
-   ]
-  },
-  {
    "biotoolsID": "ChaperISM",
    "name": "ChaperISM",
    "reason": "no-match",
@@ -12502,17 +12909,6 @@
    ]
   },
   {
-   "biotoolsID": "pydca",
-   "name": "pydca",
-   "reason": "no-match",
-   "description": "a comprehensive software for Direct Coupling Analysis of RNA and Protein Sequences.\n\nDirect coupling analysis software for protein and RNA sequences.\n\npydca is Python implementation of direct coupling",
-   "operations": [
-    "Data retrieval",
-    "Residue contact prediction",
-    "Sequence trimming"
-   ]
-  },
-  {
    "biotoolsID": "HOPS",
    "name": "HOPS",
    "reason": "no-match",
@@ -12541,19 +12937,6 @@
    "reason": "no-match",
    "description": "Hierarchical and Programmable One-Pot Oligosaccharide Synthesis | Auto-CHO is a free-to-use software for providing glycan synthetic solutions by one-pot approach | Auto-CHO is an open source (MIT Lice",
    "operations": []
-  },
-  {
-   "biotoolsID": "PRIGSA2",
-   "name": "PRIGSA2",
-   "reason": "no-match",
-   "description": "Improved version of Protein Repeat Identification by Graph Spectral Analysis.\n\nProtein Repeat Identification by Graph Spectral Analysis.\n\nPRIGSA2 is a graph based algorithm which implements knowledge-",
-   "operations": [
-    "Ab initio structure prediction",
-    "Fold recognition",
-    "Protein secondary structure prediction",
-    "Protein structural motif recognition",
-    "Spectral analysis"
-   ]
   },
   {
    "biotoolsID": "PreSNO",
@@ -12753,15 +13136,6 @@
    "reason": "no-match",
    "description": "Spiking Neural Network of cortico-basal ganglia-thalamus (CBGT) pathways.",
    "operations": []
-  },
-  {
-   "biotoolsID": "CNAtra",
-   "name": "CNAtra",
-   "reason": "no-match",
-   "description": "Hierarchical Discovery of Large-scale and Focal Copy Number Alterations in Low-coverage Cancer Genomes.",
-   "operations": [
-    "Genotyping"
-   ]
   },
   {
    "biotoolsID": "DeTerm",
@@ -13005,17 +13379,6 @@
    ]
   },
   {
-   "biotoolsID": "rnadecay",
-   "name": "RNAdecay",
-   "reason": "no-match",
-   "description": "RNA degradation is monitored through measurement of RNA abundance after inhibiting RNA synthesis. This package has functions and example scripts to facilitate (1) data normalization, (2) data modeling",
-   "operations": [
-    "Differential gene expression analysis",
-    "Regression analysis",
-    "Standardisation and normalisation"
-   ]
-  },
-  {
    "biotoolsID": "gydb",
    "name": "Gypsy Database (GyDB)",
    "reason": "excluded:\\bretroposon|\\bretrotransposon|\\",
@@ -13040,24 +13403,6 @@
    ]
   },
   {
-   "biotoolsID": "xtalk",
-   "name": "Xtalk",
-   "reason": "no-match",
-   "description": "Path-based approach for identifying pairs of pathways that may crosstalk.",
-   "operations": [
-    "Pathway or network prediction"
-   ]
-  },
-  {
-   "biotoolsID": "mutlbsgenedb",
-   "name": "mutLBSgeneDB",
-   "reason": "no-match",
-   "description": "Mutated ligand binding site gene DataBase.",
-   "operations": [
-    "Database search"
-   ]
-  },
-  {
    "biotoolsID": "characteristic_direction_method",
    "name": "Characteristic Direction Method",
    "reason": "no-match",
@@ -13077,6 +13422,24 @@
     "Primer and probe design",
     "Primer removal",
     "Splitting"
+   ]
+  },
+  {
+   "biotoolsID": "xtalk",
+   "name": "Xtalk",
+   "reason": "no-match",
+   "description": "Path-based approach for identifying pairs of pathways that may crosstalk.",
+   "operations": [
+    "Pathway or network prediction"
+   ]
+  },
+  {
+   "biotoolsID": "mutlbsgenedb",
+   "name": "mutLBSgeneDB",
+   "reason": "no-match",
+   "description": "Mutated ligand binding site gene DataBase.",
+   "operations": [
+    "Database search"
    ]
   },
   {
@@ -13188,18 +13551,43 @@
    ]
   },
   {
+   "biotoolsID": "kera",
+   "name": "KERA",
+   "reason": "no-match",
+   "description": "Analysis Tool for Multi-Process, Multi-State Single-Molecule Data.\n\nKERA (Kinetic Event Resolving Algorithm) is a tool for analyzing data which consists of time-series of data at discrete states.",
+   "operations": [
+    "Data handling",
+    "Molecular dynamics",
+    "Sequence assembly",
+    "Sequence trimming",
+    "Simulation analysis"
+   ]
+  },
+  {
+   "biotoolsID": "balrog",
+   "name": "Balrog",
+   "reason": "no-match",
+   "description": "Balrog is a prokaryotic gene finder based on a Temporal Convolutional Network.",
+   "operations": [
+    "Gene prediction",
+    "Genome annotation",
+    "Protein modelling"
+   ]
+  },
+  {
    "biotoolsID": "mol_biology_tools",
    "name": "Mol Biology Tools",
    "reason": "no-match",
-   "description": "Molecular Biology Tools is a free browser-based collection of molecular biology utilities for routine sequence analysis, primer design, Sanger sequencing primer planning, cloning setup, and wet-lab ca",
+   "description": "Mol Biology Tools is a free browser-based suite for sequence analysis, primer design, plasmid editing and wet-lab calculations. Its sequence tools cover PCR and Sanger primer design, primer walking pl",
    "operations": [
     "Coding region prediction",
-    "Genetic code prediction",
     "PCR primer design",
     "Primer and probe design",
     "Protein molecular weight calculation",
     "Restriction site recognition",
-    "Reverse complement"
+    "Reverse complement",
+    "Sequence analysis",
+    "Sequence editing"
    ]
   },
   {
@@ -13597,19 +13985,6 @@
    ]
   },
   {
-   "biotoolsID": "kera",
-   "name": "KERA",
-   "reason": "no-match",
-   "description": "Analysis Tool for Multi-Process, Multi-State Single-Molecule Data.\n\nKERA (Kinetic Event Resolving Algorithm) is a tool for analyzing data which consists of time-series of data at discrete states.",
-   "operations": [
-    "Data handling",
-    "Molecular dynamics",
-    "Sequence assembly",
-    "Sequence trimming",
-    "Simulation analysis"
-   ]
-  },
-  {
    "biotoolsID": "startlink",
    "name": "StartLink+",
    "reason": "no-match",
@@ -13618,17 +13993,6 @@
     "Ab-initio gene prediction",
     "Homology-based gene prediction",
     "Pairwise sequence alignment"
-   ]
-  },
-  {
-   "biotoolsID": "balrog",
-   "name": "Balrog",
-   "reason": "no-match",
-   "description": "Balrog is a prokaryotic gene finder based on a Temporal Convolutional Network.",
-   "operations": [
-    "Gene prediction",
-    "Genome annotation",
-    "Protein modelling"
    ]
   },
   {
@@ -13730,6 +14094,16 @@
    ]
   },
   {
+   "biotoolsID": "remap",
+   "name": "remap",
+   "reason": "hard-excluded:\\brestriction enzyme",
+   "description": "Display restriction enzyme binding sites in a nucleotide sequence.",
+   "operations": [
+    "Restriction map drawing",
+    "Restriction site recognition"
+   ]
+  },
+  {
    "biotoolsID": "paratome",
    "name": "Paratome",
    "reason": "no-match",
@@ -13751,16 +14125,6 @@
     "Deposition",
     "Prediction and recognition",
     "Protein feature detection",
-    "Restriction site recognition"
-   ]
-  },
-  {
-   "biotoolsID": "remap",
-   "name": "remap",
-   "reason": "hard-excluded:\\brestriction enzyme",
-   "description": "Display restriction enzyme binding sites in a nucleotide sequence.",
-   "operations": [
-    "Restriction map drawing",
     "Restriction site recognition"
    ]
   },
@@ -13792,12 +14156,135 @@
    ]
   },
   {
+   "biotoolsID": "bacteria.guru",
+   "name": "bacteria.guru",
+   "reason": "no-match",
+   "description": "Comparative transcriptomics and co-expression database for bacterial pathogens.",
+   "operations": [
+    "Expression correlation analysis",
+    "Expression profile clustering",
+    "Gene expression profiling"
+   ]
+  },
+  {
+   "biotoolsID": "Kirchhoff_polynomials",
+   "name": "Kirchhoff polynomials",
+   "reason": "no-match",
+   "description": "Efficient Manipulation and Generation of Kirchhoff Polynomials for the Analysis of Non-equilibrium Biochemical Reaction Networks.\n\nEfficient manipulation and compact generation of expressions of Kirch",
+   "operations": [
+    "Sequence classification",
+    "Transmembrane protein analysis"
+   ]
+  },
+  {
+   "biotoolsID": "ccpls",
+   "name": "CCPLS",
+   "reason": "no-match",
+   "description": "CCPLS reveals cell-type-specific spatial dependence of transcriptomes in single cells.",
+   "operations": [
+    "Gene expression profiling",
+    "Quantification",
+    "Regression analysis"
+   ]
+  },
+  {
+   "biotoolsID": "stgrads",
+   "name": "stGrads (Spatial Transcriptomic Gradients)",
+   "reason": "no-match",
+   "description": "stGrads is a computational framework designed to quantify spatial gradients of gene expression and cell composition by integrating spatial proximity modeling. It is applicable to both spot-size and bi",
+   "operations": [
+    "Expression correlation analysis",
+    "Gene expression profiling",
+    "Gene-set enrichment analysis"
+   ]
+  },
+  {
+   "biotoolsID": "ipartage",
+   "name": "PARTAGE: Parallel analysis of replication timing, gene expression, and copy number",
+   "reason": "no-match",
+   "description": "PARTAGE is a multiomics approach designed for joint profiling of copy number variation (CNV), replication timing (RT), and gene expression from the same sample. It provides an integrated view of how t",
+   "operations": [
+    "Copy number variation detection",
+    "Expression correlation analysis",
+    "Gene expression profiling"
+   ]
+  },
+  {
+   "biotoolsID": "genomicdistributions",
+   "name": "GenomicDistributions",
+   "reason": "no-match",
+   "description": "An R package that provides functions for calculating and visualizing a variety of statistics for a collection of genomic ranges.",
+   "operations": [
+    "Data editing",
+    "Standardisation and normalisation",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "differentialregulation",
+   "name": "DifferentialRegulation",
+   "reason": "no-match",
+   "description": "DifferentialRegulation is a method for detecting differentially regulated genes between two groups of samples (e.g., healthy vs. disease, or treated vs. untreated samples), by targeting differences in",
+   "operations": [
+    "Alternative splicing prediction",
+    "Gene expression profiling",
+    "RNA-Seq quantification"
+   ]
+  },
+  {
+   "biotoolsID": "csdr",
+   "name": "csdR",
+   "reason": "no-match",
+   "description": "This package contains functionality to run differential gene co-expression across two different conditions. The algorithm is inspired by Voigt et al. 2017 and finds Conserved, Specific and Differentia",
+   "operations": []
+  },
+  {
+   "biotoolsID": "bcseq",
+   "name": "bcSeq",
+   "reason": "no-match",
+   "description": "This Rcpp-based package implements a highly efficient data structure and algorithm for performing alignment of short reads from CRISPR or shRNA screens to reference barcode library. Sequencing error a",
+   "operations": [
+    "Mapping"
+   ]
+  },
+  {
+   "biotoolsID": "anota2seq",
+   "name": "anota2seq",
+   "reason": "no-match",
+   "description": "It provides analysis of translational efficiency and differential expression analysis for polysome-profiling and ribosome-profiling studies (two or more sample classes) quantified by RNA sequencing or",
+   "operations": [
+    "Differential gene expression profiling",
+    "Regression analysis",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
    "biotoolsID": "padog",
    "name": "PADOG",
    "reason": "no-match",
    "description": "This package implements a general purpose gene set analysis method called PADOG that downplays the importance of genes that apear often accross the sets of genes to be analyzed. The package provides a",
    "operations": [
     "Gene-set enrichment analysis"
+   ]
+  },
+  {
+   "biotoolsID": "imas",
+   "name": "IMAS",
+   "reason": "no-match",
+   "description": "Integrative analysis of Multi-omics data for Alternative splicing.",
+   "operations": [
+    "Differential gene expression analysis",
+    "Regression analysis"
+   ]
+  },
+  {
+   "biotoolsID": "gsri",
+   "name": "GSRI",
+   "reason": "no-match",
+   "description": "The GSRI package estimates the number of differentially expressed genes in gene sets, utilizing the concept of the Gene Set Regulation Index (GSRI).",
+   "operations": [
+    "Gene expression analysis",
+    "Gene set testing"
    ]
   },
   {
@@ -13833,44 +14320,6 @@
    ]
   },
   {
-   "biotoolsID": "imas",
-   "name": "IMAS",
-   "reason": "no-match",
-   "description": "Integrative analysis of Multi-omics data for Alternative splicing.",
-   "operations": [
-    "Differential gene expression analysis",
-    "Regression analysis"
-   ]
-  },
-  {
-   "biotoolsID": "gsri",
-   "name": "GSRI",
-   "reason": "no-match",
-   "description": "The GSRI package estimates the number of differentially expressed genes in gene sets, utilizing the concept of the Gene Set Regulation Index (GSRI).",
-   "operations": [
-    "Gene expression analysis",
-    "Gene set testing"
-   ]
-  },
-  {
-   "biotoolsID": "differentialregulation",
-   "name": "DifferentialRegulation",
-   "reason": "no-match",
-   "description": "DifferentialRegulation is a method for detecting differentially regulated genes between two groups of samples (e.g., healthy vs. disease, or treated vs. untreated samples), by targeting differences in",
-   "operations": [
-    "Alternative splicing prediction",
-    "Gene expression profiling",
-    "RNA-Seq quantification"
-   ]
-  },
-  {
-   "biotoolsID": "csdr",
-   "name": "csdR",
-   "reason": "no-match",
-   "description": "This package contains functionality to run differential gene co-expression across two different conditions. The algorithm is inspired by Voigt et al. 2017 and finds Conserved, Specific and Differentia",
-   "operations": []
-  },
-  {
    "biotoolsID": "bumhmm",
    "name": "BUMHMM",
    "reason": "no-match",
@@ -13887,15 +14336,6 @@
    "description": "Graphically displays correlation in microarray data that is due to insufficient normalization",
    "operations": [
     "Gene expression correlation"
-   ]
-  },
-  {
-   "biotoolsID": "bcseq",
-   "name": "bcSeq",
-   "reason": "no-match",
-   "description": "This Rcpp-based package implements a highly efficient data structure and algorithm for performing alignment of short reads from CRISPR or shRNA screens to reference barcode library. Sequencing error a",
-   "operations": [
-    "Mapping"
    ]
   },
   {
@@ -14098,15 +14538,6 @@
    ]
   },
   {
-   "biotoolsID": "tcgabiolinks",
-   "name": "TCGAbiolinks",
-   "reason": "no-match",
-   "description": "Aims: i) facilitate the TCGA open-access data retrieval, ii) prepare the data using the appropriate pre-processing strategies, iii) provide the means to carry out different standard analyses and iv) a",
-   "operations": [
-    "Data handling"
-   ]
-  },
-  {
    "biotoolsID": "rabit",
    "name": "RABIT",
    "reason": "no-match",
@@ -14257,17 +14688,6 @@
    ]
   },
   {
-   "biotoolsID": "ccpls",
-   "name": "CCPLS",
-   "reason": "no-match",
-   "description": "CCPLS reveals cell-type-specific spatial dependence of transcriptomes in single cells.",
-   "operations": [
-    "Gene expression profiling",
-    "Quantification",
-    "Regression analysis"
-   ]
-  },
-  {
    "biotoolsID": "regliv",
    "name": "REGLIV",
    "reason": "no-match",
@@ -14296,17 +14716,6 @@
     "Clustering",
     "miRNA expression analysis",
     "miRNA target prediction"
-   ]
-  },
-  {
-   "biotoolsID": "genomic_hyperbrowser",
-   "name": "Genomic HyperBrowser",
-   "reason": "no-match",
-   "description": "The Genomic HyperBrowser is a web server for the analysis of genomic track data (e.g. using feature-specific coordinates relative to reference genome assemblies).",
-   "operations": [
-    "Gene-set enrichment analysis",
-    "Genome assembly",
-    "Statistical calculation"
    ]
   },
   {
@@ -14391,17 +14800,6 @@
    ]
   },
   {
-   "biotoolsID": "genomicdistributions",
-   "name": "GenomicDistributions",
-   "reason": "no-match",
-   "description": "An R package that provides functions for calculating and visualizing a variety of statistics for a collection of genomic ranges.",
-   "operations": [
-    "Editing",
-    "Standardisation and normalisation",
-    "Visualisation"
-   ]
-  },
-  {
    "biotoolsID": "nhgri_micorarray_project",
    "name": "NHGRI Micorarray Project",
    "reason": "no-match",
@@ -14435,17 +14833,6 @@
     "Expression correlation analysis",
     "Expression profile clustering",
     "Quantification"
-   ]
-  },
-  {
-   "biotoolsID": "bacteria.guru",
-   "name": "bacteria.guru",
-   "reason": "no-match",
-   "description": "Comparative transcriptomics and co-expression database for bacterial pathogens.",
-   "operations": [
-    "Expression correlation analysis",
-    "Expression profile clustering",
-    "Gene expression profiling"
    ]
   },
   {
@@ -14602,16 +14989,6 @@
    ]
   },
   {
-   "biotoolsID": "Kirchhoff_polynomials",
-   "name": "Kirchhoff polynomials",
-   "reason": "no-match",
-   "description": "Efficient Manipulation and Generation of Kirchhoff Polynomials for the Analysis of Non-equilibrium Biochemical Reaction Networks.\n\nEfficient manipulation and compact generation of expressions of Kirch",
-   "operations": [
-    "Sequence classification",
-    "Transmembrane protein analysis"
-   ]
-  },
-  {
    "biotoolsID": "GEREDB",
    "name": "GEREDB",
    "reason": "no-match",
@@ -14701,14 +15078,21 @@
    ]
   },
   {
-   "biotoolsID": "anota2seq",
-   "name": "anota2seq",
+   "biotoolsID": "ataris",
+   "name": "ATARiS",
    "reason": "no-match",
-   "description": "It provides analysis of translational efficiency and differential expression analysis for polysome-profiling and ribosome-profiling studies (two or more sample classes) quantified by RNA sequencing or",
+   "description": "Computational quantification of gene suppression phenotypes from multisample RNAi screens.",
    "operations": [
-    "Differential gene expression analysis",
-    "Regression analysis",
-    "Standardisation and normalisation"
+    "Gene expression analysis"
+   ]
+  },
+  {
+   "biotoolsID": "dcgl",
+   "name": "DCGL",
+   "reason": "no-match",
+   "description": "Unveiling Differential Regulation from Differential Co-expression.",
+   "operations": [
+    "Differential gene expression analysis"
    ]
   },
   {
@@ -14742,24 +15126,6 @@
    ]
   },
   {
-   "biotoolsID": "ataris",
-   "name": "ATARiS",
-   "reason": "no-match",
-   "description": "Computational quantification of gene suppression phenotypes from multisample RNAi screens.",
-   "operations": [
-    "Gene expression analysis"
-   ]
-  },
-  {
-   "biotoolsID": "dcgl",
-   "name": "DCGL",
-   "reason": "no-match",
-   "description": "Unveiling Differential Regulation from Differential Co-expression.",
-   "operations": [
-    "Differential gene expression analysis"
-   ]
-  },
-  {
    "biotoolsID": "oncosearch",
    "name": "OncoSearch",
    "reason": "no-match",
@@ -14773,22 +15139,66 @@
    ]
   },
   {
+   "biotoolsID": "genomicfeatures",
+   "name": "GenomicFeatures",
+   "reason": "no-match",
+   "description": "Provides efficient low-level and highly reusable S4 classes for storing, manipulating and aggregating over annotated ranges of integers. Implements an algebra of range operations, including efficient ",
+   "operations": [
+    "Data handling",
+    "Data retrieval"
+   ]
+  },
+  {
+   "biotoolsID": "bedshift",
+   "name": "bedshift",
+   "reason": "no-match",
+   "description": "Bedshift is a tool for randomly perturbing BED file regions. The perturbations supported on regions are shift, drop, add, cut, and merge. This tool is particularly useful for creating test datasets fo",
+   "operations": [
+    "Splitting"
+   ]
+  },
+  {
+   "biotoolsID": "Vargas",
+   "name": "Vargas",
+   "reason": "no-match",
+   "description": "heuristic-free alignment for assessing linear and graph read aligners.\n\nVargas computes optimal alignments of short reads to a directed acyclic graph (DAG). After building a graph, reads are aligned u",
+   "operations": [
+    "Data retrieval",
+    "Genome indexing",
+    "Local alignment",
+    "Read mapping",
+    "Variant calling"
+   ]
+  },
+  {
+   "biotoolsID": "mammonc-db",
+   "name": "MammOnc-DB",
+   "reason": "no-match",
+   "description": "MammOnc-DB is a web platform designed for in-depth analysis of breast cancer RNA-sequencing, proteomic, and epigenetic data. It provides access to multiple datasets and offers tools for data visualiza",
+   "operations": [
+    "Gene expression profiling",
+    "Standardisation and normalisation",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "segzoo",
+   "name": "Segzoo",
+   "reason": "no-match",
+   "description": "Segzoo is a turnkey system designed to simplify the process of summarizing genome annotations. It automatically downloads required reference data and summarizes results from various genomic input sign",
+   "operations": [
+    "Aggregation",
+    "Genome annotation",
+    "Visualisation"
+   ]
+  },
+  {
    "biotoolsID": "segmentseq",
    "name": "segmentSeq",
    "reason": "no-match",
    "description": "High-throughput sequencing technologies allow the production of large volumes of short sequences, which can be aligned to the genome to create a set of matches to the genome. By looking for regions of",
    "operations": [
     "Sequence alignment"
-   ]
-  },
-  {
-   "biotoolsID": "genomicfeatures",
-   "name": "GenomicFeatures",
-   "reason": "no-match",
-   "description": "The ability to efficiently represent and manipulate genomic annotations and alignments is playing a central role when it comes to analyzing high-throughput sequencing data (a.k.a. NGS data). The Genom",
-   "operations": [
-    "Data handling",
-    "Data retrieval"
    ]
   },
   {
@@ -14842,17 +15252,6 @@
    "description": "Marsilea is a Python library for creating composable visualizations based on Matplotlib, offering a declarative approach to integrating multiple plots. It introduces a novel visualization paradigm cal",
    "operations": [
     "Gene expression profiling",
-    "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "mammonc-db",
-   "name": "MammOnc-DB",
-   "reason": "no-match",
-   "description": "MammOnc-DB is a web platform designed for in-depth analysis of breast cancer RNA-sequencing, proteomic, and epigenetic data. It provides access to multiple datasets and offers tools for data visualiza",
-   "operations": [
-    "Gene expression profiling",
-    "Standardisation and normalisation",
     "Visualisation"
    ]
   },
@@ -15292,15 +15691,6 @@
    ]
   },
   {
-   "biotoolsID": "bedshift",
-   "name": "bedshift",
-   "reason": "no-match",
-   "description": "Bedshift is a tool for randomly perturbing BED file regions. The perturbations supported on regions are shift, drop, add, cut, and merge. This tool is particularly useful for creating test datasets fo",
-   "operations": [
-    "Splitting"
-   ]
-  },
-  {
    "biotoolsID": "pybedgraph",
    "name": "pyBedGraph",
    "reason": "no-match",
@@ -15320,19 +15710,6 @@
     "DNA-binding protein prediction",
     "Protein identification",
     "RNA-binding protein prediction"
-   ]
-  },
-  {
-   "biotoolsID": "Vargas",
-   "name": "Vargas",
-   "reason": "no-match",
-   "description": "heuristic-free alignment for assessing linear and graph read aligners.\n\nVargas computes optimal alignments of short reads to a directed acyclic graph (DAG). After building a graph, reads are aligned u",
-   "operations": [
-    "Data retrieval",
-    "Genome indexing",
-    "Local alignment",
-    "Read mapping",
-    "Variant calling"
    ]
   },
   {
@@ -15492,6 +15869,159 @@
    ]
   },
   {
+   "biotoolsID": "the_genomic_hyperbrowser",
+   "name": "The Genomic HyperBrowser",
+   "reason": "no-match",
+   "description": "The Genomic HyperBrowser was a web server (based on Galaxy) for the analysis of genomic track data (e.g. using feature-specific coordinates relative to reference genome assemblies). It provided statis",
+   "operations": [
+    "Gene expression correlation",
+    "Genome feature comparison",
+    "Heat map generation",
+    "Statistical calculation"
+   ]
+  },
+  {
+   "biotoolsID": "trace",
+   "name": "trace",
+   "reason": "no-match",
+   "description": "TRACE (Tissue Risk Assesment of Casuality by Expression) is a tissue-aware machine learning framework enhances the mechanistic understanding and genetic diagnosis of Mendelian and rare diseases.",
+   "operations": [
+    "Quantification",
+    "Variant calling",
+    "Variant prioritisation"
+   ]
+  },
+  {
+   "biotoolsID": "scquint",
+   "name": "scQuint",
+   "reason": "no-match",
+   "description": "scQuint (single-cell quantification of introns) is a robust and annotation-free analysis of isoform variation using short-read scRNA-seq data.",
+   "operations": [
+    "Alternative splicing prediction",
+    "Dimensionality reduction",
+    "Gene expression profiling",
+    "Quantification",
+    "Read mapping"
+   ]
+  },
+  {
+   "biotoolsID": "sc-framework",
+   "name": "SC-Framework",
+   "reason": "no-match",
+   "description": "SC-Framework is a semi-interactive environment designed for analyzing single-cell resolution datasets, providing standardized data structures, declarative workflows, and containerized computational ba",
+   "operations": [
+    "Aggregation"
+   ]
+  },
+  {
+   "biotoolsID": "SGID",
+   "name": "SGID",
+   "reason": "no-match",
+   "description": "a comprehensive and interactive database of the silkworm | Silkworm Genome Informatics Database | e.g. FIBH or KWMTBOMO15365 or BGIBMGA005111 or silk fibroin heavy chain &nbspBrowse in Gene Lists | Se",
+   "operations": [
+    "Enrichment analysis",
+    "Expression profile clustering",
+    "Expression profile pathway mapping"
+   ]
+  },
+  {
+   "biotoolsID": "dogme",
+   "name": "Dogme",
+   "reason": "no-match",
+   "description": "Dogme is a Nextflow-based workflow for processing Oxford Nanopore Technologies (ONT) RNA and DNA sequencing data, automating steps from basecalling to transcript quantification. The pipeline supports ",
+   "operations": [
+    "Base-calling",
+    "Quantification"
+   ]
+  },
+  {
+   "biotoolsID": "vampire-gwas",
+   "name": "VAMPIRE",
+   "reason": "no-match",
+   "description": "A model blood cell trait focused annotation tool for interpretation and prioritization of complex trait genome-wide association study results.\n\nVariant Annotation Method Pointing to Interesting Regula",
+   "operations": [
+    "Collapsing methods",
+    "Enrichment analysis",
+    "Variant prioritisation"
+   ]
+  },
+  {
+   "biotoolsID": "protrack",
+   "name": "ProTrack",
+   "reason": "no-match",
+   "description": "An Interactive Multi-Omics Data Browser for Proteogenomic Studies.\n\nThe Clinical Proteomic Tumor Analysis Consortium (CPTAC) initiative has generated extensive multi-omics data resources of deep prote",
+   "operations": [
+    "DNA barcoding",
+    "Query and retrieval",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "myoexplorer",
+   "name": "MyoExplorer",
+   "reason": "no-match",
+   "description": "Single-nucleus transcriptomics reveals functional compartmentalization in syncytial skeletal muscle cells.\n\n\nThis repository contains the companion code for recreating the single nucleus analysis figu",
+   "operations": [
+    "Differential gene expression analysis",
+    "Expression analysis",
+    "Genotyping"
+   ]
+  },
+  {
+   "biotoolsID": "mapmycells",
+   "name": "MapMyCells",
+   "reason": "no-match",
+   "description": "MapMyCells is an automated, open-source framework for mapping unlabeled single-cell and spatial transcriptomics data to established reference brain taxonomies.",
+   "operations": [
+    "Aggregation",
+    "Mapping",
+    "Taxonomic classification"
+   ]
+  },
+  {
+   "biotoolsID": "compbiobench",
+   "name": "CompBioBench",
+   "reason": "no-match",
+   "description": "CompBioBench is a comprehensive benchmark designed to evaluate advanced agentic systems on diverse, challenging tasks across multiple domains of computational biology.",
+   "operations": [
+    "Aggregation",
+    "Dimensionality reduction",
+    "Validation"
+   ]
+  },
+  {
+   "biotoolsID": "bte-rag",
+   "name": "BTE-RAG",
+   "reason": "no-match",
+   "description": "BTE-RAG is a retrieval-augmented generation framework that augments large language models with mechanistic evidence retrieved via BioThings Explorer, a federation of more than sixty biomedical knowled",
+   "operations": [
+    "Data retrieval",
+    "Pathway analysis"
+   ]
+  },
+  {
+   "biotoolsID": "s3rl",
+   "name": "S3RL",
+   "reason": "no-match",
+   "description": "S3RL is a separable representation learning framework that denoises and enhances raw spatial transcriptomics data, recovering fine-grained spatial expression patterns and improving spatial domain iden",
+   "operations": [
+    "Expression correlation analysis",
+    "Gene expression profiling",
+    "Scatter plot plotting"
+   ]
+  },
+  {
+   "biotoolsID": "sctensor",
+   "name": "scTensor",
+   "reason": "no-match",
+   "description": "scTensor detects many-to-many cell\u2013cell interactions from single cell RNA-sequencing data.\nThe algorithm is based on the non-negative tucker decomposition (NTD2) of nnTensor.",
+   "operations": [
+    "Data formatting",
+    "Relation extraction",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
    "biotoolsID": "spatialexperiment",
    "name": "SpatialExperiment",
    "reason": "no-match",
@@ -15542,25 +16072,6 @@
    "operations": [
     "Variant calling",
     "Variant classification"
-   ]
-  },
-  {
-   "biotoolsID": "sc-framework",
-   "name": "SC-Framework",
-   "reason": "no-match",
-   "description": "SC-Framework is a semi-interactive environment designed for analyzing single-cell resolution datasets, providing standardized data structures, declarative workflows, and containerized computational ba",
-   "operations": [
-    "Aggregation"
-   ]
-  },
-  {
-   "biotoolsID": "dogme",
-   "name": "Dogme",
-   "reason": "no-match",
-   "description": "Dogme is a Nextflow-based workflow for processing Oxford Nanopore Technologies (ONT) RNA and DNA sequencing data, automating steps from basecalling to transcript quantification. The pipeline supports ",
-   "operations": [
-    "Base-calling",
-    "Quantification"
    ]
   },
   {
@@ -16111,18 +16622,6 @@
    ]
   },
   {
-   "biotoolsID": "the_genomic_hyperbrowser",
-   "name": "The Genomic HyperBrowser",
-   "reason": "no-match",
-   "description": "A generic web-based system, providing statistical methodology and computing power to handle a variety of biological inquires on genomic datasets.",
-   "operations": [
-    "Gene expression correlation",
-    "Genome feature comparison",
-    "Heat map generation",
-    "Statistical calculation"
-   ]
-  },
-  {
    "biotoolsID": "boma",
    "name": "BOMA",
    "reason": "no-match",
@@ -16203,17 +16702,6 @@
     "Chemical similarity enrichment",
     "Data retrieval",
     "Physical mapping"
-   ]
-  },
-  {
-   "biotoolsID": "sctensor",
-   "name": "scTensor",
-   "reason": "no-match",
-   "description": "scTensor detects many-to-many cell\u2013cell interactions from single cell RNA-sequencing data.\nThe algorithm is based on the non-negative tucker decomposition (NTD2) of nnTensor.",
-   "operations": [
-    "Formatting",
-    "Relation extraction",
-    "Standardisation and normalisation"
    ]
   },
   {
@@ -16322,17 +16810,6 @@
    ]
   },
   {
-   "biotoolsID": "trace",
-   "name": "trace",
-   "reason": "no-match",
-   "description": "TRACE (Tissue Risk Assesment of Casuality by Expression) is a tissue-aware machine learning framework enhances the mechanistic understanding and genetic diagnosis of Mendelian and rare diseases.",
-   "operations": [
-    "Quantification",
-    "Variant calling",
-    "Variant prioritisation"
-   ]
-  },
-  {
    "biotoolsID": "icscb",
    "name": "ICSCB",
    "reason": "no-match",
@@ -16353,19 +16830,6 @@
     "Expression data visualisation",
     "Expression profile clustering",
     "Imputation"
-   ]
-  },
-  {
-   "biotoolsID": "scquint",
-   "name": "scQuint",
-   "reason": "no-match",
-   "description": "scQuint (single-cell quantification of introns) is a robust and annotation-free analysis of isoform variation using short-read scRNA-seq data.",
-   "operations": [
-    "Alternative splicing prediction",
-    "Dimensionality reduction",
-    "Gene expression profiling",
-    "Quantification",
-    "Read mapping"
    ]
   },
   {
@@ -16391,17 +16855,6 @@
    ]
   },
   {
-   "biotoolsID": "vampire-gwas",
-   "name": "VAMPIRE",
-   "reason": "no-match",
-   "description": "A model blood cell trait focused annotation tool for interpretation and prioritization of complex trait genome-wide association study results.\n\nVariant Annotation Method Pointing to Interesting Regula",
-   "operations": [
-    "Collapsing methods",
-    "Enrichment analysis",
-    "Variant prioritisation"
-   ]
-  },
-  {
    "biotoolsID": "integrated_collection_stem_cell_bank",
    "name": "Integrated Collection Stem Cell Bank",
    "reason": "no-match",
@@ -16422,17 +16875,6 @@
     "Data retrieval",
     "Essential dynamics",
     "Principal component visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "myoexplorer",
-   "name": "MyoExplorer",
-   "reason": "no-match",
-   "description": "Single-nucleus transcriptomics reveals functional compartmentalization in syncytial skeletal muscle cells.\n\n\nThis repository contains the companion code for recreating the single nucleus analysis figu",
-   "operations": [
-    "Differential gene expression analysis",
-    "Expression analysis",
-    "Genotyping"
    ]
   },
   {
@@ -16559,17 +17001,6 @@
    ]
   },
   {
-   "biotoolsID": "protrack",
-   "name": "ProTrack",
-   "reason": "no-match",
-   "description": "An Interactive Multi-Omics Data Browser for Proteogenomic Studies.\n\nThe Clinical Proteomic Tumor Analysis Consortium (CPTAC) initiative has generated extensive multi-omics data resources of deep prote",
-   "operations": [
-    "DNA barcoding",
-    "Query and retrieval",
-    "Visualisation"
-   ]
-  },
-  {
    "biotoolsID": "epico-data-analysis-portal",
    "name": "epico-data-analysis-portal",
    "reason": "no-match",
@@ -16646,17 +17077,6 @@
    "operations": [
     "Pathway or network comparison",
     "Pathway or network prediction"
-   ]
-  },
-  {
-   "biotoolsID": "SGID",
-   "name": "SGID",
-   "reason": "no-match",
-   "description": "a comprehensive and interactive database of the silkworm | Silkworm Genome Informatics Database | e.g. FIBH or KWMTBOMO15365 or BGIBMGA005111 or silk fibroin heavy chain &nbspBrowse in Gene Lists | Se",
-   "operations": [
-    "Enrichment analysis",
-    "Expression profile clustering",
-    "Expression profile pathway mapping"
    ]
   },
   {
@@ -16793,6 +17213,46 @@
    ]
   },
   {
+   "biotoolsID": "pamona",
+   "name": "Pamona",
+   "reason": "no-match",
+   "description": "Manifold alignment for heterogeneous single-cell multi-omics data integration using Pamona.",
+   "operations": [
+    "Essential dynamics",
+    "Global alignment",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "scot-sc",
+   "name": "SCOT",
+   "reason": "no-match",
+   "description": "Gromov-Wasserstein optimal transport to align single-cell multi-omics data.\n\nSingle-Cell alignment using Optimal Transport (SCOT).\n\nSCOT is a python tool for performing unsupervised alignment of singl",
+   "operations": [
+    "Fold recognition",
+    "Global alignment",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "multivi",
+   "name": "MultiVI",
+   "reason": "no-match",
+   "description": "MultiiVI is a part of the scvi-tools framework and carries out integration of paired/unpaired multiome data, missing modality imputation, normalization of other cell- and sample-level confounding fact",
+   "operations": [
+    "Gene expression profiling",
+    "Imputation",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "damidbind",
+   "name": "damidBind: Differential DamID Analysis",
+   "reason": "no-match",
+   "description": "damidBind is an R/Bioconductor package designed for genome-wide profiling and identifying differentially bound or accessible loci and genes using DamID techniques.",
+   "operations": []
+  },
+  {
    "biotoolsID": "sccigen",
    "name": "sCCIgen",
    "reason": "no-match",
@@ -16909,28 +17369,6 @@
    ]
   },
   {
-   "biotoolsID": "multivi",
-   "name": "MultiVI",
-   "reason": "no-match",
-   "description": "MultiiVI is a part of the scvi-tools framework and carries out integration of paired/unpaired multiome data, missing modality imputation, normalization of other cell- and sample-level confounding fact",
-   "operations": [
-    "Gene expression profiling",
-    "Imputation",
-    "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "scot-sc",
-   "name": "SCOT",
-   "reason": "no-match",
-   "description": "Gromov-Wasserstein optimal transport to align single-cell multi-omics data.\n\nSingle-Cell alignment using Optimal Transport (SCOT).\n\nSCOT is a python tool for performing unsupervised alignment of singl",
-   "operations": [
-    "Fold recognition",
-    "Global alignment",
-    "Standardisation and normalisation"
-   ]
-  },
-  {
    "biotoolsID": "lamps",
    "name": "LAMPS",
    "reason": "no-match",
@@ -16954,14 +17392,35 @@
    ]
   },
   {
-   "biotoolsID": "pamona",
-   "name": "Pamona",
+   "biotoolsID": "reseq",
+   "name": "ReSeq",
    "reason": "no-match",
-   "description": "Manifold alignment for heterogeneous single-cell multi-omics data integration using Pamona.",
+   "description": "ReSeq simulates realistic Illumina high-throughput sequencing data.\n\nMore realistic simulator for genomic DNA sequences from Illumina machines that achieves a similar k-mer spectrum as the original se",
+   "operations": [
+    "Reverse complement",
+    "Scaffolding",
+    "Sequence trimming",
+    "Splitting",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "metafora",
+   "name": "METAFORA",
+   "reason": "no-match",
+   "description": "METAFORA is a computational workflow designed to detect and interpret methylation outlier regions in long-read genome sequencing data (PacBio/ONT). It enables population-scale analysis for integrating",
+   "operations": []
+  },
+  {
+   "biotoolsID": "ipaseek",
+   "name": "IPAseek",
+   "reason": "no-match",
+   "description": "IPAseek is a dynamic programming framework that identifies intronic polyadenylation (IPA) events in bulk RNA-seq data. It is designed to robustly detect complex IPA isoforms in various hematopoietic c",
    "operations": [
     "Essential dynamics",
-    "Global alignment",
-    "Standardisation and normalisation"
+    "Gene expression profiling",
+    "Genotyping",
+    "Sequence trimming"
    ]
   },
   {
@@ -17046,19 +17505,6 @@
     "DNA transcription",
     "Feature extraction",
     "PTM site prediction"
-   ]
-  },
-  {
-   "biotoolsID": "reseq",
-   "name": "ReSeq",
-   "reason": "no-match",
-   "description": "ReSeq simulates realistic Illumina high-throughput sequencing data.\n\nMore realistic simulator for genomic DNA sequences from Illumina machines that achieves a similar k-mer spectrum as the original se",
-   "operations": [
-    "Reverse complement",
-    "Scaffolding",
-    "Sequence trimming",
-    "Splitting",
-    "Standardisation and normalisation"
    ]
   },
   {
@@ -17317,6 +17763,29 @@
    ]
   },
   {
+   "biotoolsID": "rs-waterquality_mapper",
+   "name": "RS-WaterQualityMapper",
+   "reason": "no-match",
+   "description": "RS-WaterQuality Mapper is an open-source QGIS plugin and scientific workflow designed for water quality analysis using satellite remote sensing data. It applies advanced machine learning techniques, s",
+   "operations": [
+    "Mapping",
+    "Named-entity and concept recognition",
+    "Principal component visualisation",
+    "Validation"
+   ]
+  },
+  {
+   "biotoolsID": "mit_splice_predictor",
+   "name": "GENSCAN",
+   "reason": "no-match",
+   "description": "A tool for predicting the locations and exon-intron structures of genes in genomic sequences from a variety of organisms.",
+   "operations": [
+    "Exonic splicing enhancer prediction",
+    "Gene prediction",
+    "Splice site prediction"
+   ]
+  },
+  {
    "biotoolsID": "dexseq",
    "name": "DEXSeq",
    "reason": "no-match",
@@ -17357,17 +17826,6 @@
     "Exonic splicing enhancer prediction",
     "Genotyping",
     "Variant calling"
-   ]
-  },
-  {
-   "biotoolsID": "mit_splice_predictor",
-   "name": "GENSCAN",
-   "reason": "no-match",
-   "description": "A tool for predicting the locations and exon-intron structures of genes in genomic sequences from a variety of organisms.",
-   "operations": [
-    "Exonic splicing enhancer prediction",
-    "Gene prediction",
-    "Splice site prediction"
    ]
   },
   {
@@ -17797,6 +18255,13 @@
    ]
   },
   {
+   "biotoolsID": "bioconductor-cosmosr",
+   "name": "cosmosR",
+   "reason": "hard-excluded:\\bmass spectrometr|\\bLC-MS\\b|\\",
+   "description": "COSMOS (Causal Oriented Search of Multi-Omic Space) is a method that integrates phosphoproteomics, transcriptomics, and metabolomics data sets based on prior knowledge of signaling, metabolic, and gen",
+   "operations": []
+  },
+  {
    "biotoolsID": "bioconductor-graphexperiment",
    "name": "GraphExperiment",
    "reason": "hard-excluded:\\bmass spectrometr|\\bLC-MS\\b|\\",
@@ -17815,6 +18280,29 @@
     "miRNA expression analysis",
     "miRNA target prediction"
    ]
+  },
+  {
+   "biotoolsID": "rtn",
+   "name": "RTN",
+   "reason": "no-match",
+   "description": "RTNduals identifies co-regulatory loops between pairs of regulons inferred by the RTN package by evaluating their shared target genes. It infers dual regulons and tests whether regulator pairs exhibit",
+   "operations": [
+    "Pathway or network analysis"
+   ]
+  },
+  {
+   "biotoolsID": "hesta_databse",
+   "name": "HESTA: Human Early Embryogenesis Spatiotemporal Transcriptomic Atlas",
+   "reason": "no-match",
+   "description": "The spatial and temporal atlas of gene expression in human embryo at early gestation is critical in understanding embryo development, organogenesis and disease origins. Here, we obtained the spatial-t",
+   "operations": []
+  },
+  {
+   "biotoolsID": "hesta",
+   "name": "hesta",
+   "reason": "no-match",
+   "description": "The spatial and temporal atlas of gene expression in human embryo at early gestation is critical in understanding embryo development, organogenesis and disease origins. Here, we obtained the spatial-t",
+   "operations": []
   },
   {
    "biotoolsID": "regpredict",
@@ -17985,6 +18473,17 @@
    ]
   },
   {
+   "biotoolsID": "convert",
+   "name": "convert",
+   "reason": "no-match",
+   "description": "Define coerce methods for microarray data objects.",
+   "operations": [
+    "Conversion",
+    "Data formatting",
+    "Statistical calculation"
+   ]
+  },
+  {
    "biotoolsID": "rcpi",
    "name": "Rcpi",
    "reason": "no-match",
@@ -18043,17 +18542,6 @@
    ]
   },
   {
-   "biotoolsID": "convert",
-   "name": "convert",
-   "reason": "no-match",
-   "description": "Define coerce methods for microarray data objects.",
-   "operations": [
-    "Conversion",
-    "Formatting",
-    "Statistical calculation"
-   ]
-  },
-  {
    "biotoolsID": "bioconductor-nearbynding",
    "name": "nearBynding",
    "reason": "excluded:\\bRNA (secondary |tertiary )?str",
@@ -18103,6 +18591,20 @@
    "name": "CalliCog",
    "reason": "no-match",
    "description": "CalliCog is an open-source cognitive neuroscience toolkit designed for experiments with freely behaving nonhuman primates, specifically marmosets. It provides modular operant chambers and integrates s",
+   "operations": []
+  },
+  {
+   "biotoolsID": "bioconductor-scmet",
+   "name": "scMET",
+   "reason": "no-match",
+   "description": "High-throughput single-cell measurements of DNA methylomes can quantify methylation heterogeneity and uncover its role in gene regulation. However, technical limitations and sparse coverage can preclu",
+   "operations": []
+  },
+  {
+   "biotoolsID": "bioconductor-melissa",
+   "name": "Melissa",
+   "reason": "no-match",
+   "description": "Melissa is a Baysian probabilistic model for jointly clustering and imputing single cell methylomes. This is done by taking into account local correlations via a Generalised Linear Model approach and ",
    "operations": []
   },
   {

@@ -1,9 +1,61 @@
 {
  "meta": {
-  "count": 208,
+  "count": 216,
   "note": "Records the hand-written overlay excludes, with the full row they had when dropped. Delete the id from overlay.yaml: exclude and rebuild to reinstate one."
  },
  "tools": [
+  {
+   "id": "psi-blast_rest",
+   "name": "PSI-BLAST API (EBI)",
+   "description": "Position Specific Iterative BLAST (PSI-BLAST) refers to a feature of NCBI BLAST 2.0 in which a position-specific scoring matrix (PSSM) profile is constructed from set of BLAST alignments.",
+   "categories": [],
+   "tier": "core",
+   "homepage": "https://www.ebi.ac.uk/seqdb/confluence/display/WEBSERVICES/psiblast_rest",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web API"
+   ],
+   "topics": [
+    "Sequence analysis"
+   ],
+   "languages": [
+    "Perl",
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 74893,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "1997",
+   "publication": "pmid:9254694",
+   "publication_is_preprint": false,
+   "biotools_id": "psi-blast_rest",
+   "biotools_url": "https://bio.tools/psi-blast_rest",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Sequence alignment",
+    "Sequence similarity search"
+   ],
+   "_select_reason": "text:\\bposition (weight|frequency|specifi",
+   "_identifiers": [
+    "pmid:9254694"
+   ],
+   "_registries": {},
+   "_excluded_reason": "General protein/DNA sequence similarity search (BLAST); admitted on the text pattern 'position specific', and was the most-cited row in the catalog at 74,893",
+   "featured": "",
+   "primary_category": "uncategorised"
+  },
   {
    "id": "bowtie2",
    "name": "Bowtie 2",
@@ -672,11 +724,11 @@
    "publication_is_preprint": false,
    "biotools_id": "edger",
    "biotools_url": "https://bio.tools/edger",
-   "last_update": "2026-09-01",
+   "last_update": "2026-11-16",
    "source": "bio.tools",
    "tags": [],
    "_operations": [
-    "Differential gene expression analysis"
+    "Differential gene expression profiling"
    ],
    "_select_reason": "text:\\bChIP[- ]?(seq|chip|exo|nexus)\\b|\\b",
    "_identifiers": [
@@ -1412,6 +1464,120 @@
    "_excluded_reason": "Duplicate bio.tools record for methylclock, which is already in the catalog under that id",
    "featured": "",
    "primary_category": "dna-methylation"
+  },
+  {
+   "id": "transynergy",
+   "name": "TranSynergy",
+   "description": "Mechanism-Driven Interpretable Deep Neural Network for the Synergistic Prediction and Pathway Deconvolution of Drug Combinations.",
+   "categories": [
+    "grn-inference"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/qiaoliuhub/drug_combination",
+   "repo_url": "https://github.com/qiaoliuhub/drug_combination",
+   "repo_origin": "recorded",
+   "repo_stars": 7,
+   "repo_pushed": "2022-09-02",
+   "repo_archived": false,
+   "repo_language": "Roff",
+   "repo_license": "MIT",
+   "tool_type": [],
+   "topics": [
+    "Machine learning",
+    "Molecular interactions, pathways and networks",
+    "Small molecules",
+    "Medicinal chemistry",
+    "Biomarkers"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 227,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "doi:10.1371/journal.pcbi.1008653",
+   "publication_is_preprint": false,
+   "biotools_id": "transynergy",
+   "biotools_url": "https://bio.tools/transynergy",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Deisotoping",
+    "Gene regulatory network prediction",
+    "Gene-set enrichment analysis",
+    "Pathway analysis"
+   ],
+   "_select_reason": "operation:Gene regulatory network prediction",
+   "_identifiers": [
+    "doi:10.1101/2020.07.08.193904",
+    "doi:10.1371/journal.pcbi.1008653"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts synergistic drug combinations, not gene regulatory networks; admitted on EDAM 'Gene regulatory network prediction' alone",
+   "featured": "",
+   "primary_category": "grn-inference"
+  },
+  {
+   "id": "msisensor-pro",
+   "name": "MSIsensor-pro",
+   "description": "Fast, accurate and matched-normal-sample-free detection of microsatellite instability",
+   "categories": [
+    "peak-calling"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/xjtu-omics/msisensor-pro",
+   "repo_url": "https://github.com/xjtu-omics/msisensor-pro",
+   "repo_origin": "recorded",
+   "repo_stars": 116,
+   "repo_pushed": "2025-04-02",
+   "repo_archived": false,
+   "repo_language": "C++",
+   "repo_license": "NOASSERTION",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "DNA polymorphism",
+    "Exome sequencing",
+    "Genomics",
+    "Proteomics"
+   ],
+   "languages": [
+    "C++"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 191,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "doi:10.1016/j.gpb.2020.02.001",
+   "publication_is_preprint": false,
+   "biotools_id": "msisensor-pro",
+   "biotools_url": "https://bio.tools/msisensor-pro",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Data retrieval",
+    "Peak calling",
+    "Standardisation and normalisation"
+   ],
+   "_select_reason": "operation:Peak calling",
+   "_identifiers": [
+    "doi:10.1101/2020.01.08.899633",
+    "doi:10.1016/j.gpb.2020.02.001"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Detects microsatellite instability, not regulatory genomics; admitted on EDAM 'Peak calling' alone",
+   "featured": "",
+   "primary_category": "peak-calling"
   },
   {
    "id": "ireceptor",
@@ -2936,6 +3102,71 @@
    "primary_category": "chromatin-3d"
   },
   {
+   "id": "granie",
+   "name": "GRaNIE",
+   "description": "R package for reconstruction cell type specific gene regulatory networks including enhancers using chromatin accessibility and RNA-seq data.",
+   "categories": [
+    "tfbs-prediction",
+    "regulatory-elements",
+    "grn-inference",
+    "nucleosome-chromatin"
+   ],
+   "tier": "core",
+   "homepage": "https://git.embl.de/grp-zaugg/GRaNIE",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Molecular interactions, pathways and networks",
+    "Transcription factors and regulatory sites",
+    "Epigenetics",
+    "RNA-Seq",
+    "Gene regulation"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "Artistic-2.0",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 66,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2023",
+   "publication": "pmid:37073532",
+   "publication_is_preprint": false,
+   "biotools_id": "granie",
+   "biotools_url": "https://bio.tools/granie",
+   "last_update": "2023-09-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Essential dynamics",
+    "Filtering",
+    "Gene regulatory network analysis",
+    "Gene regulatory network prediction",
+    "Transcriptional regulatory element prediction"
+   ],
+   "_select_reason": "text:\\bgene regulatory network|\\bregulato",
+   "_identifiers": [
+    "pmid:37073532"
+   ],
+   "_registries": {
+    "bioconductor": "https://bioconductor.org/packages/GRaNIE"
+   },
+   "_excluded_reason": "duplicate bio.tools registration of bioconductor-granie",
+   "featured": "",
+   "primary_category": "tfbs-prediction"
+  },
+  {
    "id": "rna-targeting",
    "name": "RNA-targeting",
    "description": "Here, we have predicted CasRx guide efficiency for all human and mouse RefSeq genes",
@@ -2977,7 +3208,7 @@
    "publication_is_preprint": false,
    "biotools_id": "rna-targeting",
    "biotools_url": "https://bio.tools/rna-targeting",
-   "last_update": "2022-02-03",
+   "last_update": "2026-11-12",
    "source": "bio.tools",
    "tags": [],
    "_operations": [
@@ -2987,12 +3218,70 @@
    ],
    "_select_reason": "operation:Sequence motif discovery",
    "_identifiers": [
-    "doi:10.1101/2021.09.14.460134"
+    "doi:10.1101/2021.09.14.460134",
+    "doi:10.1016/j.cels.2023.11.006"
    ],
    "_registries": {},
    "_excluded_reason": "Tool predicts guide efficiency for RNA targeting, not regulatory genomics; admitted on EDAM 'Sequence motif discovery' alone",
    "featured": "",
    "primary_category": "motif-discovery"
+  },
+  {
+   "id": "clipper-fdr",
+   "name": "Clipper",
+   "description": "p-value-free FDR control on high-throughput data from two conditions",
+   "categories": [
+    "peak-calling"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/JSB-UCLA/Clipper/",
+   "repo_url": "https://github.com/JSB-UCLA/Clipper",
+   "repo_origin": "recorded",
+   "repo_stars": 41,
+   "repo_pushed": "2022-07-05",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "",
+   "tool_type": [],
+   "topics": [
+    "Proteomics",
+    "RNA-Seq",
+    "ChIP-seq",
+    "Small molecules",
+    "Proteomics experiment"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 60,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "doi:10.1186/s13059-021-02506-9",
+   "publication_is_preprint": false,
+   "biotools_id": "clipper-fdr",
+   "biotools_url": "https://bio.tools/clipper-fdr",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Differential gene expression analysis",
+    "Peak calling",
+    "Target-Decoy"
+   ],
+   "_select_reason": "operation:Peak calling",
+   "_identifiers": [
+    "doi:10.1101/2020.11.19.390773",
+    "doi:10.1186/s13059-021-02506-9"
+   ],
+   "_registries": {},
+   "_excluded_reason": "General FDR control tool not specific to regulatory genomics; admitted on EDAM 'Peak calling' alone",
+   "featured": "",
+   "primary_category": "peak-calling"
   },
   {
    "id": "VISDB",
@@ -3382,6 +3671,63 @@
    ],
    "_registries": {},
    "_excluded_reason": "Focuses on aging biomarkers and longevity gene function inference, not regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
+   "featured": "",
+   "primary_category": "grn-inference"
+  },
+  {
+   "id": "vivarium-collective",
+   "name": "Vivarium Collective",
+   "description": "The Vivarium Collective is a registry for open-source Vivarium-compatible simulation modules",
+   "categories": [
+    "grn-inference"
+   ],
+   "tier": "core",
+   "homepage": "https://vivarium-collective.github.io/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Workbench"
+   ],
+   "topics": [
+    "Physics",
+    "Statistics and probability",
+    "Computational biology"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "MIT",
+   "maturity": "",
+   "cost": "",
+   "citations": 53,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2022",
+   "publication": "doi:10.1093/bioinformatics/btac049",
+   "publication_is_preprint": false,
+   "biotools_id": "vivarium-collective",
+   "biotools_url": "https://bio.tools/vivarium-collective",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Gene regulatory network analysis",
+    "Metabolic network modelling",
+    "Modelling and simulation"
+   ],
+   "_select_reason": "operation:Gene regulatory network analysis",
+   "_identifiers": [
+    "doi:10.1101/2021.04.27.441657",
+    "doi:10.1093/bioinformatics/btac049"
+   ],
+   "_registries": {},
+   "_excluded_reason": "General multiscale simulation framework, not specific to regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
    "featured": "",
    "primary_category": "grn-inference"
   },
@@ -4517,7 +4863,7 @@
    "publication_is_preprint": false,
    "biotools_id": "ReProMin",
    "biotools_url": "https://bio.tools/ReProMin",
-   "last_update": "2020-12-12",
+   "last_update": "2026-11-12",
    "source": "bio.tools",
    "tags": [],
    "_operations": [
@@ -4527,7 +4873,8 @@
    ],
    "_select_reason": "operation:Gene regulatory network analysis",
    "_identifiers": [
-    "doi:10.1101/733592"
+    "doi:10.1101/733592",
+    "doi:10.1038/s41589-020-0593-y"
    ],
    "_registries": {},
    "_excluded_reason": "focuses on proteome reallocation and minimal regulatory interventions, not on regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
@@ -5184,8 +5531,8 @@
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/MethReg",
-   "repo_url": "",
-   "repo_origin": "",
+   "repo_url": "https://github.com/TransBioInfoLab/MethReg",
+   "repo_origin": "inferred",
    "repo_stars": null,
    "repo_pushed": "",
    "repo_archived": null,
@@ -5211,13 +5558,12 @@
    "publication_is_preprint": false,
    "biotools_id": "bioconductor-methreg",
    "biotools_url": "https://bio.tools/bioconductor-methreg",
-   "last_update": "2026-09-01",
+   "last_update": "2026-10-02",
    "source": "bio.tools",
    "tags": [],
    "_operations": [],
    "_select_reason": "text:\\btranscription[- ]factor",
    "_identifiers": [
-    "doi:10.1093/nar/gkac030",
     "doi:10.1093/nar/gkac030"
    ],
    "_registries": {
@@ -5226,6 +5572,66 @@
    "_excluded_reason": "duplicate bio.tools registration of methreg",
    "featured": "",
    "primary_category": "tfbs-prediction"
+  },
+  {
+   "id": "kboost",
+   "name": "KBoost",
+   "description": "KBoost is a R package to infer gene regulatory networks from gene expression data",
+   "categories": [
+    "grn-inference"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/Luisiglm/KBoost",
+   "repo_url": "https://github.com/Luisiglm/KBoost",
+   "repo_origin": "recorded",
+   "repo_stars": 4,
+   "repo_pushed": "2021-05-12",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Molecular interactions, pathways and networks",
+    "Gene expression",
+    "Gene transcripts",
+    "Oncology",
+    "RNA-Seq"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 29,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "doi:10.1038/s41598-021-94919-6",
+   "publication_is_preprint": false,
+   "biotools_id": "kboost",
+   "biotools_url": "https://bio.tools/kboost",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Essential dynamics",
+    "Gene regulatory network analysis",
+    "Gene regulatory network prediction",
+    "Regression analysis"
+   ],
+   "_select_reason": "text:\\btranscription[- ]factor",
+   "_identifiers": [
+    "doi:10.1101/2021.04.01.438059",
+    "doi:10.1038/s41598-021-94919-6"
+   ],
+   "_registries": {},
+   "_excluded_reason": "duplicate bio.tools registration of bioconductor-kboost",
+   "featured": "",
+   "primary_category": "grn-inference"
   },
   {
    "id": "expansin-engineering-db",
@@ -5451,6 +5857,61 @@
    "primary_category": "tfbs-prediction"
   },
   {
+   "id": "rg4-seeker",
+   "name": "rG4-seeker",
+   "description": "rG4-seeker enables high-confidence identification of novel and non-canonical rG4 motifs from rG4-seq experiments.",
+   "categories": [
+    "motif-scanning",
+    "peak-calling"
+   ],
+   "tier": "extended",
+   "homepage": "https://github.com/TF-Chan-Lab/rG4-seeker",
+   "repo_url": "https://github.com/TF-Chan-Lab/rG4-seeker",
+   "repo_origin": "recorded",
+   "repo_stars": 3,
+   "repo_pushed": "2023-08-31",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "GPL-3.0",
+   "tool_type": [],
+   "topics": [
+    "Chemistry",
+    "RNA-Seq",
+    "Sequence sites, features and motifs",
+    "RNA splicing"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 25,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.1080/15476286.2020.1740470",
+   "publication_is_preprint": false,
+   "biotools_id": "rg4-seeker",
+   "biotools_url": "https://bio.tools/rg4-seeker",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Peak detection",
+    "Sequence motif recognition",
+    "Standardisation and normalisation"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "doi:10.1101/2020.02.01.929851",
+    "doi:10.1080/15476286.2020.1740470"
+   ],
+   "_registries": {},
+   "_excluded_reason": "rG4-seeker identifies RNA G-quadruplex structures, which are RNA secondary structures, not regulatory-genomics elements",
+   "featured": "",
+   "primary_category": "motif-scanning"
+  },
+  {
    "id": "nlrexpress",
    "name": "NLRexpress",
    "description": "Bundle of machine learning motif predictors-Reveals motif stability underlying plant Nod-like receptors diversity.",
@@ -5507,60 +5968,6 @@
    ],
    "_registries": {},
    "_excluded_reason": "Predicts protein motifs (CC, TIR, NBS, LRR) in plant NLR proteins, not regulatory genomics",
-   "featured": "",
-   "primary_category": "motif-scanning"
-  },
-  {
-   "id": "rg4-seeker",
-   "name": "rG4-seeker",
-   "description": "rG4-seeker enables high-confidence identification of novel and non-canonical rG4 motifs from rG4-seq experiments.",
-   "categories": [
-    "motif-scanning",
-    "peak-calling"
-   ],
-   "tier": "extended",
-   "homepage": "https://github.com/TF-Chan-Lab/rG4-seeker",
-   "repo_url": "https://github.com/TF-Chan-Lab/rG4-seeker",
-   "repo_origin": "recorded",
-   "repo_stars": 3,
-   "repo_pushed": "2023-08-31",
-   "repo_archived": false,
-   "repo_language": "Python",
-   "repo_license": "GPL-3.0",
-   "tool_type": [],
-   "topics": [
-    "Chemistry",
-    "RNA-Seq",
-    "Sequence sites, features and motifs",
-    "RNA splicing"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 25,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "",
-   "publication": "doi:10.1080/15476286.2020.1740470",
-   "publication_is_preprint": false,
-   "biotools_id": "rg4-seeker",
-   "biotools_url": "https://bio.tools/rg4-seeker",
-   "last_update": "2021-02-06",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Peak detection",
-    "Sequence motif recognition",
-    "Standardisation and normalisation"
-   ],
-   "_select_reason": "weak-operation+topic",
-   "_identifiers": [
-    "doi:10.1101/2020.02.01.929851"
-   ],
-   "_registries": {},
-   "_excluded_reason": "rG4-seeker identifies RNA G-quadruplex structures, which are RNA secondary structures, not regulatory-genomics elements",
    "featured": "",
    "primary_category": "motif-scanning"
   },
@@ -5684,8 +6091,8 @@
    "categories": [],
    "tier": "core",
    "homepage": "http://noble.gs.washington.edu/proj/genomedata/",
-   "repo_url": "",
-   "repo_origin": "",
+   "repo_url": "https://github.com/hoffmangroup/genomedata",
+   "repo_origin": "inferred",
    "repo_stars": null,
    "repo_pushed": "",
    "repo_archived": null,
@@ -5953,6 +6360,65 @@
    "_excluded_reason": "Predicts MHC-peptide binding for immunotherapy, not transcription factor binding or any regulatory genomics task; admitted on EDAM 'Transcription factor binding site prediction' alone",
    "featured": "",
    "primary_category": "tfbs-prediction"
+  },
+  {
+   "id": "pathext",
+   "name": "PathExt",
+   "description": "PathExt is a general framework for path-based mining of omics-integrated biological networks",
+   "categories": [
+    "grn-inference"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/NarmadaSambaturu/PathExt",
+   "repo_url": "https://github.com/NarmadaSambaturu/PathExt",
+   "repo_origin": "recorded",
+   "repo_stars": 4,
+   "repo_pushed": "2020-10-12",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "",
+   "tool_type": [],
+   "topics": [
+    "Molecular interactions, pathways and networks",
+    "Transcriptomics",
+    "Metabolomics",
+    "Genotype and phenotype",
+    "Mathematics"
+   ],
+   "languages": [
+    "Python",
+    "Shell"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 21,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "doi:10.1093/bioinformatics/btaa941",
+   "publication_is_preprint": false,
+   "biotools_id": "pathext",
+   "biotools_url": "https://bio.tools/pathext",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Differential gene expression analysis",
+    "Enrichment analysis",
+    "Gene regulatory network analysis",
+    "Metabolic network modelling"
+   ],
+   "_select_reason": "operation:Gene regulatory network analysis",
+   "_identifiers": [
+    "doi:10.1101/2020.01.21.913418",
+    "doi:10.1093/bioinformatics/btaa941"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Focuses on general path-based mining of omics-integrated networks, not specific to regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
+   "featured": "",
+   "primary_category": "grn-inference"
   },
   {
    "id": "lircentral",
@@ -6386,13 +6852,12 @@
    "publication_is_preprint": false,
    "biotools_id": "bioconductor-idr2d",
    "biotools_url": "https://bio.tools/bioconductor-idr2d",
-   "last_update": "2026-08-30",
+   "last_update": "2026-10-02",
    "source": "bio.tools",
    "tags": [],
    "_operations": [],
    "_select_reason": "text:\\bChIP[- ]?(seq|chip|exo|nexus)\\b|\\b",
    "_identifiers": [
-    "doi:10.1093/nar/gkaa030",
     "doi:10.1093/nar/gkaa030"
    ],
    "_registries": {
@@ -7790,62 +8255,6 @@
    "primary_category": "tfbs-prediction"
   },
   {
-   "id": "clipper-fdr",
-   "name": "Clipper",
-   "description": "p-value-free FDR control on high-throughput data from two conditions",
-   "categories": [
-    "peak-calling"
-   ],
-   "tier": "core",
-   "homepage": "https://github.com/JSB-UCLA/Clipper/",
-   "repo_url": "https://github.com/JSB-UCLA/Clipper",
-   "repo_origin": "recorded",
-   "repo_stars": 41,
-   "repo_pushed": "2022-07-05",
-   "repo_archived": false,
-   "repo_language": "R",
-   "repo_license": "",
-   "tool_type": [],
-   "topics": [
-    "Proteomics",
-    "RNA-Seq",
-    "ChIP-seq",
-    "Small molecules",
-    "Proteomics experiment"
-   ],
-   "languages": [
-    "R"
-   ],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 11,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "",
-   "publication": "doi:10.1101/2020.11.19.390773",
-   "publication_is_preprint": true,
-   "biotools_id": "clipper-fdr",
-   "biotools_url": "https://bio.tools/clipper-fdr",
-   "last_update": "2021-02-12",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Differential gene expression analysis",
-    "Peak calling",
-    "Target-Decoy"
-   ],
-   "_select_reason": "operation:Peak calling",
-   "_identifiers": [
-    "doi:10.1101/2020.11.19.390773"
-   ],
-   "_registries": {},
-   "_excluded_reason": "General FDR control tool not specific to regulatory genomics; admitted on EDAM 'Peak calling' alone",
-   "featured": "",
-   "primary_category": "peak-calling"
-  },
-  {
    "id": "alzcode",
    "name": "AlzCode",
    "description": "AlzCode is a web resource that developed pipeline to evaluate the association of genes with AD",
@@ -7901,6 +8310,64 @@
    "_excluded_reason": "Focuses on Alzheimer's disease gene association analysis, not regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "promintools",
+   "name": "ProminTools",
+   "description": "Shedding light on proteins of unknown function in biomineralization with user friendly tools illustrated using mollusc shell matrix protein sequences",
+   "categories": [
+    "motif-discovery",
+    "motif-scanning"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/skeffington/Promin-tools",
+   "repo_url": "https://github.com/skeffington/Promin-tools",
+   "repo_origin": "recorded",
+   "repo_stars": 2,
+   "repo_pushed": "2020-07-18",
+   "repo_archived": false,
+   "repo_language": "",
+   "repo_license": "GPL-3.0",
+   "tool_type": [],
+   "topics": [
+    "Proteomics",
+    "Sequence analysis",
+    "Sequence sites, features and motifs",
+    "Small molecules",
+    "Model organisms"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "GPL-3.0",
+   "maturity": "",
+   "cost": "",
+   "citations": 10,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "doi:10.7717/peerj.9852",
+   "publication_is_preprint": false,
+   "biotools_id": "promintools",
+   "biotools_url": "https://bio.tools/promintools",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Protein disorder prediction",
+    "Sequence motif discovery",
+    "Sequence motif recognition"
+   ],
+   "_select_reason": "operation:Sequence motif discovery",
+   "_identifiers": [
+    "doi:10.1101/2020.03.05.978718",
+    "doi:10.7717/peerj.9852"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Tool analyzes protein sequences for biomineralization, not regulatory genomics; admitted on EDAM 'Sequence motif discovery' alone",
+   "featured": "",
+   "primary_category": "motif-discovery"
   },
   {
    "id": "domino_web-server",
@@ -8122,119 +8589,6 @@
    "primary_category": "regulatory-elements"
   },
   {
-   "id": "msisensor-pro",
-   "name": "MSIsensor-pro",
-   "description": "Fast, accurate and matched-normal-sample-free detection of microsatellite instability",
-   "categories": [
-    "peak-calling"
-   ],
-   "tier": "core",
-   "homepage": "https://github.com/xjtu-omics/msisensor-pro",
-   "repo_url": "https://github.com/xjtu-omics/msisensor-pro",
-   "repo_origin": "recorded",
-   "repo_stars": 116,
-   "repo_pushed": "2025-04-02",
-   "repo_archived": false,
-   "repo_language": "C++",
-   "repo_license": "NOASSERTION",
-   "tool_type": [
-    "Command-line tool"
-   ],
-   "topics": [
-    "DNA polymorphism",
-    "Exome sequencing",
-    "Genomics",
-    "Proteomics"
-   ],
-   "languages": [
-    "C++"
-   ],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 9,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "",
-   "publication": "doi:10.1101/2020.01.08.899633",
-   "publication_is_preprint": true,
-   "biotools_id": "msisensor-pro",
-   "biotools_url": "https://bio.tools/msisensor-pro",
-   "last_update": "2021-03-01",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Data retrieval",
-    "Peak calling",
-    "Standardisation and normalisation"
-   ],
-   "_select_reason": "operation:Peak calling",
-   "_identifiers": [
-    "doi:10.1101/2020.01.08.899633"
-   ],
-   "_registries": {},
-   "_excluded_reason": "Detects microsatellite instability, not regulatory genomics; admitted on EDAM 'Peak calling' alone",
-   "featured": "",
-   "primary_category": "peak-calling"
-  },
-  {
-   "id": "vivarium-collective",
-   "name": "Vivarium Collective",
-   "description": "The Vivarium Collective is a registry for open-source Vivarium-compatible simulation modules",
-   "categories": [
-    "grn-inference"
-   ],
-   "tier": "core",
-   "homepage": "https://vivarium-collective.github.io/",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
-   "repo_license": "",
-   "tool_type": [
-    "Workbench"
-   ],
-   "topics": [
-    "Physics",
-    "Statistics and probability",
-    "Computational biology"
-   ],
-   "languages": [
-    "Python"
-   ],
-   "license": "MIT",
-   "maturity": "",
-   "cost": "",
-   "citations": 9,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "",
-   "publication": "doi:10.1101/2021.04.27.441657",
-   "publication_is_preprint": true,
-   "biotools_id": "vivarium-collective",
-   "biotools_url": "https://bio.tools/vivarium-collective",
-   "last_update": "2022-01-02",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Gene regulatory network analysis",
-    "Metabolic network modelling",
-    "Modelling and simulation"
-   ],
-   "_select_reason": "operation:Gene regulatory network analysis",
-   "_identifiers": [
-    "doi:10.1101/2021.04.27.441657"
-   ],
-   "_registries": {},
-   "_excluded_reason": "General multiscale simulation framework, not specific to regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
-   "featured": "",
-   "primary_category": "grn-inference"
-  },
-  {
    "id": "tca",
    "name": "TCA",
    "description": "Identifying age-specific gene signatures of the human cerebral cortex with joint analysis of transcriptomes and functional connectomes.",
@@ -8452,61 +8806,6 @@
    "_excluded_reason": "Focuses on antibody sequence features and immunoproteins, not regulatory genomics",
    "featured": "",
    "primary_category": "motif-scanning"
-  },
-  {
-   "id": "transynergy",
-   "name": "TranSynergy",
-   "description": "Mechanism-Driven Interpretable Deep Neural Network for the Synergistic Prediction and Pathway Deconvolution of Drug Combinations.",
-   "categories": [
-    "grn-inference"
-   ],
-   "tier": "core",
-   "homepage": "https://github.com/qiaoliuhub/drug_combination",
-   "repo_url": "https://github.com/qiaoliuhub/drug_combination",
-   "repo_origin": "recorded",
-   "repo_stars": 7,
-   "repo_pushed": "2022-09-02",
-   "repo_archived": false,
-   "repo_language": "Roff",
-   "repo_license": "MIT",
-   "tool_type": [],
-   "topics": [
-    "Machine learning",
-    "Molecular interactions, pathways and networks",
-    "Small molecules",
-    "Medicinal chemistry",
-    "Biomarkers"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 8,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "",
-   "publication": "doi:10.1101/2020.07.08.193904",
-   "publication_is_preprint": true,
-   "biotools_id": "transynergy",
-   "biotools_url": "https://bio.tools/transynergy",
-   "last_update": "2021-03-03",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Deisotoping",
-    "Gene regulatory network prediction",
-    "Gene-set enrichment analysis",
-    "Pathway analysis"
-   ],
-   "_select_reason": "operation:Gene regulatory network prediction",
-   "_identifiers": [
-    "doi:10.1101/2020.07.08.193904"
-   ],
-   "_registries": {},
-   "_excluded_reason": "Predicts synergistic drug combinations, not gene regulatory networks; admitted on EDAM 'Gene regulatory network prediction' alone",
-   "featured": "",
-   "primary_category": "grn-inference"
   },
   {
    "id": "scan_db",
@@ -8853,6 +9152,68 @@
    "_excluded_reason": "Focuses on oscillatory gene networks and single-cell RNA-seq, not regulatory genomics; admitted on EDAM 'Gene regulatory network prediction' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "norce",
+   "name": "NoRCE",
+   "description": "Non-coding RNA Sets Cis Enrichment Tool (NoRCE) performs cis enrichment analysis for a given set of ncRNAs",
+   "categories": [
+    "chromatin-3d"
+   ],
+   "tier": "core",
+   "homepage": "https://rpubs.com/golgun/649085",
+   "repo_url": "https://github.com/guldenolgun/NoRCE",
+   "repo_origin": "recorded",
+   "repo_stars": 1,
+   "repo_pushed": "2025-07-22",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "NOASSERTION",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "Model organisms",
+    "Gene expression",
+    "Gene transcripts",
+    "RNA-Seq"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "Other",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 7,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "pmid:34078267",
+   "publication_is_preprint": false,
+   "biotools_id": "norce",
+   "biotools_url": "https://bio.tools/norce",
+   "last_update": "2021-10-30",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Data retrieval",
+    "Enrichment analysis",
+    "Expression correlation analysis",
+    "miRNA expression analysis",
+    "miRNA target prediction"
+   ],
+   "_select_reason": "text:\\bHiChIP\\b|\\bChIA-?PET\\b|\\bCapture-?",
+   "_identifiers": [
+    "pmid:34078267"
+   ],
+   "_registries": {
+    "bioconductor": "http://bioconductor.org/packages/release/bioc/html/NoRCE.html"
+   },
+   "_excluded_reason": "duplicate bio.tools registration of bioconductor-norce",
+   "featured": "",
+   "primary_category": "chromatin-3d"
   },
   {
    "id": "panoromics",
@@ -10009,64 +10370,6 @@
    "primary_category": "peak-calling"
   },
   {
-   "id": "pathext",
-   "name": "PathExt",
-   "description": "PathExt is a general framework for path-based mining of omics-integrated biological networks",
-   "categories": [
-    "grn-inference"
-   ],
-   "tier": "core",
-   "homepage": "https://github.com/NarmadaSambaturu/PathExt",
-   "repo_url": "https://github.com/NarmadaSambaturu/PathExt",
-   "repo_origin": "recorded",
-   "repo_stars": 4,
-   "repo_pushed": "2020-10-12",
-   "repo_archived": false,
-   "repo_language": "Python",
-   "repo_license": "",
-   "tool_type": [],
-   "topics": [
-    "Molecular interactions, pathways and networks",
-    "Transcriptomics",
-    "Metabolomics",
-    "Genotype and phenotype",
-    "Mathematics"
-   ],
-   "languages": [
-    "Python",
-    "Shell"
-   ],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 2,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "",
-   "publication": "doi:10.1101/2020.01.21.913418",
-   "publication_is_preprint": true,
-   "biotools_id": "pathext",
-   "biotools_url": "https://bio.tools/pathext",
-   "last_update": "2021-01-22",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Differential gene expression analysis",
-    "Enrichment analysis",
-    "Gene regulatory network analysis",
-    "Metabolic network modelling"
-   ],
-   "_select_reason": "operation:Gene regulatory network analysis",
-   "_identifiers": [
-    "doi:10.1101/2020.01.21.913418"
-   ],
-   "_registries": {},
-   "_excluded_reason": "Focuses on general path-based mining of omics-integrated networks, not specific to regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
-   "featured": "",
-   "primary_category": "grn-inference"
-  },
-  {
    "id": "aaakb",
    "name": "AAAKB",
    "description": "A manually curated database for tracking and predicting genes of Abdominal aortic aneurysm (AAA).",
@@ -10121,65 +10424,6 @@
    ],
    "_registries": {},
    "_excluded_reason": "Focuses on abdominal aortic aneurysm disease genes and SNPs, not regulatory genomics; admitted on EDAM 'Gene regulatory network prediction' alone",
-   "featured": "",
-   "primary_category": "grn-inference"
-  },
-  {
-   "id": "kboost",
-   "name": "KBoost",
-   "description": "KBoost is a R package to infer gene regulatory networks from gene expression data",
-   "categories": [
-    "grn-inference"
-   ],
-   "tier": "core",
-   "homepage": "https://github.com/Luisiglm/KBoost",
-   "repo_url": "https://github.com/Luisiglm/KBoost",
-   "repo_origin": "recorded",
-   "repo_stars": 4,
-   "repo_pushed": "2021-05-12",
-   "repo_archived": false,
-   "repo_language": "R",
-   "repo_license": "",
-   "tool_type": [
-    "Library"
-   ],
-   "topics": [
-    "Molecular interactions, pathways and networks",
-    "Gene expression",
-    "Gene transcripts",
-    "Oncology",
-    "RNA-Seq"
-   ],
-   "languages": [
-    "R"
-   ],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 2,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "",
-   "publication": "doi:10.1101/2021.04.01.438059",
-   "publication_is_preprint": true,
-   "biotools_id": "kboost",
-   "biotools_url": "https://bio.tools/kboost",
-   "last_update": "2021-10-04",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Essential dynamics",
-    "Gene regulatory network analysis",
-    "Gene regulatory network prediction",
-    "Regression analysis"
-   ],
-   "_select_reason": "text:\\btranscription[- ]factor",
-   "_identifiers": [
-    "doi:10.1101/2021.04.01.438059"
-   ],
-   "_registries": {},
-   "_excluded_reason": "duplicate bio.tools registration of bioconductor-kboost",
    "featured": "",
    "primary_category": "grn-inference"
   },
@@ -10291,6 +10535,62 @@
    ],
    "_registries": {},
    "_excluded_reason": "Tool mines RNA 3D structural motifs, not regulatory genomics elements",
+   "featured": "",
+   "primary_category": "motif-discovery"
+  },
+  {
+   "id": "ting",
+   "name": "ting",
+   "description": "ting is a tool for clustering large scale T cell receptor repertoires by antigen-specificity.",
+   "categories": [
+    "motif-discovery"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/FelixMoelder/ting",
+   "repo_url": "https://github.com/FelixMoelder/ting",
+   "repo_origin": "recorded",
+   "repo_stars": 4,
+   "repo_pushed": "2021-01-28",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "MIT",
+   "tool_type": [],
+   "topics": [
+    "Cell biology",
+    "Immunoproteins and antigens",
+    "Small molecules",
+    "Sequence sites, features and motifs"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "MIT",
+   "maturity": "",
+   "cost": "",
+   "citations": 1,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "doi:10.1093/bioinformatics/btab361",
+   "publication_is_preprint": false,
+   "biotools_id": "ting",
+   "biotools_url": "https://bio.tools/ting",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Clustering",
+    "Sequence motif discovery",
+    "k-mer counting"
+   ],
+   "_select_reason": "operation:Sequence motif discovery",
+   "_identifiers": [
+    "doi:10.1101/2020.05.04.069914",
+    "doi:10.1093/bioinformatics/btab361"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Clusters T cell receptor sequences by antigen-specificity, not regulatory genomics; admitted on EDAM 'Sequence motif discovery' alone",
    "featured": "",
    "primary_category": "motif-discovery"
   },
@@ -10640,6 +10940,63 @@
    "primary_category": "grn-inference"
   },
   {
+   "id": "genetrank",
+   "name": "GENetRank",
+   "description": "Gene prioritization based on random walks with restarts and absorbing states, to define gene sets regulating drug pharmacodynamics from single-cell analyses",
+   "categories": [
+    "grn-inference",
+    "single-cell"
+   ],
+   "tier": "core",
+   "homepage": "https://sbl.inria.fr/doc/Genetrank-user-manual.html",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Molecular interactions, pathways and networks",
+    "Gene regulation",
+    "Pharmacogenomics",
+    "Protein folds and structural domains"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 1,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2022",
+   "publication": "doi:10.1371/journal.pone.0268956",
+   "publication_is_preprint": false,
+   "biotools_id": "genetrank",
+   "biotools_url": "https://bio.tools/genetrank",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Differential gene expression profiling",
+    "Gene regulatory network prediction",
+    "Gene-set enrichment analysis"
+   ],
+   "_select_reason": "operation:Gene regulatory network prediction",
+   "_identifiers": [
+    "doi:10.1101/2021.02.19.431974",
+    "doi:10.1371/journal.pone.0268956"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Prioritizes genes for drug pharmacodynamics via protein interaction networks, not regulatory genomics; admitted on EDAM 'Gene regulatory network prediction' alone",
+   "featured": "",
+   "primary_category": "grn-inference"
+  },
+  {
    "id": "readretro_web",
    "name": "READRetro",
    "description": "READRetro is a user-friendly web platform that integrates a machine learning model for predicting plant natural product biosynthesis, bridging the gap between advanced retrosynthesis and practical research workflows",
@@ -10858,63 +11215,6 @@
    "primary_category": "motif-discovery"
   },
   {
-   "id": "promintools",
-   "name": "ProminTools",
-   "description": "Shedding light on proteins of unknown function in biomineralization with user friendly tools illustrated using mollusc shell matrix protein sequences",
-   "categories": [
-    "motif-discovery",
-    "motif-scanning"
-   ],
-   "tier": "core",
-   "homepage": "https://github.com/skeffington/Promin-tools",
-   "repo_url": "https://github.com/skeffington/Promin-tools",
-   "repo_origin": "recorded",
-   "repo_stars": 2,
-   "repo_pushed": "2020-07-18",
-   "repo_archived": false,
-   "repo_language": "",
-   "repo_license": "GPL-3.0",
-   "tool_type": [],
-   "topics": [
-    "Proteomics",
-    "Sequence analysis",
-    "Sequence sites, features and motifs",
-    "Small molecules",
-    "Model organisms"
-   ],
-   "languages": [
-    "R"
-   ],
-   "license": "GPL-3.0",
-   "maturity": "",
-   "cost": "",
-   "citations": 0,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "",
-   "publication": "doi:10.1101/2020.03.05.978718",
-   "publication_is_preprint": true,
-   "biotools_id": "promintools",
-   "biotools_url": "https://bio.tools/promintools",
-   "last_update": "2021-01-27",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Protein disorder prediction",
-    "Sequence motif discovery",
-    "Sequence motif recognition"
-   ],
-   "_select_reason": "operation:Sequence motif discovery",
-   "_identifiers": [
-    "doi:10.1101/2020.03.05.978718"
-   ],
-   "_registries": {},
-   "_excluded_reason": "Tool analyzes protein sequences for biomineralization, not regulatory genomics; admitted on EDAM 'Sequence motif discovery' alone",
-   "featured": "",
-   "primary_category": "motif-discovery"
-  },
-  {
    "id": "sequence_in_sequence_finder",
    "name": "sequence_in_sequence_finder",
    "description": "Finds a accurate nucleic subsequences within in a sequence",
@@ -10965,61 +11265,6 @@
    ],
    "_registries": {},
    "_excluded_reason": "It finds nucleic subsequences, not regulatory motifs; admitted on EDAM 'Sequence motif comparison' alone",
-   "featured": "",
-   "primary_category": "motif-discovery"
-  },
-  {
-   "id": "ting",
-   "name": "ting",
-   "description": "ting is a tool for clustering large scale T cell receptor repertoires by antigen-specificity.",
-   "categories": [
-    "motif-discovery"
-   ],
-   "tier": "core",
-   "homepage": "https://github.com/FelixMoelder/ting",
-   "repo_url": "https://github.com/FelixMoelder/ting",
-   "repo_origin": "recorded",
-   "repo_stars": 4,
-   "repo_pushed": "2021-01-28",
-   "repo_archived": false,
-   "repo_language": "Python",
-   "repo_license": "MIT",
-   "tool_type": [],
-   "topics": [
-    "Cell biology",
-    "Immunoproteins and antigens",
-    "Small molecules",
-    "Sequence sites, features and motifs"
-   ],
-   "languages": [
-    "Python"
-   ],
-   "license": "MIT",
-   "maturity": "",
-   "cost": "",
-   "citations": 0,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "",
-   "publication": "doi:10.1101/2020.05.04.069914",
-   "publication_is_preprint": true,
-   "biotools_id": "ting",
-   "biotools_url": "https://bio.tools/ting",
-   "last_update": "2021-02-27",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Clustering",
-    "Sequence motif discovery",
-    "k-mer counting"
-   ],
-   "_select_reason": "operation:Sequence motif discovery",
-   "_identifiers": [
-    "doi:10.1101/2020.05.04.069914"
-   ],
-   "_registries": {},
-   "_excluded_reason": "Clusters T cell receptor sequences by antigen-specificity, not regulatory genomics; admitted on EDAM 'Sequence motif discovery' alone",
    "featured": "",
    "primary_category": "motif-discovery"
   },
@@ -11086,7 +11331,7 @@
     "motif-comparison"
    ],
    "tier": "core",
-   "homepage": "http://bioconductor.org/packages/release/bioc/html/VariantTools.html",
+   "homepage": "https://bioconductor.org/packages/VariantTools",
    "repo_url": "",
    "repo_origin": "",
    "repo_stars": null,
@@ -11095,8 +11340,8 @@
    "repo_language": "",
    "repo_license": "",
    "tool_type": [
-    "Command-line tool",
-    "Library"
+    "Library",
+    "Command-line tool"
    ],
    "topics": [
     "Genetic variation",
@@ -11108,29 +11353,29 @@
    "license": "Artistic-2.0",
    "maturity": "",
    "cost": "",
-   "citations": 0,
+   "citations": null,
    "citation_note": "",
    "citations_total": null,
    "citations_papers": null,
    "year": "",
-   "publication": "doi:10.1101/027227",
-   "publication_is_preprint": true,
+   "publication": "doi:10.18129/B9.bioc.VariantTools",
+   "publication_is_preprint": false,
    "biotools_id": "varianttools",
    "biotools_url": "https://bio.tools/varianttools",
-   "last_update": "2018-12-10",
+   "last_update": "2026-10-02",
    "source": "bio.tools",
    "tags": [],
    "_operations": [
-    "Filtering",
+    "Data filtering",
     "Sequence motif comparison",
     "Variant calling"
    ],
    "_select_reason": "operation:Sequence motif comparison",
    "_identifiers": [
-    "doi:10.1101/027227"
+    "doi:10.18129/B9.bioc.VariantTools"
    ],
    "_registries": {
-    "bioconductor": "http://bioconductor.org/packages/release/bioc/html/VariantTools.html"
+    "bioconductor": "https://bioconductor.org/packages/VariantTools"
    },
    "_excluded_reason": "Tool is for genomic variant calling, not regulatory genomics; admitted on EDAM 'Sequence motif comparison' alone",
    "featured": "",
@@ -11199,8 +11444,8 @@
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/release/data/experiment/html/MetaGxBreast.html",
-   "repo_url": "",
-   "repo_origin": "",
+   "repo_url": "https://github.com/bhklab/MetaGxBreast",
+   "repo_origin": "inferred",
    "repo_stars": null,
    "repo_pushed": "",
    "repo_archived": null,
@@ -11587,60 +11832,61 @@
    "primary_category": "grn-inference"
   },
   {
-   "id": "genetrank",
-   "name": "GENetRank",
-   "description": "Gene prioritization based on random walks with restarts and absorbing states, to define gene sets regulating drug pharmacodynamics from single-cell analyses",
+   "id": "rcistarget",
+   "name": "RcisTarget",
+   "description": "It identifies transcription factor binding motifs (TFBS) over-represented on a gene list",
    "categories": [
-    "grn-inference",
-    "single-cell"
+    "tfbs-prediction",
+    "comparative"
    ],
    "tier": "core",
-   "homepage": "https://sbl.inria.fr/doc/Genetrank-user-manual.html",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
+   "homepage": "https://bioconductor.org/packages/AUCell",
+   "repo_url": "https://github.com/aertslab/RcisTarget",
+   "repo_origin": "recorded",
+   "repo_stars": 49,
+   "repo_pushed": "2024-03-04",
+   "repo_archived": false,
+   "repo_language": "HTML",
    "repo_license": "",
    "tool_type": [
     "Library"
    ],
    "topics": [
-    "Molecular interactions, pathways and networks",
     "Gene regulation",
-    "Pharmacogenomics",
-    "Protein folds and structural domains"
+    "Transcriptomics"
    ],
-   "languages": [],
-   "license": "",
+   "languages": [
+    "R"
+   ],
+   "license": "GPL-3.0",
    "maturity": "",
    "cost": "",
-   "citations": 0,
-   "citation_note": "",
+   "citations": null,
+   "citation_note": "primary publication shared by 4 tools",
    "citations_total": null,
    "citations_papers": null,
    "year": "",
-   "publication": "doi:10.1101/2021.02.19.431974",
-   "publication_is_preprint": true,
-   "biotools_id": "genetrank",
-   "biotools_url": "https://bio.tools/genetrank",
-   "last_update": "2021-03-26",
+   "publication": "doi:10.1038/nmeth.4463",
+   "publication_is_preprint": false,
+   "biotools_id": "rcistarget",
+   "biotools_url": "https://bio.tools/rcistarget",
+   "last_update": "2026-11-16",
    "source": "bio.tools",
    "tags": [],
    "_operations": [
-    "Differential gene expression profiling",
-    "Gene regulatory network prediction",
-    "Gene-set enrichment analysis"
+    "Gene-set enrichment analysis",
+    "Transcription factor binding site prediction"
    ],
-   "_select_reason": "operation:Gene regulatory network prediction",
+   "_select_reason": "text:\\btranscription[- ]factor",
    "_identifiers": [
-    "doi:10.1101/2021.02.19.431974"
+    "doi:10.1038/nmeth.4463"
    ],
-   "_registries": {},
-   "_excluded_reason": "Prioritizes genes for drug pharmacodynamics via protein interaction networks, not regulatory genomics; admitted on EDAM 'Gene regulatory network prediction' alone",
+   "_registries": {
+    "bioconductor": "https://bioconductor.org/packages/AUCell"
+   },
+   "_excluded_reason": "duplicate bio.tools registration of bioconductor-rcistarget",
    "featured": "",
-   "primary_category": "grn-inference"
+   "primary_category": "tfbs-prediction"
   },
   {
    "id": "patmatdb",
@@ -11732,13 +11978,12 @@
    "publication_is_preprint": false,
    "biotools_id": "bioconductor-motifpeeker",
    "biotools_url": "https://bio.tools/bioconductor-motifpeeker",
-   "last_update": "2026-08-30",
+   "last_update": "2026-10-02",
    "source": "bio.tools",
    "tags": [],
    "_operations": [],
    "_select_reason": "text:\\bmotif (discovery|enrichment|scan|s",
    "_identifiers": [
-    "doi:10.1093/bioadv/vbag023",
     "doi:10.1093/bioadv/vbag023"
    ],
    "_registries": {
@@ -11798,6 +12043,204 @@
    "_excluded_reason": "duplicate bio.tools registration of periodicdna",
    "featured": "",
    "primary_category": "regulatory-elements"
+  },
+  {
+   "id": "bioconductor-methylscaper",
+   "name": "methylscaper",
+   "description": "methylscaper is an R package for processing and visualizing data jointly profiling methylation and chromatin accessibility (MAPit, NOMe-seq, scNMT-seq, nanoNOMe, etc.)",
+   "categories": [
+    "nucleosome-chromatin",
+    "single-cell"
+   ],
+   "tier": "core",
+   "homepage": "https://bioconductor.org/packages/methylscaper",
+   "repo_url": "https://github.com/rhondabacher/methylscaper",
+   "repo_origin": "recorded",
+   "repo_stars": 1,
+   "repo_pushed": "2025-08-08",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "",
+   "tool_type": [
+    "Library",
+    "Command-line tool"
+   ],
+   "topics": [],
+   "languages": [
+    "R"
+   ],
+   "license": "GPL-2.0",
+   "maturity": "",
+   "cost": "",
+   "citations": null,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "",
+   "publication_is_preprint": false,
+   "biotools_id": "bioconductor-methylscaper",
+   "biotools_url": "https://bio.tools/bioconductor-methylscaper",
+   "last_update": "2026-10-02",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [],
+   "_select_reason": "text:\\bchromatin (accessibilit|state|loop",
+   "_identifiers": [],
+   "_registries": {
+    "bioconductor": "https://bioconductor.org/packages/methylscaper"
+   },
+   "_excluded_reason": "duplicate bio.tools registration of methylscaper",
+   "featured": "",
+   "primary_category": "nucleosome-chromatin"
+  },
+  {
+   "id": "bioconductor-spatzie",
+   "name": "spatzie",
+   "description": "Identifies motifs that are significantly co-enriched from enhancer-promoter interaction data",
+   "categories": [
+    "chromatin-3d"
+   ],
+   "tier": "core",
+   "homepage": "https://bioconductor.org/packages/spatzie",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Library",
+    "Command-line tool"
+   ],
+   "topics": [],
+   "languages": [
+    "R"
+   ],
+   "license": "GPL-3.0",
+   "maturity": "",
+   "cost": "",
+   "citations": null,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "",
+   "publication_is_preprint": false,
+   "biotools_id": "bioconductor-spatzie",
+   "biotools_url": "https://bio.tools/bioconductor-spatzie",
+   "last_update": "2026-10-02",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [],
+   "_select_reason": "text:\\bpromoter\\b|\\benhancer\\b|\\bsuper-?e",
+   "_identifiers": [],
+   "_registries": {
+    "bioconductor": "https://bioconductor.org/packages/spatzie"
+   },
+   "_excluded_reason": "duplicate bio.tools registration of spatzie",
+   "featured": "",
+   "primary_category": "chromatin-3d"
+  },
+  {
+   "id": "bioconductor-methylcc",
+   "name": "methylCC",
+   "description": "A tool to estimate the cell composition of DNA methylation whole blood sample measured on any platform technology (microarray and sequencing).",
+   "categories": [
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "https://bioconductor.org/packages/methylCC",
+   "repo_url": "https://github.com/stephaniehicks/methylCC",
+   "repo_origin": "recorded",
+   "repo_stars": 18,
+   "repo_pushed": "2025-11-26",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "",
+   "tool_type": [
+    "Library",
+    "Command-line tool"
+   ],
+   "topics": [],
+   "languages": [
+    "R"
+   ],
+   "license": "GPL-3.0",
+   "maturity": "",
+   "cost": "",
+   "citations": null,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "",
+   "publication_is_preprint": false,
+   "biotools_id": "bioconductor-methylcc",
+   "biotools_url": "https://bio.tools/bioconductor-methylcc",
+   "last_update": "2026-10-02",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [],
+   "_select_reason": "text:\\bDNA methylation|\\bdifferentially m",
+   "_identifiers": [],
+   "_registries": {
+    "bioconductor": "https://bioconductor.org/packages/methylCC"
+   },
+   "_excluded_reason": "duplicate bio.tools registration of methylCC",
+   "featured": "",
+   "primary_category": "dna-methylation"
+  },
+  {
+   "id": "bioconductor-scqtltools",
+   "name": "scQTLtools",
+   "description": "scQTLtools is a comprehensive R/Bioconductor package that facilitates end-to-end single-cell eQTL analysis, from preprocessing to visualization",
+   "categories": [
+    "molecular-qtl",
+    "single-cell"
+   ],
+   "tier": "core",
+   "homepage": "https://bioconductor.org/packages/scQTLtools",
+   "repo_url": "https://github.com/XFWuCN/scQTLtools",
+   "repo_origin": "recorded",
+   "repo_stars": 7,
+   "repo_pushed": "2026-02-03",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "NOASSERTION",
+   "tool_type": [
+    "Library",
+    "Command-line tool"
+   ],
+   "topics": [],
+   "languages": [
+    "R"
+   ],
+   "license": "MIT",
+   "maturity": "",
+   "cost": "",
+   "citations": null,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "",
+   "publication_is_preprint": false,
+   "biotools_id": "bioconductor-scqtltools",
+   "biotools_url": "https://bio.tools/bioconductor-scqtltools",
+   "last_update": "2026-10-02",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [],
+   "_select_reason": "text:\\b[a-z]{1,3}QTLs?\\b|\\bexpression qua",
+   "_identifiers": [],
+   "_registries": {
+    "bioconductor": "https://bioconductor.org/packages/scQTLtools"
+   },
+   "_excluded_reason": "duplicate bio.tools registration of scqtltools",
+   "featured": "",
+   "primary_category": "molecular-qtl"
   },
   {
    "id": "bioconductor-metapod",

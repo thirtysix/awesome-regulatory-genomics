@@ -1,5 +1,5 @@
 {
- "fetched_at": 1788775547.8116574,
+ "fetched_at": 1795093560.4579346,
  "packages": {
   "a4": "",
   "a4Base": "",
@@ -1375,6 +1375,7 @@
   "mosdef": "https://github.com/imbeimainz/mosdef https://github.com/imbeimainz/mosdef/issues",
   "MOSim": "https://github.com/ConesaLab/MOSim https://github.com/ConesaLab/MOSim/issues",
   "Motif2Site": "",
+  "motifbreakR": "https://github.com/Simon-Coetzee/motifbreakR/issues",
   "motifcounter": "",
   "MotifDb": "",
   "motifmatchr": "",
@@ -1851,7 +1852,7 @@
   "ROC": "https://github.com/vjcitn/ROC https://github.com/vjcitn/ROC/issues",
   "ROCpAI": "https://github.com/juanpegarcia/ROCpAI/tree/master/issues",
   "RolDE": "https://github.com/elolab/RolDE https://github.com/elolab/RolDE/issues",
-  "rols": "http://lgatto.github.io/rols/ https://github.com/lgatto/rols/issues",
+  "rols": "https://shbrief.github.io/rols/ https://github.com/shbrief/rols/issues",
   "ROntoTools": "",
   "ropls": "https://doi.org/10.1021/acs.jproteome.5b00354",
   "ROSeq": "https://github.com/krishan57gupta/ROSeq https://github.com/krishan57gupta/ROSeq/issues",
@@ -2399,7 +2400,6 @@
   "SigFuge": "",
   "BubbleTree": "",
   "soGGi": "",
-  "motifbreakR": "https://github.com/Simon-Coetzee/motifbreakR/issues",
   "RiboProfiling": "",
   "BPRMeth": "",
   "Organism.dplyr": "https://github.com/Bioconductor/Organism.dplyr/issues",
