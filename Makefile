@@ -2,7 +2,7 @@ PY ?= python3
 PORT ?= 8000        # override if 8000 is taken: make serve PORT=8420
 PIPELINE := $(PY) pipeline
 
-.PHONY: all harvest select enrich links build render audit curate refresh clean check test serve llm bench verify-additions repos repos-revalidate discover discover-refresh discover-lit discover-pubs check-links fill-metadata installs audit-scope recheck-pubs search-pubs verify-upstream biotools-edit verify-urls recover-urls
+.PHONY: screenshots all harvest select enrich links build render audit curate refresh clean check test serve llm bench verify-additions repos repos-revalidate discover discover-refresh discover-lit discover-pubs check-links fill-metadata installs audit-scope recheck-pubs search-pubs verify-upstream biotools-edit verify-urls recover-urls
 
 ## build everything from the existing sweep (no network beyond enrichment)
 all: select enrich repos links build render audit
@@ -179,7 +179,13 @@ curate: build render
 
 ## serve the site locally (make serve PORT=8420 if 8000 is in use)
 serve:
-	$(PY) -m http.server $(PORT) --directory docs
+	$(PY) -m http.server $(PORT) --bind 127.0.0.1 --directory docs
+
+## README screenshots of the site; needs Playwright, so PLAYWRIGHT_PY can point
+## at an interpreter that has it
+PLAYWRIGHT_PY ?= $(PY)
+screenshots:
+	$(PLAYWRIGHT_PY) pipeline/screenshots.py
 
 ## unit-test the rule functions that decide scope, repository links and
 ## citations. Offline and fast; run it before touching pipeline/config.py.
