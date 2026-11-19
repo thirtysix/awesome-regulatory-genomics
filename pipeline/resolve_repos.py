@@ -361,7 +361,11 @@ def main() -> None:
         http.headers.update({"User-Agent": user_agent()})
         cache: dict = {}
         flipped = 0
+        # promote_literature.py keeps a `_gh_meta` cache in this same file;
+        # underscore keys are not tool records.
         for i, (bid, v) in enumerate(sorted(blob.items()), 1):
+            if bid.startswith("_"):
+                continue
             meta = github_meta(http, v["slug"], token, cache) or {}
             ok, why = validate({"name": v["name"], "description": v.get("tool_desc") or ""},
                                v["slug"], meta, "", v.get("source", ""))
@@ -374,7 +378,7 @@ def main() -> None:
                 print(f"  {i}/{len(blob)}", flush=True)
             time.sleep(0.05)
         REPOMAP.write_text(json.dumps(redact_emails(blob), indent=1, sort_keys=True))
-        acc = sum(1 for v in blob.values() if v["accepted"])
+        acc = sum(1 for v in blob.values() if v.get("accepted"))
         print(f"revalidated {len(blob)}: {acc} accepted, {len(blob)-acc} held "
               f"({flipped} changed)")
         return
@@ -479,7 +483,7 @@ def main() -> None:
                 found[bid] = result
             if done[0] % 100 == 0:
                 print(f"  {done[0]}/{len(tools)}  accepted "
-                      f"{sum(1 for v in found.values() if v['accepted'])}  "
+                      f"{sum(1 for v in found.values() if v.get('accepted'))}  "
                       f"searches used {searches[0]}/{args.search_budget}", flush=True)
                 REPOMAP.parent.mkdir(parents=True, exist_ok=True)
                 REPOMAP.write_text(json.dumps(redact_emails(found), indent=1, sort_keys=True))
@@ -495,8 +499,12 @@ def main() -> None:
     REPOMAP.parent.mkdir(parents=True, exist_ok=True)
     REPOMAP.write_text(json.dumps(redact_emails(found), indent=1, sort_keys=True))
 
-    accepted = {k: v for k, v in found.items() if v["accepted"]}
-    rejected = {k: v for k, v in found.items() if not v["accepted"]}
+    # Underscore keys (`_gh_meta`, written by promote_literature.py) share this
+    # file but are not tool records; reading them as one broke the October
+    # refresh with KeyError: 'accepted'.
+    records = {k: v for k, v in found.items() if not k.startswith("_")}
+    accepted = {k: v for k, v in records.items() if v.get("accepted")}
+    rejected = {k: v for k, v in records.items() if not v.get("accepted")}
     candidates = {k: v for k, v in rejected.items() if v.get("slug")}
     print(f"\naccepted {len(accepted)}, held for review {len(candidates)}, "
           f"no candidate {len(rejected) - len(candidates)}")

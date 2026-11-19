@@ -36,6 +36,10 @@ jobs:
           # Raises the GitHub API limit from 60 to 5,000 requests/hour, which
           # the repository-metadata step needs.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Without a key OpenAlex allows ~1,000 requests/day per IP, and a
+          # shared runner IP can have spent it already: the November 2026
+          # refresh got 429 on its first citation lookup.
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
         run: make refresh
 
       - name: Sanity-check the catalog
