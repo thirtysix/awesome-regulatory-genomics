@@ -1,18 +1,18 @@
 {
  "meta": {
   "generated": "2026-11-20",
-  "count": 3050,
-  "from_biotools": 2347,
+  "count": 3037,
+  "from_biotools": 2334,
   "curated_seeds": 703,
   "featured": 18,
-  "with_repo": 1573,
+  "with_repo": 1571,
   "repo_recovered": 116,
   "repo_by_origin": {
-   "recorded": 1211,
+   "recorded": 1209,
    "inferred": 107,
    "curated": 255
   },
-  "llm_assisted": 1998,
+  "llm_assisted": 1987,
   "llm_scope_dropped": 21
  },
  "tools": [
@@ -6207,80 +6207,6 @@
    "citations_recent": 127,
    "citations_recent_year": "2025",
    "license_source": "declared",
-   "registries": ""
-  },
-  {
-   "id": "elm",
-   "name": "Eukaryotic linear motif resource (ELM)",
-   "description": "Predicts short linear functional motifs in eukaryotic protein sequences using logical filters to reduce false positives",
-   "categories": [
-    "motif-discovery",
-    "motif-scanning"
-   ],
-   "tier": "core",
-   "homepage": "http://elm.eu.org/",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
-   "repo_license": "",
-   "tool_type": [
-    "Web application"
-   ],
-   "topics": [
-    "Model organisms",
-    "Sequence sites, features and motifs",
-    "Protein sites, features and motifs",
-    "Sequence analysis",
-    "Protein binding sites"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 610,
-   "citation_note": "",
-   "citations_total": 1298,
-   "citations_papers": 3,
-   "year": "2003",
-   "publication": "pmid:12824381",
-   "publication_is_preprint": false,
-   "biotools_id": "elm",
-   "biotools_url": "https://bio.tools/elm",
-   "last_update": "2024-11-25",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Protein feature detection",
-    "Protein fold recognition",
-    "Protein function prediction",
-    "Sequence motif discovery",
-    "Sequence motif recognition"
-   ],
-   "_select_reason": "operation:Sequence motif discovery",
-   "_identifiers": [
-    "pmid:19920119",
-    "pmid:22110040",
-    "pmid:12824381"
-   ],
-   "_registries": {},
-   "_llm_applied": [
-    "description"
-   ],
-   "featured": "",
-   "primary_category": "motif-discovery",
-   "homepage_status": "",
-   "repo_status": "",
-   "publication_title": "ELM server: a new resource for investigating short functional sites in modular eukaryotic proteins",
-   "publication_venue": "Nucleic Acids Research",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/12824381/",
-   "pmid": "12824381",
-   "doi": "10.1093/nar/gkg545",
-   "citations_recent": 6,
-   "citations_recent_year": "2025",
-   "license_source": "",
    "registries": ""
   },
   {
@@ -19228,77 +19154,6 @@
    "registries": ""
   },
   {
-   "id": "rnabindr",
-   "name": "RNABindR",
-   "description": "Identifies and displays RNA-binding residues in known complexes and predicts them in proteins of unknown structure using a Naive Bayes classifier",
-   "categories": [
-    "tfbs-prediction"
-   ],
-   "tier": "core",
-   "homepage": "http://ailab1.ist.psu.edu/RNABindR/",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
-   "repo_license": "",
-   "tool_type": [
-    "Web application"
-   ],
-   "topics": [
-    "Protein binding sites",
-    "Nucleic acid sites, features and motifs",
-    "RNA",
-    "DNA binding sites",
-    "Structure prediction"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 189,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "2007",
-   "publication": "pmid:17483510",
-   "publication_is_preprint": false,
-   "biotools_id": "rnabindr",
-   "biotools_url": "https://bio.tools/rnabindr",
-   "last_update": "2024-11-25",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Protein binding site prediction",
-    "Protein feature detection",
-    "Protein-nucleic acid binding prediction",
-    "Transcription factor binding site prediction"
-   ],
-   "_select_reason": "operation:Transcription factor binding site prediction",
-   "_identifiers": [
-    "pmid:17483510",
-    "pmid:16790841"
-   ],
-   "_registries": {},
-   "_llm_applied": [
-    "description"
-   ],
-   "featured": "",
-   "primary_category": "tfbs-prediction",
-   "homepage_status": "dead",
-   "repo_status": "",
-   "publication_title": "RNABindR: a server for analyzing and predicting RNA-binding sites in proteins",
-   "publication_venue": "Nucleic Acids Research",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/17483510/",
-   "pmid": "17483510",
-   "doi": "10.1093/nar/gkm294",
-   "citations_recent": 4,
-   "citations_recent_year": "2025",
-   "license_source": "",
-   "registries": ""
-  },
-  {
    "id": "slncky",
    "name": "slncky",
    "description": "Filters high-quality lncRNAs from reconstructed RNA-seq data and identifies conserved lncRNAs via a sensitive noncoding alignment method",
@@ -20873,73 +20728,6 @@
    "citations_recent_year": "",
    "license_source": "declared",
    "registries": "bioconductor"
-  },
-  {
-   "id": "xg-m7g",
-   "name": "XG-m7G",
-   "description": "Predicts N7-methylguanosine sites from mRNA sequences using XGBoost and SHAP for interpretability",
-   "categories": [
-    "tfbs-prediction",
-    "regulatory-elements"
-   ],
-   "tier": "core",
-   "homepage": "http://flagship.erc.monash.edu/XG-m7G/",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
-   "repo_license": "",
-   "tool_type": [],
-   "topics": [
-    "Gene transcripts",
-    "Transcriptomics",
-    "Machine learning",
-    "Transcription factors and regulatory sites"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 174,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "2020",
-   "publication": "pmid:33230441",
-   "publication_is_preprint": false,
-   "biotools_id": "xg-m7g",
-   "biotools_url": "https://bio.tools/xg-m7g",
-   "last_update": "2021-03-18",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Feature extraction",
-    "Feature selection",
-    "Promoter prediction"
-   ],
-   "_select_reason": "operation:Promoter prediction",
-   "_identifiers": [
-    "pmid:33230441"
-   ],
-   "_registries": {},
-   "_llm_applied": [
-    "description"
-   ],
-   "featured": "",
-   "primary_category": "tfbs-prediction",
-   "homepage_status": "unreachable",
-   "repo_status": "",
-   "publication_title": "An Interpretable Prediction Model for Identifying N7-Methylguanosine Sites Based on XGBoost and SHAP",
-   "publication_venue": "Molecular Therapy \u2014 Nucleic Acids",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/33230441/",
-   "pmid": "33230441",
-   "doi": "10.1016/j.omtn.2020.08.022",
-   "citations_recent": 28,
-   "citations_recent_year": "2025",
-   "license_source": "",
-   "registries": ""
   },
   {
    "id": "rseg_chipseq",
@@ -23697,72 +23485,6 @@
    "registries": ""
   },
   {
-   "id": "DeepPromise",
-   "name": "DeepPromise",
-   "description": "Comprehensive review and assessment of computational methods for predicting RNA post-transcriptional modification sites from RNA sequences",
-   "categories": [
-    "regulatory-elements"
-   ],
-   "tier": "core",
-   "homepage": "http://DeepPromise.erc.monash.edu/",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
-   "repo_license": "",
-   "tool_type": [
-    "Web application"
-   ],
-   "topics": [
-    "RNA splicing",
-    "Gene transcripts",
-    "RNA-Seq",
-    "Functional, regulatory and non-coding RNA",
-    "Nucleic acid sites, features and motifs"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 152,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "2020",
-   "publication": "pmid:31714956",
-   "publication_is_preprint": false,
-   "biotools_id": "DeepPromise",
-   "biotools_url": "https://bio.tools/DeepPromise",
-   "last_update": "2020-12-20",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Post-translation modification site prediction",
-    "RNA secondary structure prediction",
-    "trans-regulatory element prediction"
-   ],
-   "_select_reason": "operation:trans-regulatory element prediction",
-   "_identifiers": [
-    "pmid:31714956"
-   ],
-   "_registries": {},
-   "featured": "",
-   "primary_category": "regulatory-elements",
-   "homepage_status": "unreachable",
-   "repo_status": "",
-   "publication_title": "Comprehensive review and assessment of computational methods for predicting RNA post-transcriptional modification sites from RNA sequences",
-   "publication_venue": "Briefings in Bioinformatics",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/31714956/",
-   "pmid": "31714956",
-   "doi": "10.1093/bib/bbz112",
-   "citations_recent": 13,
-   "citations_recent_year": "2025",
-   "license_source": "",
-   "registries": ""
-  },
-  {
    "id": "dimelo-seq",
    "name": "DiMeLo-seq",
    "description": "Maps protein-DNA interactions genome wide using long-read, single-molecule sequencing",
@@ -25294,75 +25016,6 @@
    "pmid": "23771147",
    "doi": "10.1093/nar/gkt519",
    "citations_recent": 3,
-   "citations_recent_year": "2025",
-   "license_source": "",
-   "registries": ""
-  },
-  {
-   "id": "rm2target",
-   "name": "RM2Target",
-   "description": "Hosts regulatory relationships between writers, erasers and readers of RNA modifications and their target genes across nine modification types in human and mouse",
-   "categories": [
-    "peak-calling",
-    "chip-resources"
-   ],
-   "tier": "core",
-   "homepage": "http://rm2target.canceromics.org/",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
-   "repo_license": "",
-   "tool_type": [
-    "Database portal"
-   ],
-   "topics": [
-    "Functional, regulatory and non-coding RNA",
-    "Oncology",
-    "RNA splicing",
-    "Gene transcripts",
-    "Pathology"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "Free of charge",
-   "citations": 140,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "2022",
-   "publication": "pmid:36300630",
-   "publication_is_preprint": false,
-   "biotools_id": "rm2target",
-   "biotools_url": "https://bio.tools/rm2target",
-   "last_update": "2022-12-12",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Deposition",
-    "Peak calling"
-   ],
-   "_select_reason": "operation:Peak calling",
-   "_identifiers": [
-    "pmid:36300630"
-   ],
-   "_registries": {},
-   "_llm_applied": [
-    "description"
-   ],
-   "featured": "",
-   "primary_category": "peak-calling",
-   "homepage_status": "",
-   "repo_status": "",
-   "publication_title": "RM2Target: a comprehensive database for targets of writers, erasers and readers of RNA modifications",
-   "publication_venue": "Nucleic Acids Research",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/36300630/",
-   "pmid": "36300630",
-   "doi": "10.1093/nar/gkac945",
-   "citations_recent": 29,
    "citations_recent_year": "2025",
    "license_source": "",
    "registries": ""
@@ -27830,80 +27483,6 @@
    "pmid": "18477632",
    "doi": "10.1093/nar/gkn264",
    "citations_recent": 2,
-   "citations_recent_year": "2025",
-   "license_source": "",
-   "registries": ""
-  },
-  {
-   "id": "m7ghub",
-   "name": "m7GHub",
-   "description": "A database and web platform for internal mRNA m7G sites, including a predictor and mutation impact assessment",
-   "categories": [
-    "motif-databases",
-    "tfbs-prediction",
-    "peak-calling",
-    "chip-resources",
-    "nucleosome-chromatin"
-   ],
-   "tier": "core",
-   "homepage": "http://www.xjtlu.edu.cn/biologicalsciences/m7ghub",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
-   "repo_license": "",
-   "tool_type": [
-    "Database portal",
-    "Web service"
-   ],
-   "topics": [
-    "Gene transcripts",
-    "Epigenetics",
-    "DNA polymorphism",
-    "Transcription factors and regulatory sites",
-    "Functional, regulatory and non-coding RNA"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 123,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "2020",
-   "publication": "pmid:32163126",
-   "publication_is_preprint": false,
-   "biotools_id": "m7ghub",
-   "biotools_url": "https://bio.tools/m7ghub",
-   "last_update": "2021-02-19",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Expression analysis",
-    "PTM site prediction",
-    "Peak calling"
-   ],
-   "_select_reason": "operation:Peak calling",
-   "_identifiers": [
-    "pmid:32163126"
-   ],
-   "_registries": {},
-   "_llm_applied": [
-    "description"
-   ],
-   "featured": "",
-   "primary_category": "motif-databases",
-   "homepage_status": "",
-   "repo_status": "",
-   "publication_title": "m7GHub: deciphering the location, regulation and pathogenesis of internal mRNA N7-methylguanosine (m7G) sites in human",
-   "publication_venue": "Bioinformatics",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/32163126/",
-   "pmid": "32163126",
-   "doi": "10.1093/bioinformatics/btaa178",
-   "citations_recent": 13,
    "citations_recent_year": "2025",
    "license_source": "",
    "registries": ""
@@ -35749,75 +35328,6 @@
    "citations_recent": null,
    "citations_recent_year": "",
    "license_source": "repository",
-   "registries": ""
-  },
-  {
-   "id": "scpsrm",
-   "name": "SCPSRM",
-   "description": "Searches for clusters of CDK consensus motifs in protein sequences",
-   "categories": [
-    "motif-scanning"
-   ],
-   "tier": "extended",
-   "homepage": "http://www.moseslab.csb.utoronto.ca/alan/protein_motifs.html",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
-   "repo_license": "",
-   "tool_type": [
-    "Web application"
-   ],
-   "topics": [
-    "Small molecules",
-    "Sequence sites, features and motifs",
-    "Protein sites, features and motifs",
-    "Proteins",
-    "Protein structural motifs and surfaces"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 88,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "2007",
-   "publication": "pmid:17316440",
-   "publication_is_preprint": false,
-   "biotools_id": "scpsrm",
-   "biotools_url": "https://bio.tools/scpsrm",
-   "last_update": "2024-11-25",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Clustering",
-    "Protein structural motif recognition",
-    "Sequence motif recognition"
-   ],
-   "_select_reason": "weak-operation+topic",
-   "_identifiers": [
-    "pmid:17316440"
-   ],
-   "_registries": {},
-   "_llm_applied": [
-    "description"
-   ],
-   "featured": "",
-   "primary_category": "motif-scanning",
-   "homepage_status": "unreachable",
-   "repo_status": "",
-   "publication_title": "Clustering of phosphorylation site recognition motifs can be exploited to predict the targets of cyclin-dependent kinase",
-   "publication_venue": "Genome biology",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/17316440/",
-   "pmid": "17316440",
-   "doi": "10.1186/gb-2007-8-2-r23",
-   "citations_recent": 1,
-   "citations_recent_year": "2025",
-   "license_source": "",
    "registries": ""
   },
   {
@@ -44034,72 +43544,6 @@
    "publication_venue": "",
    "publication_url": "https://pubmed.ncbi.nlm.nih.gov/33624746/",
    "pmid": "33624746",
-   "doi": "",
-   "citations_recent": null,
-   "citations_recent_year": "",
-   "license_source": "",
-   "registries": ""
-  },
-  {
-   "id": "salad",
-   "name": "SALAD",
-   "description": "It is a unique comparative genomics database from plant-genome-based proteome data sets",
-   "categories": [
-    "motif-comparison",
-    "comparative"
-   ],
-   "tier": "core",
-   "homepage": "http://salad.dna.affrc.go.jp/salad/en/",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
-   "repo_license": "",
-   "tool_type": [
-    "Database portal"
-   ],
-   "topics": [
-    "Model organisms",
-    "Plant biology",
-    "Proteins",
-    "Proteomics"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 67,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "2009",
-   "publication": "pmid:19854933",
-   "publication_is_preprint": false,
-   "biotools_id": "salad",
-   "biotools_url": "https://bio.tools/salad",
-   "last_update": "2024-11-25",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Clustering",
-    "Phylogenetic tree comparison",
-    "Sequence motif comparison"
-   ],
-   "_select_reason": "operation:Sequence motif comparison",
-   "_identifiers": [
-    "pmid:19854933"
-   ],
-   "_registries": {},
-   "featured": "",
-   "primary_category": "motif-comparison",
-   "homepage_status": "",
-   "repo_status": "",
-   "publication_title": "",
-   "publication_venue": "",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/19854933/",
-   "pmid": "19854933",
    "doi": "",
    "citations_recent": null,
    "citations_recent_year": "",
@@ -54498,76 +53942,6 @@
    "registries": ""
   },
   {
-   "id": "m5upred",
-   "name": "m5UPred",
-   "description": "Predicts RNA 5-methyluridine sites from primary sequences using a support vector machine",
-   "categories": [
-    "regulatory-elements",
-    "nucleosome-chromatin"
-   ],
-   "tier": "core",
-   "homepage": "https://www.xjtlu.edu.cn/biologicalsciences/m5u",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
-   "repo_license": "",
-   "tool_type": [
-    "Web service"
-   ],
-   "topics": [
-    "Gene transcripts",
-    "Functional, regulatory and non-coding RNA",
-    "RNA splicing",
-    "RNA immunoprecipitation",
-    "Epigenetics"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 48,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "2020",
-   "publication": "pmid:33230471",
-   "publication_is_preprint": false,
-   "biotools_id": "m5upred",
-   "biotools_url": "https://bio.tools/m5upred",
-   "last_update": "2021-02-19",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Data retrieval",
-    "PTM site prediction",
-    "trans-regulatory element prediction"
-   ],
-   "_select_reason": "operation:trans-regulatory element prediction",
-   "_identifiers": [
-    "pmid:33230471"
-   ],
-   "_registries": {},
-   "_llm_applied": [
-    "description"
-   ],
-   "featured": "",
-   "primary_category": "regulatory-elements",
-   "homepage_status": "",
-   "repo_status": "",
-   "publication_title": "m5UPred: A Web Server for the Prediction of RNA 5-Methyluridine Sites from Sequences",
-   "publication_venue": "Molecular Therapy \u2014 Nucleic Acids",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/33230471/",
-   "pmid": "33230471",
-   "doi": "10.1016/j.omtn.2020.09.031",
-   "citations_recent": 3,
-   "citations_recent_year": "2025",
-   "license_source": "",
-   "registries": ""
-  },
-  {
    "id": "methget",
    "name": "MethGET",
    "description": "Correlates genome-wide DNA methylation and gene expression from user-provided whole-genome bisulfite sequencing data, supporting CG, CHG, and CHH contexts",
@@ -59147,71 +58521,6 @@
    "citations_recent": 0,
    "citations_recent_year": "2025",
    "license_source": "declared",
-   "registries": ""
-  },
-  {
-   "id": "mirfold",
-   "name": "MiRfold",
-   "description": "Searches for miRNA-like folding in sequences surrounding putative miRNAs, optimized on plant miRNAs",
-   "categories": [
-    "regulatory-elements"
-   ],
-   "tier": "core",
-   "homepage": "http://wwwabi.snv.jussieu.fr/research/publi/small_ncRNA/",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
-   "repo_license": "",
-   "tool_type": [
-    "Command-line tool"
-   ],
-   "topics": [
-    "Plant biology",
-    "RNA",
-    "Functional, regulatory and non-coding RNA"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 42,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "2005",
-   "publication": "pmid:16005138",
-   "publication_is_preprint": false,
-   "biotools_id": "mirfold",
-   "biotools_url": "https://bio.tools/mirfold",
-   "last_update": "2024-11-25",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Transcriptional regulatory element prediction"
-   ],
-   "_select_reason": "operation:Transcriptional regulatory element prediction",
-   "_identifiers": [
-    "pmid:16005138"
-   ],
-   "_registries": {},
-   "_llm_applied": [
-    "description"
-   ],
-   "featured": "",
-   "primary_category": "regulatory-elements",
-   "homepage_status": "unreachable",
-   "repo_status": "",
-   "publication_title": "Identification of new small non-coding RNAs from tobacco and Arabidopsis",
-   "publication_venue": "Biochimie",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/16005138/",
-   "pmid": "16005138",
-   "doi": "10.1016/j.biochi.2005.06.001",
-   "citations_recent": 0,
-   "citations_recent_year": "2025",
-   "license_source": "",
    "registries": ""
   },
   {
@@ -78239,71 +77548,6 @@
    "doi": "10.1016/j.ajhg.2021.01.009",
    "citations_recent": null,
    "citations_recent_year": "",
-   "license_source": "",
-   "registries": ""
-  },
-  {
-   "id": "m6ampred",
-   "name": "m6AmPred",
-   "description": "Identifies RNA N6,2'-O-dimethyladenosine (m6Am) sites from RNA sequence data",
-   "categories": [
-    "regulatory-elements"
-   ],
-   "tier": "core",
-   "homepage": "https://www.xjtlu.edu.cn/biologicalsciences/m6am",
-   "repo_url": "",
-   "repo_origin": "",
-   "repo_stars": null,
-   "repo_pushed": "",
-   "repo_archived": null,
-   "repo_language": "",
-   "repo_license": "",
-   "tool_type": [
-    "Web application"
-   ],
-   "topics": [
-    "Gene transcripts",
-    "Molecular biology",
-    "Functional, regulatory and non-coding RNA"
-   ],
-   "languages": [],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 26,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "2021",
-   "publication": "pmid:33540081",
-   "publication_is_preprint": false,
-   "biotools_id": "m6ampred",
-   "biotools_url": "https://bio.tools/m6ampred",
-   "last_update": "2021-04-11",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "trans-regulatory element prediction"
-   ],
-   "_select_reason": "operation:trans-regulatory element prediction",
-   "_identifiers": [
-    "pmid:33540081"
-   ],
-   "_registries": {},
-   "_llm_applied": [
-    "description"
-   ],
-   "featured": "",
-   "primary_category": "regulatory-elements",
-   "homepage_status": "",
-   "repo_status": "",
-   "publication_title": "m6AmPred: Identifying RNA N6, 2\u2032-O-dimethyladenosine (m6Am) sites based on sequence-derived information",
-   "publication_venue": "Methods",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/33540081/",
-   "pmid": "33540081",
-   "doi": "10.1016/j.ymeth.2021.01.007",
-   "citations_recent": 1,
-   "citations_recent_year": "2025",
    "license_source": "",
    "registries": ""
   },
@@ -116903,83 +116147,6 @@
    "registries": ""
   },
   {
-   "id": "prmd",
-   "name": "PRMD",
-   "description": "Integrates plant RNA modification data across 20 species with visualization and functional analysis tools",
-   "categories": [
-    "motif-databases",
-    "tfbs-prediction",
-    "regulatory-elements",
-    "peak-calling",
-    "chip-resources"
-   ],
-   "tier": "core",
-   "homepage": "http://bioinformatics.sc.cn/PRMD",
-   "repo_url": "https://github.com/rnainformatics/PRMD",
-   "repo_origin": "recorded",
-   "repo_stars": 0,
-   "repo_pushed": "2023-08-21",
-   "repo_archived": false,
-   "repo_language": "Shell",
-   "repo_license": "",
-   "tool_type": [
-    "Database portal"
-   ],
-   "topics": [
-    "Plant biology",
-    "RNA",
-    "Transcription factors and regulatory sites",
-    "Agricultural science",
-    "Pathology"
-   ],
-   "languages": [
-    "Shell",
-    "R"
-   ],
-   "license": "",
-   "maturity": "",
-   "cost": "",
-   "citations": 11,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "2024",
-   "publication": "pmid:37831097",
-   "publication_is_preprint": false,
-   "biotools_id": "prmd",
-   "biotools_url": "https://bio.tools/prmd",
-   "last_update": "2024-11-24",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "PTM site prediction",
-    "Peak calling",
-    "RNA structure prediction",
-    "trans-regulatory element prediction"
-   ],
-   "_select_reason": "operation:Peak calling",
-   "_identifiers": [
-    "pmid:37831097"
-   ],
-   "_registries": {},
-   "_llm_applied": [
-    "description"
-   ],
-   "featured": "",
-   "primary_category": "motif-databases",
-   "homepage_status": "",
-   "repo_status": "",
-   "publication_title": "PRMD: an integrated database for plant RNA modifications",
-   "publication_venue": "Nucleic Acids Research",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/37831097/",
-   "pmid": "37831097",
-   "doi": "10.1093/nar/gkad851",
-   "citations_recent": 4,
-   "citations_recent_year": "2025",
-   "license_source": "",
-   "registries": ""
-  },
-  {
    "id": "scHiMe",
    "name": "scHiMe",
    "description": "predicting single-cell DNA methylation levels based on single-cell Hi-C data",
@@ -119417,81 +118584,6 @@
    "citations_recent_year": "2025",
    "license_source": "declared",
    "registries": "conda"
-  },
-  {
-   "id": "meripseqpipe",
-   "name": "MeRIPseqPipe",
-   "description": "An integrated analysis pipeline for MeRIP-seq data, from basic processing to downstream analysis with visualization reports",
-   "categories": [
-    "peak-calling"
-   ],
-   "tier": "core",
-   "homepage": "https://github.com/canceromics/MeRIPseqPipe",
-   "repo_url": "https://github.com/canceromics/MeRIPseqPipe",
-   "repo_origin": "recorded",
-   "repo_stars": 47,
-   "repo_pushed": "2024-05-20",
-   "repo_archived": false,
-   "repo_language": "Nextflow",
-   "repo_license": "MIT",
-   "tool_type": [
-    "Command-line tool"
-   ],
-   "topics": [
-    "Workflows",
-    "Gene expression",
-    "RNA-Seq",
-    "Gene transcripts",
-    "ChIP-seq"
-   ],
-   "languages": [
-    "R",
-    "Shell",
-    "Perl"
-   ],
-   "license": "MIT",
-   "maturity": "",
-   "cost": "Free of charge",
-   "citations": 10,
-   "citation_note": "",
-   "citations_total": null,
-   "citations_papers": null,
-   "year": "2022",
-   "publication": "pmid:35022687",
-   "publication_is_preprint": false,
-   "biotools_id": "meripseqpipe",
-   "biotools_url": "https://bio.tools/meripseqpipe",
-   "last_update": "2022-06-20",
-   "source": "bio.tools",
-   "tags": [],
-   "_operations": [
-    "Differential gene expression profiling",
-    "Peak calling",
-    "Visualisation"
-   ],
-   "_select_reason": "operation:Peak calling",
-   "_identifiers": [
-    "pmid:35022687"
-   ],
-   "_registries": {
-    "docker": "https://hub.docker.com/r/kingzhuky/meripseqpipe"
-   },
-   "_llm_applied": [
-    "description"
-   ],
-   "featured": "",
-   "primary_category": "peak-calling",
-   "homepage_status": "",
-   "repo_status": "",
-   "publication_title": "MeRIPseqPipe: an integrated analysis pipeline for MeRIP-seq data based on Nextflow",
-   "publication_venue": "Bioinformatics",
-   "publication_url": "https://pubmed.ncbi.nlm.nih.gov/35022687/",
-   "pmid": "35022687",
-   "doi": "10.1093/bioinformatics/btac025",
-   "citations_recent": 2,
-   "citations_recent_year": "2025",
-   "license_source": "declared",
-   "registries": "docker"
   },
   {
    "id": "met",

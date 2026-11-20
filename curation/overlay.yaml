@@ -745,6 +745,19 @@ exclude:
   subtype-gan: Multi-omics cancer subtyping; called out of scope by both models in the 2026-11-20 check of the September additions
   uncalled: Targeted nanopore sequencing by real-time signal mapping; called out of scope by both models in the 2026-11-20 check of the September additions
   MOSClip: Multi-omics pathway survival analysis; called out of scope by both models in the 2026-11-20 check of the September additions
+  xg-m7g: Predicts RNA m7G sites, an RNA modification; called out of scope by both models in the 2026-11-19 scope audit
+  DeepPromise: Predicts RNA modification sites; called out of scope by both models in the 2026-11-19 scope audit
+  rm2target: Database of RNA modification writer/eraser/reader targets; called out of scope by both models in the 2026-11-19 scope audit
+  m7ghub: RNA m7G modification database; called out of scope by both models in the 2026-11-19 scope audit
+  m5upred: Predicts RNA m5U sites, an RNA modification; called out of scope by both models in the 2026-11-19 scope audit
+  m6ampred: Predicts RNA m6Am sites, an RNA modification; called out of scope by both models in the 2026-11-19 scope audit
+  prmd: Database of plant RNA modifications; called out of scope by both models in the 2026-11-19 scope audit
+  meripseqpipe: MeRIP-seq (RNA m6A) analysis pipeline; called out of scope by both models in the 2026-11-19 scope audit
+  elm: Short linear motifs in proteins; called out of scope by both models in the 2026-11-19 scope audit
+  rnabindr: Predicts RNA-binding residues in proteins; called out of scope by both models in the 2026-11-19 scope audit
+  scpsrm: Predicts kinase substrate motifs in proteins; called out of scope by both models in the 2026-11-19 scope audit
+  salad: Plant proteome motif database; called out of scope by both models in the 2026-11-19 scope audit
+  mirfold: miRNA secondary structure folding; RNA structure; called out of scope by both models in the 2026-11-19 scope audit
 publications:
   ep3: pmid:18096745
   pyPINTS: ''
