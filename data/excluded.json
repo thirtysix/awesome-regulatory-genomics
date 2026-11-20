@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 216,
+  "count": 230,
   "note": "Records the hand-written overlay excludes, with the full row they had when dropped. Delete the id from overlay.yaml: exclude and rebuild to reinstate one."
  },
  "tools": [
@@ -1862,6 +1862,67 @@
    "primary_category": "regulatory-elements"
   },
   {
+   "id": "memo",
+   "name": "MEMO",
+   "description": "Server that predicts arginine and lysine sites that undergo methylation using a support vector machine (SVM).",
+   "categories": [
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "extended",
+   "homepage": "https://pubmed.ncbi.nlm.nih.gov/16845004/",
+   "repo_url": "https://github.com/MEMO-toolbox/MEMO",
+   "repo_origin": "recorded",
+   "repo_stars": 0,
+   "repo_pushed": "2016-11-10",
+   "repo_archived": false,
+   "repo_language": "Matlab",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Machine learning",
+    "Epigenetics",
+    "Microarray experiment",
+    "Methylated DNA immunoprecipitation"
+   ],
+   "languages": [
+    "MATLAB"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 143,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:16845004",
+   "publication_is_preprint": false,
+   "biotools_id": "memo",
+   "biotools_url": "https://bio.tools/memo",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [
+    "no-software-url"
+   ],
+   "_operations": [
+    "Gene prediction",
+    "Methylation analysis",
+    "Protein post-translation modification site prediction"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "pmid:16845004"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts protein methylation sites, not DNA methylation; called out of scope by both models in the 2026-11-19 scope audit",
+   "note": "url reviewed 2026-09-03: https://github.com/MEMO-toolbox/MEMO resolves but serves different software, and no replacement was found; pointing at the paper instead",
+   "featured": "",
+   "primary_category": "nucleosome-chromatin"
+  },
+  {
    "id": "starmir",
    "name": "STarMir",
    "description": "STarMir is a web server for prediction of microRNA binding sites.",
@@ -3338,6 +3399,64 @@
    "primary_category": "motif-discovery"
   },
   {
+   "id": "chg",
+   "name": "CHG",
+   "description": "CHG is a systematically integrated database of cancer hallmark genes",
+   "categories": [
+    "chip-resources",
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "http://www.bio-bigdata.com/CHG/index.html",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Database portal"
+   ],
+   "topics": [
+    "Oncology",
+    "Epigenetics",
+    "Genetic variation",
+    "Molecular interactions, pathways and networks",
+    "Pathology"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 57,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "pmid:32117445",
+   "publication_is_preprint": false,
+   "biotools_id": "chg",
+   "biotools_url": "https://bio.tools/chg",
+   "last_update": "2021-02-11",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Gene methylation analysis",
+    "Methylation calling",
+    "Text mining"
+   ],
+   "_select_reason": "operation:Gene methylation analysis",
+   "_identifiers": [
+    "pmid:32117445"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Database of cancer hallmark genes; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "chip-resources"
+  },
+  {
    "id": "trapp",
    "name": "TRAPP",
    "description": "TRAnsient Pockets in Proteins",
@@ -4710,6 +4829,63 @@
    "primary_category": "grn-inference"
   },
   {
+   "id": "deep-pla",
+   "name": "Deep-PLA",
+   "description": "Deep-PLA is a web server developed for understanding the reversible enzyme-specific lysine acetylation regulation for histone acetyltransferases",
+   "categories": [
+    "tfbs-prediction",
+    "grn-inference"
+   ],
+   "tier": "core",
+   "homepage": "http://deeppla.cancerbio.info",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Protein interactions",
+    "Oncology",
+    "Machine learning",
+    "Transcription factors and regulatory sites",
+    "Pathology"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 41,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "pmid:32978618",
+   "publication_is_preprint": false,
+   "biotools_id": "deep-pla",
+   "biotools_url": "https://bio.tools/deep-pla",
+   "last_update": "2021-02-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Gene regulatory network prediction",
+    "PTM site prediction",
+    "Protein secondary structure prediction"
+   ],
+   "_select_reason": "operation:Gene regulatory network prediction",
+   "_identifiers": [
+    "pmid:32978618"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts protein post-translational modifications; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "tfbs-prediction"
+  },
+  {
    "id": "rna_analyzer",
    "name": "RNA Analyzer",
    "description": "Searches for known structures and identifies RNA motifs in your input sequence.",
@@ -5099,6 +5275,68 @@
    "primary_category": "motif-discovery"
   },
   {
+   "id": "motifeR",
+   "name": "motifeR",
+   "description": "An Integrated Web Software for Identification and Visualization of Protein Posttranslational Modification Motifs",
+   "categories": [
+    "motif-discovery",
+    "motif-scanning"
+   ],
+   "tier": "core",
+   "homepage": "https://www.omicsolution.org/wukong/motifeR",
+   "repo_url": "https://github.com/wangshisheng/motifeRapp",
+   "repo_origin": "recorded",
+   "repo_stars": 8,
+   "repo_pushed": "2024-01-26",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "NOASSERTION",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Sequence sites, features and motifs",
+    "Protein modifications",
+    "Proteomics",
+    "Sequence analysis",
+    "Small molecules"
+   ],
+   "languages": [
+    "R",
+    "JavaScript"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 35,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2019",
+   "publication": "pmid:31622013",
+   "publication_is_preprint": false,
+   "biotools_id": "motifeR",
+   "biotools_url": "https://bio.tools/motifeR",
+   "last_update": "2020-12-29",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "PTM localisation",
+    "Post-translation modification site prediction",
+    "Sequence motif discovery",
+    "Sequence motif recognition",
+    "Visualisation"
+   ],
+   "_select_reason": "operation:Sequence motif discovery",
+   "_identifiers": [
+    "pmid:31622013"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Protein motifs at post-translational modification sites; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "motif-discovery"
+  },
+  {
    "id": "hot_scan",
    "name": "hot_scan",
    "description": "Free software to detect genomic regions unusually rich (hotspot) in a given pattern via scan statistics.",
@@ -5153,6 +5391,61 @@
    "_excluded_reason": "Detects translocation breakpoint hotspots, not regulatory elements",
    "featured": "",
    "primary_category": "motif-scanning"
+  },
+  {
+   "id": "ismags",
+   "name": "ISMAGS",
+   "description": "A Cytoscape app for motif enumeration with ISMAGS",
+   "categories": [
+    "motif-discovery",
+    "motif-scanning"
+   ],
+   "tier": "core",
+   "homepage": "https://gitlab.psb.ugent.be/thpar/ISMAGS_Cytoscape",
+   "repo_url": "https://github.com/biointec/ismags",
+   "repo_origin": "recorded",
+   "repo_stars": 3,
+   "repo_pushed": "2022-08-17",
+   "repo_archived": false,
+   "repo_language": "Java",
+   "repo_license": "GPL-3.0",
+   "tool_type": [],
+   "topics": [
+    "Sequence sites, features and motifs",
+    "Systems biology",
+    "Protein structural motifs and surfaces"
+   ],
+   "languages": [
+    "Java"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 34,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2017",
+   "publication": "pmid:28158465",
+   "publication_is_preprint": false,
+   "biotools_id": "ismags",
+   "biotools_url": "https://bio.tools/ismags",
+   "last_update": "2021-01-14",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Database search",
+    "Sequence motif discovery",
+    "Sequence motif recognition"
+   ],
+   "_select_reason": "operation:Sequence motif discovery",
+   "_identifiers": [
+    "pmid:28158465"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Enumerates network motifs in graphs, not sequence motifs; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "motif-discovery"
   },
   {
    "id": "goegcn",
@@ -6137,6 +6430,64 @@
    "primary_category": "uncategorised"
   },
   {
+   "id": "gcsenet",
+   "name": "GCSENet",
+   "description": "GCSENet is a novel learning-based framework for miRNA-disease association identification via graph convolutional neural networks, convolutional neural networks, Squeeze-and-Excitation Networks(SENet).",
+   "categories": [
+    "regulatory-elements"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/Appleabc123/GCSENet",
+   "repo_url": "https://github.com/Appleabc123/GCSENet",
+   "repo_origin": "recorded",
+   "repo_stars": 2,
+   "repo_pushed": "2021-03-23",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "",
+   "tool_type": [
+    "Workbench"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "Machine learning",
+    "Pathology",
+    "Oncology",
+    "Biotherapeutics"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 22,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "pmid:34081706",
+   "publication_is_preprint": false,
+   "biotools_id": "gcsenet",
+   "biotools_url": "https://bio.tools/gcsenet",
+   "last_update": "2021-11-08",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Network analysis",
+    "Promoter prediction",
+    "miRNA target prediction"
+   ],
+   "_select_reason": "operation:Promoter prediction",
+   "_identifiers": [
+    "pmid:34081706"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts miRNA-disease associations; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "regulatory-elements"
+  },
+  {
    "id": "peaks2utr",
    "name": "peaks2utr",
    "description": "Tool that annotates 3' untranslated regions (UTR) for a given set of aligned sequencing reads in BAM format, and canonical annotation in GFF or GTF format.",
@@ -6419,6 +6770,65 @@
    "_excluded_reason": "Focuses on general path-based mining of omics-integrated networks, not specific to regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "capsnh_kcr",
+   "name": "CapsNh-Kcr",
+   "description": "Capsule network-based prediction of lysine crotonylation sites in human non-histone proteins.",
+   "categories": [
+    "motif-scanning",
+    "nucleosome-chromatin"
+   ],
+   "tier": "extended",
+   "homepage": "https://github.com/Jhabindra-bioinfo/CapsNh-Kcr",
+   "repo_url": "https://github.com/Jhabindra-bioinfo/CapsNh-Kcr",
+   "repo_origin": "recorded",
+   "repo_stars": 1,
+   "repo_pushed": "2023-06-02",
+   "repo_archived": false,
+   "repo_language": "Jupyter Notebook",
+   "repo_license": "",
+   "tool_type": [
+    "Script"
+   ],
+   "topics": [
+    "Protein modifications",
+    "Sequence sites, features and motifs",
+    "Epigenetics",
+    "Small molecules",
+    "Proteomics"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "Not licensed",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 19,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2023",
+   "publication": "pmid:36544479",
+   "publication_is_preprint": false,
+   "biotools_id": "capsnh_kcr",
+   "biotools_url": "https://bio.tools/capsnh_kcr",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "PTM identification",
+    "Protein feature detection",
+    "Sequence motif recognition"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "pmid:36544479"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts lysine crotonylation, a protein post-translational modification; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "motif-scanning"
   },
   {
    "id": "lircentral",
@@ -7266,6 +7676,64 @@
    "primary_category": "grn-inference"
   },
   {
+   "id": "oaob",
+   "name": "OAOB",
+   "description": "Multi-omics molecular biomarkers and database of osteoarthritis.",
+   "categories": [
+    "chip-resources",
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "http://ibi.zju.edu.cn/oaobdb/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Database portal"
+   ],
+   "topics": [
+    "Biomarkers",
+    "RNA-Seq",
+    "Epigenetics",
+    "Gene expression",
+    "GWAS study"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 15,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2022",
+   "publication": "pmid:35788653",
+   "publication_is_preprint": false,
+   "biotools_id": "oaob",
+   "biotools_url": "https://bio.tools/oaob",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Data retrieval",
+    "Differential gene expression profiling",
+    "Gene methylation analysis"
+   ],
+   "_select_reason": "operation:Gene methylation analysis",
+   "_identifiers": [
+    "pmid:35788653"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Database of osteoarthritis biomarkers; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "chip-resources"
+  },
+  {
    "id": "scanmot",
    "name": "SCANMOT",
    "description": "SCANMOT is a sequence similarity searching tool that adds the additional constraints of simultaneous matching of multiple motifs.",
@@ -7840,6 +8308,61 @@
    "_excluded_reason": "CellTICS identifies cell types from scRNA-seq data, not regulatory genomics; admitted on EDAM 'Gene regulatory network prediction' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "polyq-db",
+   "name": "PolyQ",
+   "description": "Integrated database on polyglutamine diseases",
+   "categories": [
+    "dna-methylation"
+   ],
+   "tier": "extended",
+   "homepage": "https://polyq.pt/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Database portal"
+   ],
+   "topics": [
+    "Pathology",
+    "Public health and epidemiology",
+    "Biological databases",
+    "Gene transcripts",
+    "Small molecules"
+   ],
+   "languages": [],
+   "license": "CC-BY-4.0",
+   "maturity": "",
+   "cost": "",
+   "citations": 13,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2023",
+   "publication": "pmid:37599593",
+   "publication_is_preprint": false,
+   "biotools_id": "polyq-db",
+   "biotools_url": "https://bio.tools/polyq-db",
+   "last_update": "2024-03-08",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Database search",
+    "Methylation analysis"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "pmid:37599593"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Database of polyglutamine diseases; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "dna-methylation"
   },
   {
    "id": "casilico",
@@ -8863,6 +9386,64 @@
    ],
    "_registries": {},
    "_excluded_reason": "SCAN is a database for single-cell and spatial transcriptomics of the nervous system, not a regulatory-genomics tool",
+   "featured": "",
+   "primary_category": "motif-scanning"
+  },
+  {
+   "id": "webgmap",
+   "name": "WebGMAP",
+   "description": "A web server with a suite of tools for cDNA-genome alignment, visualization and mining",
+   "categories": [
+    "motif-scanning",
+    "dna-methylation"
+   ],
+   "tier": "extended",
+   "homepage": "http://www.bioinfolab.org/software/webgmap",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Gene transcripts",
+    "Sequence analysis",
+    "DNA",
+    "Mapping",
+    "Sequencing"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 7,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2009",
+   "publication": "pmid:19465381",
+   "publication_is_preprint": false,
+   "biotools_id": "webgmap",
+   "biotools_url": "https://bio.tools/webgmap",
+   "last_update": "2018-12-10",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Bisulfite mapping",
+    "Filtering",
+    "Sequence alignment",
+    "Sequence motif recognition"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "pmid:19465381"
+   ],
+   "_registries": {},
+   "_excluded_reason": "General cDNA-to-genome alignment and gene annotation; called out of scope by both models in the 2026-11-19 scope audit",
    "featured": "",
    "primary_category": "motif-scanning"
   },
@@ -9917,6 +10498,60 @@
    "primary_category": "tfbs-prediction"
   },
   {
+   "id": "nlmixr2",
+   "name": "nlmixr2",
+   "description": "nlmixr2 is an open-source R package designed for nonlinear mixed-effects modeling in population PK/PD",
+   "categories": [
+    "tfbs-prediction",
+    "grn-inference"
+   ],
+   "tier": "core",
+   "homepage": "https://nlmixr2.org/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [],
+   "topics": [
+    "Drug metabolism",
+    "Pharmacology",
+    "Transcription factors and regulatory sites",
+    "Public health and epidemiology",
+    "Safety sciences"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 4,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2026",
+   "publication": "pmid:41787065",
+   "publication_is_preprint": false,
+   "biotools_id": "nlmixr2",
+   "biotools_url": "https://bio.tools/nlmixr2",
+   "last_update": "2026-11-04",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Gene regulatory network analysis",
+    "Visualisation"
+   ],
+   "_select_reason": "operation:Gene regulatory network analysis",
+   "_identifiers": [
+    "pmid:41787065"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Population PK/PD modelling (pharmacometrics); filed under TFBS prediction upstream; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "tfbs-prediction"
+  },
+  {
    "id": "deepnd",
    "name": "DeepND",
    "description": "DeepND is a cross-disorder gene discovery algorithm (Deep Neurodevelopmenal Disorders algorithm) It analyzes comorbid neurodevelopmental disorders simultaneously and explicitly learns the shared and disorder-specific genetic features using multitask learning",
@@ -10426,6 +11061,57 @@
    "_excluded_reason": "Focuses on abdominal aortic aneurysm disease genes and SNPs, not regulatory genomics; admitted on EDAM 'Gene regulatory network prediction' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "bayesmotif",
+   "name": "BayesMotif",
+   "description": "BayesMotif is a de novo identification algorithm for finding a common type of protein sorting motifs in which a highly conserved anchor is present along with a less conserved motif regions.",
+   "categories": [
+    "motif-discovery"
+   ],
+   "tier": "core",
+   "homepage": "http://mleg.cse.sc.edu/BayesMotif/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Protein sorting"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 2,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:20122242",
+   "publication_is_preprint": false,
+   "biotools_id": "bayesmotif",
+   "biotools_url": "https://bio.tools/bayesmotif",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Motif discovery",
+    "Protein sequence analysis"
+   ],
+   "_select_reason": "operation:Motif discovery",
+   "_identifiers": [
+    "pmid:20122242"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Discovers protein sorting motifs; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "motif-discovery"
   },
   {
    "id": "3d-spagnn-e",
@@ -11049,6 +11735,62 @@
    "_excluded_reason": "Tool predicts retrosynthesis pathways for plant natural products, not gene regulatory networks; admitted on EDAM 'Gene regulatory network prediction' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "mimicdetector",
+   "name": "mimicDetector",
+   "description": "mimicDetector is a Python/Snakemake k-mer-based pipeline that detects protein-level molecular mimicry between pathogen and host proteomes; it was applied to 17 globally important pathogens and published in Bioinformatics (2026).",
+   "categories": [
+    "motif-scanning"
+   ],
+   "tier": "extended",
+   "homepage": "https://github.com/kayleerich/mimicDetector/",
+   "repo_url": "https://github.com/kayleerich/mimicDetector",
+   "repo_origin": "recorded",
+   "repo_stars": 2,
+   "repo_pushed": "2026-09-08",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "GPL-3.0",
+   "tool_type": [],
+   "topics": [
+    "Workflows",
+    "Cell biology",
+    "Proteins",
+    "Small molecules",
+    "Sequence sites, features and motifs"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 0,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2026",
+   "publication": "pmid:41525347",
+   "publication_is_preprint": false,
+   "biotools_id": "mimicdetector",
+   "biotools_url": "https://bio.tools/mimicdetector",
+   "last_update": "2026-11-04",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Peptide immunogenicity prediction",
+    "Sequence motif recognition",
+    "Virulence prediction"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "pmid:41525347"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Detects protein-level molecular mimicry between pathogen and host; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "motif-scanning"
   },
   {
    "id": "tetrex",
@@ -11830,6 +12572,66 @@
    "_excluded_reason": "Focuses on gene modules and clinical outcomes in SLE, not on regulatory genomics; admitted on EDAM 'Gene regulatory network prediction' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "ctdpathsim",
+   "name": "CTDPathSim",
+   "description": "The R package CTDPathSim is a computational pipeline to compute similarity scores between patient samples and cell lines using a pathway activity-based approach",
+   "categories": [
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/bozdaglab/CTDPathSim",
+   "repo_url": "https://github.com/bozdaglab/CTDPathSim",
+   "repo_origin": "recorded",
+   "repo_stars": 0,
+   "repo_pushed": "2022-04-13",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "NOASSERTION",
+   "tool_type": [
+    "Library",
+    "Workflow"
+   ],
+   "topics": [
+    "Epigenetics",
+    "Personalised medicine",
+    "Oncology",
+    "Pharmacogenomics",
+    "Molecular interactions, pathways and networks"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "CC-BY-NC-4.0",
+   "maturity": "",
+   "cost": "",
+   "citations": 0,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.1101/2020.06.13.149666",
+   "publication_is_preprint": true,
+   "biotools_id": "ctdpathsim",
+   "biotools_url": "https://bio.tools/ctdpathsim",
+   "last_update": "2021-02-18",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Deisotoping",
+    "Expression analysis",
+    "Gene methylation analysis"
+   ],
+   "_select_reason": "operation:Gene methylation analysis",
+   "_identifiers": [
+    "doi:10.1101/2020.06.13.149666"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Pathway-activity similarity between samples; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "nucleosome-chromatin"
   },
   {
    "id": "rcistarget",

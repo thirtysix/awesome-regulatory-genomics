@@ -680,6 +680,20 @@ exclude:
     motif comparison' alone
   psi-blast_rest: General protein/DNA sequence similarity search (BLAST); admitted on the text pattern
     'position specific', and was the most-cited row in the catalog at 74,893
+  nlmixr2: Population PK/PD modelling (pharmacometrics); filed under TFBS prediction upstream; called out of scope by both models in the 2026-11-19 scope audit
+  mimicdetector: Detects protein-level molecular mimicry between pathogen and host; called out of scope by both models in the 2026-11-19 scope audit
+  memo: Predicts protein methylation sites, not DNA methylation; called out of scope by both models in the 2026-11-19 scope audit
+  capsnh_kcr: Predicts lysine crotonylation, a protein post-translational modification; called out of scope by both models in the 2026-11-19 scope audit
+  deep-pla: Predicts protein post-translational modifications; called out of scope by both models in the 2026-11-19 scope audit
+  motifeR: Protein motifs at post-translational modification sites; called out of scope by both models in the 2026-11-19 scope audit
+  polyq-db: Database of polyglutamine diseases; called out of scope by both models in the 2026-11-19 scope audit
+  oaob: Database of osteoarthritis biomarkers; called out of scope by both models in the 2026-11-19 scope audit
+  chg: Database of cancer hallmark genes; called out of scope by both models in the 2026-11-19 scope audit
+  gcsenet: Predicts miRNA-disease associations; called out of scope by both models in the 2026-11-19 scope audit
+  ismags: Enumerates network motifs in graphs, not sequence motifs; called out of scope by both models in the 2026-11-19 scope audit
+  bayesmotif: Discovers protein sorting motifs; called out of scope by both models in the 2026-11-19 scope audit
+  ctdpathsim: Pathway-activity similarity between samples; called out of scope by both models in the 2026-11-19 scope audit
+  webgmap: General cDNA-to-genome alignment and gene annotation; called out of scope by both models in the 2026-11-19 scope audit
 publications:
   ep3: pmid:18096745
   pyPINTS: ''
