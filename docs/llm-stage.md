@@ -212,9 +212,16 @@ make build-strict              # or rebuild ignoring them entirely
 `make llm` only asks about records missing from that job's `_processed` list
 in `llm_proposals.yaml`, and only adds entries. The audits record their decisions
 by editing entries in place, so a run that replaces a block undoes them: on
-2026-11-20 one plain run reworded about 2,000 audited descriptions, brought back
-category proposals the category audit had removed, and dropped the 21 stable
-scope exclusions, which returned a kidney-stone protein database to the catalog.
+2026-11-20 one plain run reworded about 2,000 audited descriptions, re-judged the
+categories of ~750 older tools from the model's own rewritten descriptions, and
+dropped the 21 stable scope exclusions, which returned a kidney-stone protein
+database to the catalog.
+
+Why it re-asked at all: the describe cache key was bumped to `describe-v4` on
+2026-08-01 to retune only the paper-mismatch check, and `make llm` was not re-run
+afterwards, so every description was a cache miss. `categorise` and
+`verify-scope` key on the description shown in `data/catalog.json`, which is the
+model's rewrite for ~1,600 tools, so any change to displayed text is a miss too.
 Use `make llm-regenerate` only when you mean to re-audit afterwards.
 
 Anything you agree with should be promoted into `curation/overlay.yaml`, which

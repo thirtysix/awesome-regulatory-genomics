@@ -369,9 +369,10 @@ def paper_context(t: dict) -> dict:
 # Jobs whose output build.py APPLIES to the catalog. By default they only touch
 # records they have never processed, and only ADD entries. On 2026-11-20 a plain
 # `make llm` re-asked about every record and replaced each block: ~2,000
-# descriptions the description audit had settled were reworded, category
-# proposals the category audit had removed came back, and the 21 stable scope
-# exclusions (runs >= 3, from a one-off re-vote) were dropped, which returned a
+# descriptions the description audit had settled were reworded, ~750 older
+# tools were re-categorised from the model's own rewritten descriptions (this
+# job reads the built catalog, so its input changes whenever a description
+# does), and the 21 stable scope exclusions (runs >= 3, from a one-off re-vote) were dropped, which returned a
 # kidney-stone protein database and PRINTS protein-motif scanners to the
 # catalog. Audits record their decisions by editing these blocks in place
 # (`audited: True`, `description_reverted`), so a replace erases them. Rewriting
