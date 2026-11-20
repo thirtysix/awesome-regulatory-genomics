@@ -23,6 +23,40 @@ featured:
   Genrich: Peak caller with replicate handling and an ATAC mode
   TFBSFootprinter: Multi-evidence TFBS scoring combining conservation, CAGE, eQTL and chromatin data
 corrections:
+  deeptools:
+    note: coverage, heatmap and profile plotting; it does not call peaks (2026-11-20)
+    categories:
+    - signal-visualisation
+  wiggler:
+    add_categories:
+    - signal-visualisation
+  seqplots:
+    add_categories:
+    - signal-visualisation
+  sratailor:
+    add_categories:
+    - signal-visualisation
+  coverageview:
+    add_categories:
+    - signal-visualisation
+  metagene2:
+    add_categories:
+    - signal-visualisation
+  bioconductor-profileplyr:
+    add_categories:
+    - signal-visualisation
+  recoup:
+    add_categories:
+    - signal-visualisation
+  soggi:
+    add_categories:
+    - signal-visualisation
+  bioconductor-genomicplot:
+    add_categories:
+    - signal-visualisation
+  VplotR:
+    add_categories:
+    - signal-visualisation
   booleannet:
     note: uncategorised by rules and model; simulates regulatory networks; 18 such tools already file here (2026-11-20)
     add_categories:
@@ -806,6 +840,32 @@ exclude:
   scpsrm: Predicts kinase substrate motifs in proteins; called out of scope by both models in the 2026-11-19 scope audit
   salad: Plant proteome motif database; called out of scope by both models in the 2026-11-19 scope audit
   mirfold: miRNA secondary structure folding; RNA structure; called out of scope by both models in the 2026-11-19 scope audit
+  scapa: Alternative polyadenylation from scRNA-seq; RNA processing; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  scapatrap: Alternative polyadenylation sites; RNA processing; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  scapture: Cleavage and polyadenylation sites from 3' scRNA-seq; RNA processing; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  sctail: Polyadenylation sites from 3' scRNA-seq; RNA processing; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  polya-dg: Poly(A) signal detection; mRNA 3' end processing; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  sfmap: Splicing factor binding sites on RNA; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  hba-deals: Differential expression and splicing from RNA-seq; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  Sierra: Differential transcript usage from scRNA-seq; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  riborex: Differential translation efficiency from Ribo-seq; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  irespred: Predicts internal ribosome entry sites; translation; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  human-ires-atlas: Atlas of IRES elements; translation; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  icodon: Codon usage and mRNA stability; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  lnclocformer: Predicts lncRNA subcellular localisation; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  iflnc: Identifies lncRNAs from RNA-seq; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  xlnc1dcnn: Classifies lncRNA versus coding transcripts; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  cncrnadb: Database of dual-function coding/noncoding RNAs; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  srna_workflow: Small RNA annotation and expression; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  vsrnafinder: Identifies viral small RNAs; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  psrobot: Small RNA precursors and targets; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  phasetank: phasiRNA identification and cascades; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  miRNAmotif: miRNA biogenesis and RBP interaction motifs; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  dimpl: Structured noncoding RNA motif discovery; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  sires: Iron-responsive elements in RNA; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  racoon_clip: RBP CLIP-seq processing; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  piranha-peak: Peak calling for CLIP/RIP-seq protein-RNA data; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
+  snoglobe: Predicts snoRNA RNA targets; post-transcriptional, out by the 2026-11-20 RNA-level scope decision
 publications:
   ep3: pmid:18096745
   pyPINTS: ''

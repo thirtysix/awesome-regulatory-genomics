@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 294,
+  "count": 320,
   "note": "Records the hand-written overlay excludes, with the full row they had when dropped. Delete the id from overlay.yaml: exclude and rebuild to reinstate one."
  },
  "tools": [
@@ -939,6 +939,63 @@
    "primary_category": "motif-discovery"
   },
   {
+   "id": "psrobot",
+   "name": "psRobot",
+   "description": "psRobot is a web-based tool for plant small RNA meta-analysis",
+   "categories": [
+    "regulatory-elements"
+   ],
+   "tier": "core",
+   "homepage": "http://omicslab.genetics.ac.cn/psRobot/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "Gene transcripts",
+    "RNA",
+    "Plant biology",
+    "Small molecules"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 623,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:22693224",
+   "publication_is_preprint": false,
+   "biotools_id": "psrobot",
+   "biotools_url": "https://bio.tools/psrobot",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Protein subcellular localisation prediction",
+    "RNA secondary structure prediction",
+    "Transcriptional regulatory element prediction",
+    "microRNA detection"
+   ],
+   "_select_reason": "operation:Transcriptional regulatory element prediction",
+   "_identifiers": [
+    "pmid:22693224"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Small RNA precursors and targets; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "regulatory-elements"
+  },
+  {
    "id": "elm",
    "name": "Eukaryotic linear motif resource (ELM)",
    "description": "Tool for predicting eukaryotic protein functional sites that report domains, motifs, and sequence patterns based on the input sequence.",
@@ -1277,6 +1334,60 @@
    "_excluded_reason": "Focuses on T-cell receptor sequences and antigens, not regulatory genomics; admitted on EDAM 'Sequence motif discovery' alone",
    "featured": "",
    "primary_category": "motif-discovery"
+  },
+  {
+   "id": "piranha-peak",
+   "name": "Piranha",
+   "description": "Peak-caller for CLIP- and RIP-Seq high-throughput protein-RNA interaction data",
+   "categories": [
+    "peak-annotation"
+   ],
+   "tier": "core",
+   "homepage": "http://smithlabresearch.org/software/piranha/",
+   "repo_url": "https://github.com/smithlabcode/piranha",
+   "repo_origin": "inferred",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Molecular interactions, pathways and networks",
+    "RNA",
+    "RNA-Seq"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 374,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:23024010",
+   "publication_is_preprint": false,
+   "biotools_id": "piranha-peak",
+   "biotools_url": "https://bio.tools/piranha-peak",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Gene-set enrichment analysis"
+   ],
+   "_select_reason": "text:\\bpeak[- ]call(er|ing)?\\b|\\bcalls? p",
+   "_identifiers": [
+    "pmid:23024010"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Peak calling for CLIP/RIP-seq protein-RNA data; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "peak-annotation"
   },
   {
    "id": "toxinpred2",
@@ -2946,6 +3057,123 @@
    "primary_category": "tfbs-prediction"
   },
   {
+   "id": "Sierra",
+   "name": "Sierra",
+   "description": "Discovery of differential transcript usage from polyA-captured single-cell RNA-seq data",
+   "categories": [
+    "peak-calling",
+    "single-cell"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/VCCRI/Sierra",
+   "repo_url": "https://github.com/VCCRI/Sierra",
+   "repo_origin": "recorded",
+   "repo_stars": 57,
+   "repo_pushed": "2023-06-29",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "GPL-3.0",
+   "tool_type": [],
+   "topics": [
+    "RNA-Seq",
+    "Gene expression",
+    "Gene transcripts",
+    "Cell biology"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 119,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.1186/s13059-020-02071-7",
+   "publication_is_preprint": false,
+   "biotools_id": "Sierra",
+   "biotools_url": "https://bio.tools/Sierra",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Essential dynamics",
+    "Expression analysis",
+    "Peak calling"
+   ],
+   "_select_reason": "operation:Peak calling",
+   "_identifiers": [
+    "doi:10.1101/867309",
+    "doi:10.1186/s13059-020-02071-7"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Differential transcript usage from scRNA-seq; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "peak-calling"
+  },
+  {
+   "id": "sires",
+   "name": "SIREs",
+   "description": "SIREs is an iron responsive element prediction tool",
+   "categories": [
+    "tfbs-prediction",
+    "regulatory-elements"
+   ],
+   "tier": "core",
+   "homepage": "http://www.sires-webserver.eu/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Structure prediction",
+    "Gene transcripts",
+    "Protein folds and structural domains",
+    "RNA",
+    "Transcription factors and regulatory sites"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 113,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2010",
+   "publication": "pmid:20460462",
+   "publication_is_preprint": false,
+   "biotools_id": "sires",
+   "biotools_url": "https://bio.tools/sires",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Protein fold recognition",
+    "RNA secondary structure prediction",
+    "Structured RNA prediction and optimisation",
+    "Transcriptional regulatory element prediction"
+   ],
+   "_select_reason": "operation:Transcriptional regulatory element prediction",
+   "_identifiers": [
+    "pmid:20460462"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Iron-responsive elements in RNA; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "tfbs-prediction"
+  },
+  {
    "id": "pombase_motif_search",
    "name": "PomBase Motif search",
    "description": "Search PomBase protein set for a given motif.",
@@ -3049,6 +3277,175 @@
    "_excluded_reason": "Toolkit for methylated RNA (MeRIP) data, an RNA modification; called out of scope by both models in the 2026-11-20 check of the September additions",
    "featured": "",
    "primary_category": "nucleosome-chromatin"
+  },
+  {
+   "id": "sfmap",
+   "name": "SFmap",
+   "description": "SFmap is a web server for predicting putative splicing factor (SF) binding sites in genomic data",
+   "categories": [
+    "tfbs-prediction"
+   ],
+   "tier": "core",
+   "homepage": "http://sfmap.technion.ac.il",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Transcription factors and regulatory sites",
+    "RNA splicing",
+    "Nucleic acid sites, features and motifs",
+    "DNA binding sites",
+    "Protein binding sites"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 106,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:20501600",
+   "publication_is_preprint": false,
+   "biotools_id": "sfmap",
+   "biotools_url": "https://bio.tools/sfmap",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Protein binding site prediction",
+    "Sequence merging",
+    "Splice site prediction",
+    "Splice transcript prediction",
+    "Transcription factor binding site prediction"
+   ],
+   "_select_reason": "operation:Transcription factor binding site prediction",
+   "_identifiers": [
+    "pmid:20501600"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Splicing factor binding sites on RNA; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "tfbs-prediction"
+  },
+  {
+   "id": "scapa",
+   "name": "scAPA",
+   "description": "Cell-type-specific analysis of alternative polyadenylation using single-cell transcriptomics data | This is a package and a shell script for alternative polyadenylation (APA) analysis of 3' tag single-cell RNA-seq data | This is a package and a shell script for alternative polyadenylation (APA) analysis of 3' tag single-cell RNA-seq data",
+   "categories": [
+    "tfbs-prediction",
+    "peak-calling",
+    "single-cell"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/ElkonLab/scAPA",
+   "repo_url": "https://github.com/ElkonLab/scAPA",
+   "repo_origin": "recorded",
+   "repo_stars": 25,
+   "repo_pushed": "2021-12-02",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "BSD-3-Clause",
+   "tool_type": [],
+   "topics": [
+    "Gene transcripts",
+    "Transcription factors and regulatory sites",
+    "RNA-Seq"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "BSD-3-Clause",
+   "maturity": "",
+   "cost": "",
+   "citations": 106,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2019",
+   "publication": "pmid:31501864",
+   "publication_is_preprint": false,
+   "biotools_id": "scapa",
+   "biotools_url": "https://bio.tools/scapa",
+   "last_update": "2020-12-02",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Expression analysis",
+    "Peak calling",
+    "PolyA signal detection"
+   ],
+   "_select_reason": "operation:Peak calling",
+   "_identifiers": [
+    "pmid:31501864"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Alternative polyadenylation from scRNA-seq; RNA processing; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "tfbs-prediction"
+  },
+  {
+   "id": "riborex",
+   "name": "Riborex",
+   "description": "Fast and flexible identification of differential translation from Ribo-seq data.",
+   "categories": [
+    "regulatory-elements"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/smithlabcode/riborex",
+   "repo_url": "https://github.com/smithlabcode/riborex",
+   "repo_origin": "recorded",
+   "repo_stars": 12,
+   "repo_pushed": "2021-04-09",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "Gene expression",
+    "Mapping",
+    "Genomics"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 104,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2017",
+   "publication": "pmid:28158331",
+   "publication_is_preprint": false,
+   "biotools_id": "riborex",
+   "biotools_url": "https://bio.tools/riborex",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Transcriptional regulatory element prediction"
+   ],
+   "_select_reason": "operation:Transcriptional regulatory element prediction",
+   "_identifiers": [
+    "pmid:28158331"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Differential translation efficiency from Ribo-seq; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "regulatory-elements"
   },
   {
    "id": "u-shape3D",
@@ -3391,6 +3788,61 @@
    "_excluded_reason": "TALENoffer predicts off-targets of TALENs for genome editing, not regulatory elements; admitted on EDAM 'Transcriptional regulatory element prediction' alone",
    "featured": "",
    "primary_category": "tfbs-prediction"
+  },
+  {
+   "id": "phasetank",
+   "name": "PhaseTank",
+   "description": "Software to systemically characterize phasiRNAs (Phase siRNAs)/tasiRNAs and their regulatory cascades \u2018miRNA/phasiRNA \u00a0-> PHAS gene -> phasiRNAs -> target genes\u2019 in plants.",
+   "categories": [
+    "regulatory-elements"
+   ],
+   "tier": "core",
+   "homepage": "http://phasetank.sourceforge.net/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Plant biology",
+    "Functional, regulatory and non-coding RNA",
+    "Molecular interactions, pathways and networks"
+   ],
+   "languages": [
+    "Perl"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 97,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:25246430",
+   "publication_is_preprint": false,
+   "biotools_id": "phasetank",
+   "biotools_url": "https://bio.tools/phasetank",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Regulatory element prediction",
+    "Statistical calculation"
+   ],
+   "_select_reason": "operation:Regulatory element prediction",
+   "_identifiers": [
+    "pmid:25246430"
+   ],
+   "_registries": {},
+   "_excluded_reason": "phasiRNA identification and cascades; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "regulatory-elements"
   },
   {
    "id": "bioconductor-tadcompare",
@@ -3775,6 +4227,66 @@
    "_excluded_reason": "Detects protein binding sites, not regulatory genomics; admitted on EDAM 'Peak calling' alone",
    "featured": "",
    "primary_category": "peak-calling"
+  },
+  {
+   "id": "icodon",
+   "name": "iCodon",
+   "description": "iCodon is a tool for ideal codon design for customized gene expression.",
+   "categories": [
+    "regulatory-elements"
+   ],
+   "tier": "core",
+   "homepage": "https://bazzinilab.shinyapps.io/icodon/",
+   "repo_url": "https://github.com/santiago1234/iCodon",
+   "repo_origin": "recorded",
+   "repo_stars": 16,
+   "repo_pushed": "2023-10-28",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "MIT",
+   "tool_type": [
+    "Library",
+    "Web application"
+   ],
+   "topics": [
+    "Gene transcripts",
+    "Gene expression",
+    "Model organisms",
+    "Biotechnology",
+    "Functional, regulatory and non-coding RNA"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 85,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2022",
+   "publication": "doi:10.1038/s41598-022-15526-7",
+   "publication_is_preprint": false,
+   "biotools_id": "icodon",
+   "biotools_url": "https://bio.tools/icodon",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Gene expression profiling",
+    "Nucleic acid design",
+    "cis-regulatory element prediction"
+   ],
+   "_select_reason": "operation:cis-regulatory element prediction",
+   "_identifiers": [
+    "doi:10.1101/2021.05.06.442969",
+    "doi:10.1038/s41598-022-15526-7"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Codon usage and mRNA stability; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "regulatory-elements"
   },
   {
    "id": "mobilomefinder",
@@ -4444,6 +4956,63 @@
    "primary_category": "motif-comparison"
   },
   {
+   "id": "cncrnadb",
+   "name": "cncRNAdb",
+   "description": "cncRNAdb is a manually curated resource of experimentally supported RNAs with both protein-coding and noncoding function.",
+   "categories": [
+    "regulatory-elements"
+   ],
+   "tier": "core",
+   "homepage": "http://www.rna-society.org/cncrnadb/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Database portal",
+    "Web API"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "Gene transcripts",
+    "Protein expression",
+    "Gene expression",
+    "Small molecules"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 66,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "pmid:33010163",
+   "publication_is_preprint": false,
+   "biotools_id": "cncrnadb",
+   "biotools_url": "https://bio.tools/cncrnadb",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Expression analysis",
+    "Query and retrieval",
+    "trans-regulatory element prediction"
+   ],
+   "_select_reason": "operation:trans-regulatory element prediction",
+   "_identifiers": [
+    "pmid:33010163"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Database of dual-function coding/noncoding RNAs; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "regulatory-elements"
+  },
+  {
    "id": "granie",
    "name": "GRaNIE",
    "description": "R package for reconstruction cell type specific gene regulatory networks including enhancers using chromatin accessibility and RNA-seq data.",
@@ -4569,6 +5138,59 @@
    "primary_category": "motif-discovery"
   },
   {
+   "id": "irespred",
+   "name": "IRESPred",
+   "description": "Support Vector Machine (SVM) based computational tool to predict the presence of Internal Ribosome Entry Site (IRES) in viral and cellular sequences.",
+   "categories": [
+    "regulatory-elements"
+   ],
+   "tier": "core",
+   "homepage": "http://bioinfo.net.in/IRESPred/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Model organisms",
+    "Gene transcripts",
+    "RNA",
+    "DNA binding sites"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 65,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:27264539",
+   "publication_is_preprint": false,
+   "biotools_id": "irespred",
+   "biotools_url": "https://bio.tools/irespred",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Transcriptional regulatory element prediction"
+   ],
+   "_select_reason": "operation:Transcriptional regulatory element prediction",
+   "_identifiers": [
+    "pmid:27264539"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts internal ribosome entry sites; translation; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "regulatory-elements"
+  },
+  {
    "id": "clipper-fdr",
    "name": "Clipper",
    "description": "p-value-free FDR control on high-throughput data from two conditions",
@@ -4622,6 +5244,64 @@
    ],
    "_registries": {},
    "_excluded_reason": "General FDR control tool not specific to regulatory genomics; admitted on EDAM 'Peak calling' alone",
+   "featured": "",
+   "primary_category": "peak-calling"
+  },
+  {
+   "id": "scapatrap",
+   "name": "scAPAtrap",
+   "description": "This is a package and a shell script for alternative polyadenylation (APA) analysis of 3' tag single-cell RNA-seq data",
+   "categories": [
+    "peak-calling",
+    "single-cell"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/BMILAB/scAPAtrap",
+   "repo_url": "https://github.com/BMILAB/scAPAtrap",
+   "repo_origin": "recorded",
+   "repo_stars": 27,
+   "repo_pushed": "2025-10-22",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "AGPL-3.0",
+   "tool_type": [],
+   "topics": [
+    "Gene transcripts",
+    "RNA-Seq",
+    "Protein expression",
+    "Transcriptomics",
+    "RNA splicing"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "AGPL-3.0",
+   "maturity": "",
+   "cost": "",
+   "citations": 58,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "pmid:33142319",
+   "publication_is_preprint": false,
+   "biotools_id": "scapatrap",
+   "biotools_url": "https://bio.tools/scapatrap",
+   "last_update": "2021-02-11",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Peak calling",
+    "PolyA signal detection",
+    "RNA-Seq quantification",
+    "Splitting"
+   ],
+   "_select_reason": "operation:Peak calling",
+   "_identifiers": [
+    "pmid:33142319"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Alternative polyadenylation sites; RNA processing; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
    "featured": "",
    "primary_category": "peak-calling"
   },
@@ -5355,6 +6035,62 @@
    "_excluded_reason": "Computes cavity size of molecular cages (chemistry); admitted on 'CAGE'; called out of scope by both models in the 2026-11-20 check of the September additions",
    "featured": "",
    "primary_category": "uncategorised"
+  },
+  {
+   "id": "human-ires-atlas",
+   "name": "Human IRES Atlas",
+   "description": "Human IRES Atlas is an integrative platform for studying IRES-driven translational regulation in humans.",
+   "categories": [
+    "regulatory-elements"
+   ],
+   "tier": "core",
+   "homepage": "http://cobishss0.im.nuk.edu.tw/Human_IRES_Atlas/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Database portal"
+   ],
+   "topics": [
+    "Protein expression",
+    "Gene expression",
+    "Gene transcripts",
+    "Cell biology",
+    "Physiology"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 51,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "pmid:33942874",
+   "publication_is_preprint": false,
+   "biotools_id": "human-ires-atlas",
+   "biotools_url": "https://bio.tools/human-ires-atlas",
+   "last_update": "2021-09-27",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Database search",
+    "Transcriptional regulatory element prediction",
+    "Translation initiation site prediction"
+   ],
+   "_select_reason": "operation:Transcriptional regulatory element prediction",
+   "_identifiers": [
+    "pmid:33942874"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Atlas of IRES elements; translation; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "regulatory-elements"
   },
   {
    "id": "flyrnai",
@@ -6321,6 +7057,68 @@
    "primary_category": "regulatory-elements"
   },
   {
+   "id": "scapture",
+   "name": "SCAPTURE",
+   "description": "A deep learning-embedded pipeline that captures polyadenylation information from 3 prime tag-based RNA-seq of single cells",
+   "categories": [
+    "peak-calling",
+    "single-cell"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/YangLab/SCAPTURE",
+   "repo_url": "https://github.com/YangLab/SCAPTURE",
+   "repo_origin": "recorded",
+   "repo_stars": 20,
+   "repo_pushed": "2024-01-09",
+   "repo_archived": false,
+   "repo_language": "Shell",
+   "repo_license": "NOASSERTION",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "RNA-Seq",
+    "Gene expression",
+    "Gene transcripts",
+    "Workflows",
+    "Nutritional science"
+   ],
+   "languages": [
+    "Shell",
+    "Python",
+    "R"
+   ],
+   "license": "GPL-3.0",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 42,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "pmid:34376223",
+   "publication_is_preprint": false,
+   "biotools_id": "scapture",
+   "biotools_url": "https://bio.tools/scapture",
+   "last_update": "2021-12-14",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Essential dynamics",
+    "Gene expression profiling",
+    "Peak calling",
+    "Quantification"
+   ],
+   "_select_reason": "operation:Peak calling",
+   "_identifiers": [
+    "pmid:34376223"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Cleavage and polyadenylation sites from 3' scRNA-seq; RNA processing; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "peak-calling"
+  },
+  {
    "id": "subtiwiki",
    "name": "SubtiWiki",
    "description": "SubtiWiki is a database for the model organism Bacillus subtilis.",
@@ -6772,6 +7570,62 @@
    "_excluded_reason": "focuses on proteome reallocation and minimal regulatory interventions, not on regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "lnclocformer",
+   "name": "LncLocFormer",
+   "description": "Transformer-based deep learning model for multi-label lncRNA subcellular localization prediction by using localization-specific attention mechanism.",
+   "categories": [
+    "motif-discovery"
+   ],
+   "tier": "core",
+   "homepage": "http://csuligroup.com:9000/LncLocFormer",
+   "repo_url": "https://github.com/CSUBioGroup/LncLocFormer",
+   "repo_origin": "recorded",
+   "repo_stars": 5,
+   "repo_pushed": "2023-07-14",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "Sequence sites, features and motifs",
+    "Transcriptomics"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 39,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2023",
+   "publication": "pmid:38109668",
+   "publication_is_preprint": false,
+   "biotools_id": "lnclocformer",
+   "biotools_url": "https://bio.tools/lnclocformer",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Protein signal peptide detection",
+    "Sequence motif discovery",
+    "Subcellular localisation prediction"
+   ],
+   "_select_reason": "operation:Sequence motif discovery",
+   "_identifiers": [
+    "pmid:38109668"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts lncRNA subcellular localisation; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "motif-discovery"
   },
   {
    "id": "omicsprint",
@@ -8097,6 +8951,65 @@
    "_excluded_reason": "duplicate bio.tools registration of shinyepico",
    "featured": "",
    "primary_category": "dna-methylation"
+  },
+  {
+   "id": "snoglobe",
+   "name": "snoGloBe",
+   "description": "The snoGloBe interaction predictor reveals a broad spectrum of C/D snoRNA RNA targets.",
+   "categories": [
+    "tfbs-prediction",
+    "regulatory-elements"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/scottgroup/snoGloBe",
+   "repo_url": "https://github.com/scottgroup/snoGloBe",
+   "repo_origin": "recorded",
+   "repo_stars": 3,
+   "repo_pushed": "2022-04-28",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "GPL-3.0",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "RNA splicing",
+    "Gene transcripts",
+    "RNA-Seq",
+    "Transcription factors and regulatory sites"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "GPL-3.0",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 27,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2022",
+   "publication": "pmid:35657102",
+   "publication_is_preprint": false,
+   "biotools_id": "snoglobe",
+   "biotools_url": "https://bio.tools/snoglobe",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "RNA binding site prediction",
+    "Splice site prediction",
+    "trans-regulatory element prediction"
+   ],
+   "_select_reason": "operation:trans-regulatory element prediction",
+   "_identifiers": [
+    "pmid:35657102"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts snoRNA RNA targets; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "tfbs-prediction"
   },
   {
    "id": "ippd",
@@ -9621,6 +10534,69 @@
    "primary_category": "chromatin-3d"
   },
   {
+   "id": "hba-deals",
+   "name": "HBA-DEALS",
+   "description": "Accurate and simultaneous identification of differential expression and splicing using hierarchical Bayesian analysis",
+   "categories": [
+    "tfbs-prediction",
+    "regulatory-elements",
+    "nucleosome-chromatin"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/TheJacksonLaboratory/HBA-DEALS",
+   "repo_url": "https://github.com/TheJacksonLaboratory/HBA-DEALS",
+   "repo_origin": "recorded",
+   "repo_stars": 10,
+   "repo_pushed": "2023-06-15",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "GPL-3.0",
+   "tool_type": [
+    "Command-line tool",
+    "Library"
+   ],
+   "topics": [
+    "RNA splicing",
+    "Transcription factors and regulatory sites",
+    "RNA-Seq",
+    "Gene transcripts",
+    "Epigenetics"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "GPL-3.0",
+   "maturity": "",
+   "cost": "",
+   "citations": 17,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "pmid:32660516",
+   "publication_is_preprint": false,
+   "biotools_id": "hba-deals",
+   "biotools_url": "https://bio.tools/hba-deals",
+   "last_update": "2021-01-30",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Alternative splicing prediction",
+    "Differential gene expression analysis",
+    "Expression analysis",
+    "Promoter prediction",
+    "Splice site prediction"
+   ],
+   "_select_reason": "operation:Promoter prediction",
+   "_identifiers": [
+    "pmid:32660516"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Differential expression and splicing from RNA-seq; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "tfbs-prediction"
+  },
+  {
    "id": "mpvnn",
    "name": "MPVNN",
    "description": "Mutated Pathway Visible Neural Network (MPVNN) architecture, designed using prior signaling pathway knowledge and random replacement of known pathway edges using gene mutation data simulating signal flow disruption.",
@@ -10069,6 +11045,62 @@
    "_excluded_reason": "Compares gene co-expression networks, not regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "miRNAmotif",
+   "name": "miRNAmotif",
+   "description": "Tool for the Prediction of Pre-miRNA\u207bProtein Interactions.",
+   "categories": [
+    "motif-scanning"
+   ],
+   "tier": "extended",
+   "homepage": "http://mirnamotif.ibch.poznan.pl",
+   "repo_url": "https://github.com/martynaut/mirnamotif",
+   "repo_origin": "recorded",
+   "repo_stars": 2,
+   "repo_pushed": "2019-04-10",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "MIT",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "Microarray experiment",
+    "RNA-seq"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "MIT",
+   "maturity": "Mature",
+   "cost": "Free of charge",
+   "citations": 15,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2018",
+   "publication": "pmid:30562930",
+   "publication_is_preprint": false,
+   "biotools_id": "miRNAmotif",
+   "biotools_url": "https://bio.tools/miRNAmotif",
+   "last_update": "2020-06-16",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Sequence motif recognition",
+    "miRNA expression analysis",
+    "miRNA target prediction"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "pmid:30562930"
+   ],
+   "_registries": {},
+   "_excluded_reason": "miRNA biogenesis and RBP interaction motifs; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "motif-scanning"
   },
   {
    "id": "nobai",
@@ -11103,6 +12135,63 @@
    "primary_category": "motif-discovery"
   },
   {
+   "id": "polya-dg",
+   "name": "Poly(A)-DG",
+   "description": "A deep-learning-based domain generalization method to identify cross-species Poly(A) signal without prior knowledge from target species.",
+   "categories": [
+    "motif-scanning",
+    "comparative"
+   ],
+   "tier": "extended",
+   "homepage": "https://github.com/Szym29/PolyADG",
+   "repo_url": "https://github.com/Szym29/PolyADG",
+   "repo_origin": "recorded",
+   "repo_stars": 4,
+   "repo_pushed": "2023-04-04",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "",
+   "tool_type": [],
+   "topics": [
+    "Gene transcripts",
+    "Machine learning",
+    "Sequence sites, features and motifs",
+    "Protein expression",
+    "Endocrinology and metabolism"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 12,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "pmid:33151940",
+   "publication_is_preprint": false,
+   "biotools_id": "polya-dg",
+   "biotools_url": "https://bio.tools/polya-dg",
+   "last_update": "2021-01-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Fold recognition",
+    "PolyA signal detection",
+    "Sequence motif analysis"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "pmid:33151940"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Poly(A) signal detection; mRNA 3' end processing; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "motif-scanning"
+  },
+  {
    "id": "casowary",
    "name": "CASowary",
    "description": "CASowary is a command line machine learning tool written in Python 3.6.8 for predicting the efficacy of sgRNAs for CRISPR Cas13 and other transcript targeting systems.",
@@ -11689,6 +12778,62 @@
    "_excluded_reason": "Tool analyzes protein sequences for biomineralization, not regulatory genomics; admitted on EDAM 'Sequence motif discovery' alone",
    "featured": "",
    "primary_category": "motif-discovery"
+  },
+  {
+   "id": "srna_workflow",
+   "name": "sRNA workflow",
+   "description": "Analysis workflow for plant sRNA sequencing data.",
+   "categories": [
+    "regulatory-elements"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/forestbiotech-lab/sRNA-workflow",
+   "repo_url": "https://github.com/forestbiotech-lab/sRNA-workflow",
+   "repo_origin": "recorded",
+   "repo_stars": 4,
+   "repo_pushed": "2023-05-29",
+   "repo_archived": false,
+   "repo_language": "Shell",
+   "repo_license": "GPL-3.0",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Gene regulation",
+    "Nucleic acids"
+   ],
+   "languages": [
+    "Java",
+    "Perl"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 10,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:28686301",
+   "publication_is_preprint": false,
+   "biotools_id": "srna_workflow",
+   "biotools_url": "https://bio.tools/srna_workflow",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Differential gene expression analysis",
+    "Sequence classification",
+    "Transcriptional regulatory element prediction"
+   ],
+   "_select_reason": "operation:Transcriptional regulatory element prediction",
+   "_identifiers": [
+    "pmid:28686301"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Small RNA annotation and expression; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "regulatory-elements"
   },
   {
    "id": "meripseqpipe",
@@ -12764,6 +13909,64 @@
    "primary_category": "chromatin-3d"
   },
   {
+   "id": "vsrnafinder",
+   "name": "vsRNAfinder",
+   "description": "A novel method for identifying high-confidence viral small RNAs from small RNA-Seq data.",
+   "categories": [
+    "peak-calling"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/ZenaCai/vsRNAfinder",
+   "repo_url": "https://github.com/ZenaCai/vsRNAfinder",
+   "repo_origin": "recorded",
+   "repo_stars": 7,
+   "repo_pushed": "2022-04-08",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "RNA-Seq",
+    "Functional, regulatory and non-coding RNA",
+    "Gene transcripts",
+    "Plant biology",
+    "Zoology"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "Not licensed",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 6,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2022",
+   "publication": "pmid:36377755",
+   "publication_is_preprint": false,
+   "biotools_id": "vsrnafinder",
+   "biotools_url": "https://bio.tools/vsrnafinder",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Peak calling",
+    "Quantification",
+    "Sequence trimming"
+   ],
+   "_select_reason": "operation:Peak calling",
+   "_identifiers": [
+    "pmid:36377755"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Identifies viral small RNAs; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "peak-calling"
+  },
+  {
    "id": "panoromics",
    "name": "PanorOmics",
    "description": "The massive molecular profiling of thousands of cancer patients has led to the identification of many tumor type specific driver genes",
@@ -13287,6 +14490,66 @@
    "_excluded_reason": "Analyzes chromosome movements from live imaging, not regulatory genomics; admitted on EDAM 'Sequence motif discovery' alone",
    "featured": "",
    "primary_category": "motif-discovery"
+  },
+  {
+   "id": "iflnc",
+   "name": "iFlnc",
+   "description": "Flnc is software that can accurately identify full-length long noncoding RNAs (lncRNAs) from human RNA-seq data",
+   "categories": [
+    "tfbs-prediction",
+    "regulatory-elements",
+    "peak-calling"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/CZhouLab/Flnc",
+   "repo_url": "https://github.com/CZhouLab/Flnc",
+   "repo_origin": "recorded",
+   "repo_stars": 0,
+   "repo_pushed": "2023-09-15",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "RNA-Seq",
+    "Transcription factors and regulatory sites",
+    "Gene transcripts",
+    "Machine learning"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "Not licensed",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 4,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2022",
+   "publication": "pmid:36287122",
+   "publication_is_preprint": false,
+   "biotools_id": "iflnc",
+   "biotools_url": "https://bio.tools/iflnc",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Peak calling",
+    "Promoter prediction",
+    "Scaffolding"
+   ],
+   "_select_reason": "operation:Peak calling",
+   "_identifiers": [
+    "pmid:36287122"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Identifies lncRNAs from RNA-seq; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "tfbs-prediction"
   },
   {
    "id": "deephlapred",
@@ -13853,6 +15116,63 @@
    "primary_category": "uncategorised"
   },
   {
+   "id": "dimpl",
+   "name": "DIMPL",
+   "description": "A bioinformatics pipeline for the discovery of structured noncoding RNA motifs in bacteria.",
+   "categories": [
+    "motif-discovery",
+    "motif-scanning"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/breakerlab/dimpl",
+   "repo_url": "https://github.com/breakerlab/dimpl",
+   "repo_origin": "recorded",
+   "repo_stars": 3,
+   "repo_pushed": "2023-08-12",
+   "repo_archived": false,
+   "repo_language": "Jupyter Notebook",
+   "repo_license": "MIT",
+   "tool_type": [
+    "Workflow"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "Workflows",
+    "Sequence sites, features and motifs"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "MIT",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 3,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2022",
+   "publication": "pmid:34524415",
+   "publication_is_preprint": false,
+   "biotools_id": "dimpl",
+   "biotools_url": "https://bio.tools/dimpl",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Sequence motif discovery",
+    "Sequence motif recognition",
+    "Structural motif discovery"
+   ],
+   "_select_reason": "operation:Sequence motif discovery",
+   "_identifiers": [
+    "pmid:34524415"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Structured noncoding RNA motif discovery; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "motif-discovery"
+  },
+  {
    "id": "evoprinter",
    "name": "EvoPrinter",
    "description": "Comparative genomics tool for discovering conserved DNA sequences that are shared among three or more orthologous DNAs.",
@@ -13905,6 +15225,122 @@
    "_excluded_reason": "Tool discovers conserved DNA sequences in viral genomes for evolutionary analysis, not regulatory genomics; admitted on EDAM 'Sequence motif discovery' alone",
    "featured": "",
    "primary_category": "motif-discovery"
+  },
+  {
+   "id": "xlnc1dcnn",
+   "name": "Xlnc1DCNN",
+   "description": "Interpretable Deep Learning Model Reveals Subsequences of Various Functions for Long Non-Coding RNA Identification.",
+   "categories": [
+    "regulatory-elements"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/cucpbioinfo/Xlnc1DCNN",
+   "repo_url": "https://github.com/cucpbioinfo/Xlnc1DCNN",
+   "repo_origin": "recorded",
+   "repo_stars": 0,
+   "repo_pushed": "2022-08-26",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "Gene expression",
+    "Gene transcripts",
+    "Machine learning",
+    "RNA-Seq"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "Not licensed",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 3,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2022",
+   "publication": "pmid:35685437",
+   "publication_is_preprint": false,
+   "biotools_id": "xlnc1dcnn",
+   "biotools_url": "https://bio.tools/xlnc1dcnn",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Protein disorder prediction",
+    "Scaffolding",
+    "Transmembrane protein prediction",
+    "trans-regulatory element prediction"
+   ],
+   "_select_reason": "operation:trans-regulatory element prediction",
+   "_identifiers": [
+    "pmid:35685437"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Classifies lncRNA versus coding transcripts; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "regulatory-elements"
+  },
+  {
+   "id": "racoon_clip",
+   "name": "racoon_clip",
+   "description": "racoon_clip is a pipeline for analyzing iCLIP and eCLIP data to extract RNA binding signal at single-nucleotide resolution",
+   "categories": [
+    "peak-calling"
+   ],
+   "tier": "core",
+   "homepage": "https://racoon-clip.readthedocs.io/en/latest/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [],
+   "topics": [
+    "RNA immunoprecipitation",
+    "Workflows",
+    "Gene transcripts",
+    "RNA-Seq",
+    "Literature and language"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 3,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.1093/bioadv/vbae084",
+   "publication_is_preprint": false,
+   "biotools_id": "racoon_clip",
+   "biotools_url": "https://bio.tools/racoon_clip",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Genome analysis",
+    "Peak calling",
+    "Read pre-processing"
+   ],
+   "_select_reason": "operation:Peak calling",
+   "_identifiers": [
+    "doi:10.1101/2024.02.27.582237",
+    "doi:10.1093/bioadv/vbae084"
+   ],
+   "_registries": {},
+   "_excluded_reason": "RBP CLIP-seq processing; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "peak-calling"
   },
   {
    "id": "sbbadger",
@@ -15701,6 +17137,60 @@
    "_excluded_reason": "Predicts residue-residue pairing in beta strands for protein structure, not regulatory genomics; admitted on EDAM 'Promoter prediction' alone",
    "featured": "",
    "primary_category": "tfbs-prediction"
+  },
+  {
+   "id": "sctail",
+   "name": "scTail",
+   "description": "scTail is a computational method for detecting polyadenylation sites (PAS) using first-strand reads in 3' scRNA-seq data, enabling the quantification of alternative PAS usage",
+   "categories": [
+    "peak-calling"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/StatBiomed/scTail",
+   "repo_url": "https://github.com/StatBiomed/scTail",
+   "repo_origin": "recorded",
+   "repo_stars": 5,
+   "repo_pushed": "2025-06-28",
+   "repo_archived": false,
+   "repo_language": "Jupyter Notebook",
+   "repo_license": "Apache-2.0",
+   "tool_type": [],
+   "topics": [
+    "Gene transcripts",
+    "RNA-Seq",
+    "Gene expression",
+    "Oncology",
+    "Single-cell sequencing"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 0,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:40775355",
+   "publication_is_preprint": false,
+   "biotools_id": "sctail",
+   "biotools_url": "https://bio.tools/sctail",
+   "last_update": "2026-02-22",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Gene expression profiling",
+    "Peak calling",
+    "Sequence trimming"
+   ],
+   "_select_reason": "operation:Peak calling",
+   "_identifiers": [
+    "pmid:40775355"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Polyadenylation sites from 3' scRNA-seq; RNA processing; post-transcriptional, out by the 2026-11-20 RNA-level scope decision",
+   "featured": "",
+   "primary_category": "peak-calling"
   },
   {
    "id": "cardiopy",

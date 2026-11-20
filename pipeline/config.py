@@ -1118,6 +1118,13 @@ CATEGORIES = [
      "Single-cell ATAC/multiome and single-cell regulatory network methods."),
     ("comparative", "Comparative & evolutionary",
      "Cross-species conservation and evolution of regulatory sequence."),
+    # Added 2026-11-20. These tools had no home: seqplots and recoup were
+    # uncategorised, and deeptools sat under peak calling, which it does not do.
+    # Last, so it is the primary category only for a tool that does nothing
+    # else: a 4C tool that plots is still a 3D-genome tool.
+    ("signal-visualisation", "Signal profiles & visualisation",
+     "Coverage tracks, metaplots, heatmaps and signal profiles of ChIP, ATAC and other "
+     "sequencing data over genomic features."),
 ]
 CATEGORY_KEYS = [c[0] for c in CATEGORIES]
 CATEGORY_LABEL = {c[0]: c[1] for c in CATEGORIES}
@@ -1180,6 +1187,9 @@ TEXT_CATEGORY = {
                         r"\bannotat\w+ .{0,20}peaks", r"\bnearest (gene|TSS)"],
     "chip-resources": [r"\b(database|atlas|portal|compendium|resource) of .{0,40}(ChIP|ATAC|DNase)",
                        r"\bChIP-seq (data)?(base|sets? collection|atlas)"],
+    "signal-visualisation": [r"\bsignal tracks?\b", r"\bmeta-?gene (plot|profile)s?",
+                             r"\b(plot|visuali[sz])\w* .{0,40}(coverage|signal)\b",
+                             r"\bheatmaps? of .{0,30}(signal|reads|coverage)"],
     "grn-inference": [r"\bgene regulatory network", r"\bregulatory network (infer|reconstruct|predict)",
                       r"\bregulon\b", r"\bGRN\b"],
     "regulatory-variants": [r"\b(SNP|SNV|variant|mutation)s? .{0,40}(binding|motif|regulatory)",
