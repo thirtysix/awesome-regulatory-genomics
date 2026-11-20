@@ -5662,7 +5662,9 @@
    "id": "visionet",
    "name": "VISIONET",
    "description": "Streamlined visualization to transform large and dense overlapping transcription factor networks into sparse human-readable graphs via numerically filtering.",
-   "categories": [],
+   "categories": [
+    "grn-inference"
+   ],
    "tier": "core",
    "homepage": "http://visionet.erc.monash.edu.au/index.html",
    "repo_url": "",
@@ -5710,8 +5712,9 @@
    "_llm_applied": [
     "categories"
    ],
+   "note": "uncategorised by rules and model; visualises TF networks (2026-11-20)",
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -12517,7 +12520,9 @@
    "id": "booleannet",
    "name": "BooleanNet",
    "description": "Intuitive and accessible tools for simulating biological regulatory networks in a boolean formalism",
-   "categories": [],
+   "categories": [
+    "grn-inference"
+   ],
    "tier": "core",
    "homepage": "https://github.com/ialbert/booleannet",
    "repo_url": "https://github.com/ialbert/booleannet",
@@ -12560,8 +12565,9 @@
    "_llm_applied": [
     "categories"
    ],
+   "note": "uncategorised by rules and model; simulates regulatory networks; 18 such tools already file here (2026-11-20)",
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -13591,7 +13597,9 @@
    "id": "syntren",
    "name": "SynTReN",
    "description": "Synthetic transcriptional regulatory networks",
-   "categories": [],
+   "categories": [
+    "grn-inference"
+   ],
    "tier": "core",
    "homepage": "http://bioinformatics.intec.ugent.be/kmarchal/SynTReN/index.html",
    "repo_url": "",
@@ -13631,8 +13639,9 @@
     "pmid:16438721"
    ],
    "_registries": {},
+   "note": "uncategorised by rules and model; generates synthetic transcriptional networks for benchmarking inference (2026-11-20)",
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -14035,7 +14044,9 @@
    "id": "convert-matrix",
    "name": "convert-matrix",
    "description": "Inter-converts between formats of position-specific scoring matrices and computes position-specific scores, statistics, and consensus sequences",
-   "categories": [],
+   "categories": [
+    "motif-comparison"
+   ],
    "tier": "core",
    "homepage": "http://rsat.eu/",
    "repo_url": "",
@@ -14083,8 +14094,9 @@
     "categories",
     "description"
    ],
+   "note": "uncategorised by rules and model; converts and scores position-specific matrices (2026-11-20)",
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "motif-comparison",
    "homepage_status": "unreachable",
    "repo_status": "",
    "publication_title": "RSAT: regulatory sequence analysis tools",
@@ -28937,7 +28949,9 @@
    "id": "cocas",
    "name": "COCAS",
    "description": "CoCAS is a standalone Chromatin immunoprecipitation microarray (ChIP-on-chip) analysis application",
-   "categories": [],
+   "categories": [
+    "peak-calling"
+   ],
    "tier": "core",
    "homepage": "http://www.ciml.univ-mrs.fr/software/cocas/index.html",
    "repo_url": "",
@@ -28986,8 +29000,9 @@
    "_llm_applied": [
     "categories"
    ],
+   "note": "uncategorised by rules and model; ChIP-on-chip analysis (2026-11-20)",
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "peak-calling",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -40417,7 +40432,9 @@
    "id": "microtss",
    "name": "microTSS",
    "description": "microTSS is a machine-learning algorithm that provides highly accurate, single-nucleotide resolution predictions for intergenic miRNA transcription start sites (TSSs)",
-   "categories": [],
+   "categories": [
+    "regulatory-elements"
+   ],
    "tier": "core",
    "homepage": "http://www.microrna.gr/microTSS",
    "repo_url": "",
@@ -40458,8 +40475,9 @@
     "pmid:25492647"
    ],
    "_registries": {},
+   "note": "uncategorised by rules and model; predicts miRNA gene transcription start sites (2026-11-20)",
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -41220,7 +41238,9 @@
    "id": "racipe",
    "name": "RACIPE",
    "description": "Models gene regulatory circuits by generating randomized parameter ensembles from network topology alone",
-   "categories": [],
+   "categories": [
+    "grn-inference"
+   ],
    "tier": "core",
    "homepage": "https://github.com/simonhb1990/RACIPE-1.0",
    "repo_url": "https://github.com/simonhb1990/RACIPE-1.0",
@@ -41270,8 +41290,9 @@
     "categories",
     "description"
    ],
+   "note": "uncategorised by rules and model; models gene regulatory circuits (2026-11-20)",
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "RACIPE: a computational tool for modeling gene regulatory circuits using randomization",
@@ -43224,7 +43245,9 @@
    "id": "biotapestry",
    "name": "BioTapestry",
    "description": "Interactive tool for building, visualizing, and simulating genetic regulatory networks",
-   "categories": [],
+   "categories": [
+    "grn-inference"
+   ],
    "tier": "core",
    "homepage": "http://www.biotapestry.org/",
    "repo_url": "",
@@ -43272,8 +43295,9 @@
    "_llm_applied": [
     "categories"
    ],
+   "note": "uncategorised by rules and model; builds and simulates genetic regulatory networks (2026-11-20)",
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -76568,7 +76592,9 @@
    "id": "q-nexus",
    "name": "Q-nexus",
    "description": "Q-nexus is a comprehensive software package for ChIP-nexus data that exploits the random barcodes for selective removal of PCR duplicates and for quality control.",
-   "categories": [],
+   "categories": [
+    "peak-calling"
+   ],
    "tier": "core",
    "homepage": "http://charite.github.io/Q/",
    "repo_url": "https://github.com/charite/Q",
@@ -76615,8 +76641,9 @@
    "_llm_applied": [
     "categories"
    ],
+   "note": "uncategorised by rules and model; ChIP-nexus pipeline (2026-11-20)",
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "peak-calling",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -106187,7 +106214,9 @@
    "id": "bisa",
    "name": "BiSA",
    "description": "Archives transcription factor binding regions and identifies overlaps or proximity with other genomic regions",
-   "categories": [],
+   "categories": [
+    "chip-resources"
+   ],
    "tier": "core",
    "homepage": "http://bisa.sourceforge.net/",
    "repo_url": "",
@@ -106235,8 +106264,9 @@
     "categories",
     "description"
    ],
+   "note": "uncategorised by rules and model; archive of TF binding regions (2026-11-20)",
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "chip-resources",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "Binding Sites Analyser (BiSA): Software for Genomic Binding Sites Archiving and Overlap Analysis",
@@ -144526,7 +144556,9 @@
    "id": "sismonr",
    "name": "sismonr",
    "description": "simulation of in silico multi-omic networks with adjustable ploidy and post-transcriptional regulation in R",
-   "categories": [],
+   "categories": [
+    "grn-inference"
+   ],
    "tier": "core",
    "homepage": "https://oliviaab.github.io/sismonr/",
    "repo_url": "https://github.com/oliviaAB/sismonr",
@@ -144579,8 +144611,9 @@
    "_llm_applied": [
     "categories"
    ],
+   "note": "uncategorised by rules and model; simulates multi-omic regulatory networks (2026-11-20)",
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -175564,7 +175597,9 @@
    "id": "chipchipnorm",
    "name": "chipchipnorm",
    "description": "R package that can be incorporated into the normalization workflow for chip-chip data, chromatin immunoprecipitation (ChIP) with microarray technology (chip).",
-   "categories": [],
+   "categories": [
+    "peak-calling"
+   ],
    "tier": "core",
    "homepage": "http://compbio.med.harvard.edu/software.html",
    "repo_url": "",
@@ -175610,8 +175645,9 @@
    "_llm_applied": [
     "categories"
    ],
+   "note": "uncategorised by rules and model; normalises ChIP-on-chip data ahead of enrichment calling (2026-11-20)",
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "peak-calling",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",

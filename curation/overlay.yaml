@@ -23,6 +23,54 @@ featured:
   Genrich: Peak caller with replicate handling and an ATAC mode
   TFBSFootprinter: Multi-evidence TFBS scoring combining conservation, CAGE, eQTL and chromatin data
 corrections:
+  booleannet:
+    note: uncategorised by rules and model; simulates regulatory networks; 18 such tools already file here (2026-11-20)
+    add_categories:
+    - grn-inference
+  biotapestry:
+    note: uncategorised by rules and model; builds and simulates genetic regulatory networks (2026-11-20)
+    add_categories:
+    - grn-inference
+  racipe:
+    note: uncategorised by rules and model; models gene regulatory circuits (2026-11-20)
+    add_categories:
+    - grn-inference
+  sismonr:
+    note: uncategorised by rules and model; simulates multi-omic regulatory networks (2026-11-20)
+    add_categories:
+    - grn-inference
+  syntren:
+    note: uncategorised by rules and model; generates synthetic transcriptional networks for benchmarking inference (2026-11-20)
+    add_categories:
+    - grn-inference
+  visionet:
+    note: uncategorised by rules and model; visualises TF networks (2026-11-20)
+    add_categories:
+    - grn-inference
+  convert-matrix:
+    note: uncategorised by rules and model; converts and scores position-specific matrices (2026-11-20)
+    add_categories:
+    - motif-comparison
+  cocas:
+    note: uncategorised by rules and model; ChIP-on-chip analysis (2026-11-20)
+    add_categories:
+    - peak-calling
+  chipchipnorm:
+    note: uncategorised by rules and model; normalises ChIP-on-chip data ahead of enrichment calling (2026-11-20)
+    add_categories:
+    - peak-calling
+  q-nexus:
+    note: uncategorised by rules and model; ChIP-nexus pipeline (2026-11-20)
+    add_categories:
+    - peak-calling
+  microtss:
+    note: uncategorised by rules and model; predicts miRNA gene transcription start sites (2026-11-20)
+    add_categories:
+    - regulatory-elements
+  bisa:
+    note: uncategorised by rules and model; archive of TF binding regions (2026-11-20)
+    add_categories:
+    - chip-resources
   scenic:
     homepage: https://github.com/aertslab/SCENIC
     note: url reviewed 2026-11-19; bio.tools pointed at the GENIE3 package
