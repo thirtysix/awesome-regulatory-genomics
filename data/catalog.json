@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-11-19",
+  "generated": "2026-11-20",
   "count": 3115,
   "from_biotools": 2412,
   "curated_seeds": 703,
@@ -12,7 +12,7 @@
    "inferred": 108,
    "curated": 255
   },
-  "llm_assisted": 1663,
+  "llm_assisted": 1727,
   "llm_scope_dropped": 21
  },
  "tools": [
@@ -663,9 +663,8 @@
   {
    "id": "arrmnormalization",
    "name": "ARRmNormalization",
-   "description": "Tools For analyzing Illumina Infinium DNA methylation arrays",
+   "description": "Normalizes Illumina Infinium DNA methylation array data using SeSAMe's preprocessing routines",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -715,8 +714,12 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/bumphunter"
    },
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -808,7 +811,7 @@
   {
    "id": "tcgabiolinks",
    "name": "TCGAbiolinks",
-   "description": "The aim of TCGAbiolinks is : i) facilitate the GDC open-access data retrieval, ii) prepare the data using the appropriate pre-processing strategies, iii) provide the means to carry out different standard analyses and iv) to easily reproduce earlier research results",
+   "description": "Retrieves, prepares, and analyzes TCGA data for differential expression and methylation analyses",
    "categories": [
     "nucleosome-chromatin",
     "dna-methylation"
@@ -862,6 +865,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/TCGAbiolinks"
    },
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
@@ -29516,7 +29522,7 @@
   {
    "id": "bioconductor-sesame",
    "name": "sesame",
-   "description": "Tools For analyzing Illumina Infinium DNA methylation arrays",
+   "description": "Analyzes Illumina Infinium DNA methylation arrays with preprocessing, quality control, visualization, and inference",
    "categories": [
     "dna-methylation"
    ],
@@ -29566,6 +29572,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/sesame"
    },
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "dna-methylation",
    "homepage_status": "",
@@ -101732,7 +101741,7 @@
   {
    "id": "bioconductor-dmcfb",
    "name": "DMCFB",
-   "description": "DMCFB is a pipeline for identifying differentially methylated cytosines using a Bayesian functional regression model in bisulfite sequencing data",
+   "description": "Identifies differentially methylated cytosines from bisulfite sequencing data using a Bayesian functional regression model that captures spatial correlation and imputes missing values",
    "categories": [
     "dna-methylation"
    ],
@@ -101776,6 +101785,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/DMCHMM"
    },
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "dna-methylation",
    "homepage_status": "",
@@ -108095,7 +108107,7 @@
   {
    "id": "mprabase",
    "name": "MPRAbase",
-   "description": "A massively parallel reporter assay database",
+   "description": "Curates and provides access to massively parallel reporter assay data across cell types and organisms",
    "categories": [
     "reporter-assays"
    ],
@@ -108132,6 +108144,9 @@
     "pmid:40262894"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "reporter-assays",
    "homepage_status": "",
@@ -108864,7 +108879,7 @@
   {
    "id": "smoothie",
    "name": "Smoothie: Spatial Co-expression Network Inference",
-   "description": "Smoothie is a scalable bioinformatics pipeline designed to denoise spatial transcriptomics data and construct, integrate, and analyze genome-wide co-expression networks for deep biological insight extraction.",
+   "description": "Denoises spatial transcriptomics data with Gaussian smoothing, then constructs and integrates genome-wide co-expression networks",
    "categories": [
     "grn-inference"
    ],
@@ -108911,6 +108926,9 @@
     "pmid:41888598"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "grn-inference",
    "homepage_status": "",
@@ -115691,9 +115709,10 @@
   {
    "id": "nucler",
    "name": "nucleR",
-   "description": "This package compares genomic positions and genomic ranges from multiple experiments to extract common regions",
+   "description": "Reconciles genomic positions and ranges from replicated experiments into adjustable consensus regions",
    "categories": [
-    "nucleosome-chromatin"
+    "peak-calling",
+    "peak-annotation"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/RJMCMCNucleosomes",
@@ -115741,8 +115760,12 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/RJMCMCNucleosomes"
    },
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "peak-calling",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -143942,8 +143965,9 @@
   {
    "id": "cellstaar",
    "name": "cellSTAAR",
-   "description": "cellSTAAR is an R package that integrates whole-genome sequencing data with single-cell ATAC-seq-derived, cell-type-specific functional annotations and cCRE-gene linking to boost rare-variant association testing of noncoding regions, demonstrated on TOPMed (n\u224860,000) and UK Biobank (n\u2248190,000) lipid traits.",
+   "description": "Integrates whole-genome sequencing data with single-cell ATAC-seq-derived functional annotations and cCRE-gene linking to boost rare-variant association testing of noncoding regions",
    "categories": [
+    "regulatory-variants",
     "single-cell"
    ],
    "tier": "core",
@@ -143989,8 +144013,12 @@
     "pmid:41476111"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "single-cell",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -148062,9 +148090,8 @@
   {
    "id": "scmethcraft",
    "name": "scMethCraft",
-   "description": "scMethCraft is a versatile analytical toolkit designed for single-cell DNA methylation (scDNAm) sequencing data",
+   "description": "Models and reconstructs DNA methylation landscapes from single-cell DNA methylation sequencing data using a hybrid neural network",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation",
     "single-cell"
    ],
@@ -148111,8 +148138,12 @@
     "pmid:42140984"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -149321,11 +149352,8 @@
   {
    "id": "archvelo",
    "name": "ArchVelo: Archetypal Velocity Modeling",
-   "description": "ArchVelo is a computational framework designed for single-cell multi-omics data",
+   "description": "Models gene regulation and infers developmental trajectories from paired scATAC-seq and scRNA-seq data using archetypal methods",
    "categories": [
-    "tfbs-prediction",
-    "regulatory-elements",
-    "nucleosome-chromatin",
     "single-cell"
    ],
    "tier": "core",
@@ -149371,8 +149399,12 @@
     "pmid:42248920"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "single-cell",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -153290,7 +153322,7 @@
   {
    "id": "nlmixr2",
    "name": "nlmixr2",
-   "description": "nlmixr2 is an open-source R package designed for nonlinear mixed-effects modeling in population PK/PD",
+   "description": "Fits and compares nonlinear mixed-effects models for population PK/PD using differential equations",
    "categories": [
     "tfbs-prediction",
     "grn-inference"
@@ -153337,6 +153369,9 @@
     "pmid:41787065"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "tfbs-prediction",
    "homepage_status": "",
@@ -153830,10 +153865,8 @@
   {
    "id": "scbond",
    "name": "scBOND: Bidirectional Multiomic Translation",
-   "description": "scBOND is a bidirectional cross-modal translation framework designed for single-cell multiomic data",
+   "description": "Bidirectionally translates between single-cell RNA-seq and DNA methylation profiles using a mixture-of-experts block to capture context-dependent regulatory patterns",
    "categories": [
-    "nucleosome-chromatin",
-    "dna-methylation",
     "single-cell"
    ],
    "tier": "core",
@@ -153879,8 +153912,12 @@
     "pmid:41887797"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "single-cell",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -154794,9 +154831,8 @@
   {
    "id": "4dgbworkflow",
    "name": "4D Genome Browser",
-   "description": "Open-source, containerized workflow and browser (4DGBWorkflow / 4D Genome Browser) that converts Hi-C contact maps (.hic) into 3D chromosome reconstructions and integrates them with epigenomic and transcriptomic track data for comparative, time-resolved visualization of dynamic chromatin architecture.",
+   "description": "Converts Hi-C contact maps into 3D chromosome reconstructions and integrates them with epigenomic and transcriptomic track data for comparative, time-resolved visualization of dynamic chromatin architecture",
    "categories": [
-    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -154842,8 +154878,12 @@
     "pmid:41507775"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -157312,9 +157352,8 @@
   {
    "id": "emimr",
    "name": "EMImR: Shiny application for identifying transcriptomic and epigenomic changes",
-   "description": "EMImR is a Shiny application designed to identify and correlate differential changes across transcriptomics and epigenomics",
+   "description": "Identifies and correlates differential changes in transcriptomic and epigenomic data, including differentially expressed genes, methylated genes, and microRNAs",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -157362,8 +157401,12 @@
     "pmid:41958843"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -157981,12 +158024,9 @@
   {
    "id": "hi-compass",
    "name": "Hi-Compass",
-   "description": "Hi-Compass is a depth-aware deep learning framework designed to predict cell-type-specific 3D genome organization and chromatin interactions from chromatin accessibility data (ATAC-seq)",
+   "description": "Predicts cell-type-specific 3D genome organization and chromatin interactions from ATAC-seq data using a depth-aware deep learning framework",
    "categories": [
-    "regulatory-elements",
-    "nucleosome-chromatin",
-    "chromatin-3d",
-    "single-cell"
+    "chromatin-3d"
    ],
    "tier": "core",
    "homepage": "https://github.com/EndeavourSyc/Hi-Compass",
@@ -158032,8 +158072,12 @@
     "pmid:41980945"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "regulatory-elements",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -159602,7 +159646,7 @@
   {
    "id": "prcgap",
    "name": "Personalized Reference Genome-based Cancer Genome Analysis Pipeline (PRCGAP)",
-   "description": "PRCGAP is a comprehensive pipeline designed to analyze cancer genomes, offering haplotype-resolved views of somatic alterations (including point mutations, structural variants, copy number, and DNA methylation) using personalized diploid reference genomes.",
+   "description": "Integrates haplotype-resolved analyses of somatic point mutations, structural variants, copy number, and DNA methylation on personalized diploid reference genomes",
    "categories": [
     "dna-methylation"
    ],
@@ -159647,6 +159691,9 @@
     "doi:10.64898/2026.05.28.728591"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "dna-methylation",
    "homepage_status": "",
@@ -162665,7 +162712,7 @@
   {
    "id": "cressent",
    "name": "CRESSENT",
-   "description": "CRESSENT is a modular bioinformatic pipeline designed for the systematic exploration and annotation of ssDNA viruses",
+   "description": "Processes metagenomic data to annotate ssDNA viruses through decontamination, phylogenetic analysis, motif discovery, and structure prediction",
    "categories": [
     "motif-discovery"
    ],
@@ -162712,6 +162759,9 @@
     "pmid:41642221"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "motif-discovery",
    "homepage_status": "",
@@ -164692,13 +164742,10 @@
   {
    "id": "inmotifin",
    "name": "inMOTIFin",
-   "description": "inMOTIFin is a lightweight, modular Python package for simulating and modifying DNA regulatory sequences, with controlled generation and insertion of motif instances to benchmark motif discovery, transcription factor cooperativity, and deep-learning explainability analyses.",
+   "description": "Simulates and modifies DNA regulatory sequences with controlled motif insertion for benchmarking motif discovery and deep-learning explainability analyses",
    "categories": [
     "motif-discovery",
-    "motif-scanning",
-    "tfbs-prediction",
-    "regulatory-elements",
-    "peak-calling"
+    "motif-scanning"
    ],
    "tier": "core",
    "homepage": "https://pypi.org/project/inMOTIFin/",
@@ -164746,6 +164793,10 @@
     "pypi": "https://pypi.org/project/inMOTIFin/",
     "docker": "https://hub.docker.com/r/cbgr/inmotifin"
    },
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
    "primary_category": "motif-discovery",
    "homepage_status": "",
@@ -164832,12 +164883,9 @@
   {
    "id": "ison",
    "name": "ISON (Integrated Spatial Omics Network)",
-   "description": "ISON is a unified computational method designed for integrative spatial multi-omics analysis",
+   "description": "Predicts spatial chromatin accessibility and reconstructs gene regulatory networks by integrating spatial transcriptomics with single-cell multiome data",
    "categories": [
-    "grn-inference",
-    "nucleosome-chromatin",
-    "chromatin-3d",
-    "single-cell"
+    "grn-inference"
    ],
    "tier": "core",
    "homepage": "https://github.com/Durenlab/ISON",
@@ -164883,6 +164931,10 @@
     "pmid:42243114"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
    "primary_category": "grn-inference",
    "homepage_status": "",
@@ -166679,9 +166731,8 @@
   {
    "id": "seagall",
    "name": "SEAGALL (Single-cell Explainable Geometry-Aware Graph Attention Learning pipeLine)",
-   "description": "SEAGALL is a deep learning pipeline that uses geometry-regularised autoencoders (GRAE) and explainable graph attention networks (X-GAT) to analyze single-cell data",
+   "description": "Quantifies molecular features driving cell identity from single-cell multiomics data using geometry-regularised autoencoders and explainable graph attention networks",
    "categories": [
-    "peak-calling",
     "single-cell"
    ],
    "tier": "core",
@@ -166727,8 +166778,12 @@
     "pmid:42026624"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "peak-calling",
+   "primary_category": "single-cell",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -168655,7 +168710,7 @@
   {
    "id": "booldog",
    "name": "BoolDog",
-   "description": "A Python library for building, converting, and simulating Boolean and semi-quantitative Boolean network models",
+   "description": "Builds, converts, and simulates Boolean and semi-quantitative Boolean network models with ODE-based continuous relaxations",
    "categories": [
     "grn-inference"
    ],
@@ -168706,6 +168761,9 @@
    "_registries": {
     "pypi": "https://pypi.org/project/booldog/"
    },
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "grn-inference",
    "homepage_status": "",
@@ -169429,7 +169487,7 @@
   {
    "id": "coliformer",
    "name": "ColiFormer",
-   "description": "ColiFormer is a transformer-based codon optimization web application (Hugging Face Space) that converts a protein or DNA input sequence into an optimized E",
+   "description": "Converts protein or DNA sequences into E. coli coding sequences using a transformer model that balances CAI, tAI, GC content, RNA stability, and avoidance of negative cis-regulatory elements",
    "categories": [
     "regulatory-elements"
    ],
@@ -169476,6 +169534,9 @@
     "pmid:41596045"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "regulatory-elements",
    "homepage_status": "",
@@ -171134,10 +171195,8 @@
   {
    "id": "gcic",
    "name": "GCIC: Gene-centered Identification of Cis-Regulatory Islands",
-   "description": "A TF-independent computational framework for identifying cis-regulatory islands (GCIC) by characterizing regulatory sequence organization based on local word enrichment, suitable for gene-centered analysis in plant regulatory elements.",
+   "description": "Identifies cis-regulatory islands from plant genomic sequences by characterizing local word enrichment without relying on transcription factor models",
    "categories": [
-    "motif-scanning",
-    "tfbs-prediction",
     "regulatory-elements"
    ],
    "tier": "core",
@@ -171182,8 +171241,12 @@
     "pmid:42026468"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "motif-scanning",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -172715,9 +172778,8 @@
   {
    "id": "mlfdr",
    "name": "MLFDR",
-   "description": "MLFDR is an R package for high-dimensional mediation analysis in genome-wide epigenetic studies, using local false discovery rates computed from structural equation model coefficients to identify mediators (e.g., DNA methylation) linking exposures such as SNPs to outcomes such as gene expression.",
+   "description": "Identifies mediators linking exposures to outcomes in genome-wide epigenetic studies using local false discovery rates from structural equation model coefficients",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -172765,8 +172827,12 @@
     "pmid:41533728"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -174861,9 +174927,8 @@
   {
    "id": "snakealtpromoter",
    "name": "SnakeAltPromoter",
-   "description": "SnakeAltPromoter is an end-to-end Snakemake workflow that automates the analysis of alternative promoter usage from raw RNA-seq data",
+   "description": "Automates alternative promoter analysis from raw RNA-seq data using three complementary quantification methods",
    "categories": [
-    "tfbs-prediction",
     "regulatory-elements"
    ],
    "tier": "core",
@@ -174910,8 +174975,12 @@
     "pmid:41993886"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -175384,9 +175453,8 @@
   {
    "id": "univi",
    "name": "UniVI",
-   "description": "UniVI is a Python toolkit for multimodal single-cell data integration using a mixture-of-experts \u03b2-variational autoencoder",
+   "description": "Integrates multimodal single-cell data into a shared latent space using a mixture-of-experts \u03b2-variational autoencoder",
    "categories": [
-    "nucleosome-chromatin",
     "single-cell"
    ],
    "tier": "core",
@@ -175435,8 +175503,12 @@
    "_registries": {
     "pypi": "https://pypi.org/project/univi/1.2.1/#files"
    },
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "single-cell",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -175899,11 +175971,10 @@
   {
    "id": "akita_semifreddo",
    "name": "Akita Semifreddo",
-   "description": "Akita Semifreddo is a computational framework for the rational *in silico* design of DNA sequences",
+   "description": "Designs DNA sequences that fold into specific three-dimensional chromatin patterns using a genome folding model and sequence optimizer",
    "categories": [
-    "motif-scanning",
     "tfbs-prediction",
-    "regulatory-elements"
+    "regulatory-variants"
    ],
    "tier": "core",
    "homepage": "https://github.com/PSmaruj/akita_semifreddo",
@@ -175948,8 +176019,12 @@
     "pmid:42094547"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "motif-scanning",
+   "primary_category": "tfbs-prediction",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -177920,7 +177995,7 @@
   {
    "id": "biological",
    "name": "BioLogical",
-   "description": "BioLogical is an open-source R package for analyzing logical paradigms and discrete dynamics of gene regulatory systems, supporting multi-valued logic analysis, static/dynamic indicator computation, system evolution simulation, and logical satisfiability evaluation.",
+   "description": "Analyzes logical paradigms and discrete dynamics of gene regulatory systems using multi-valued logic, static/dynamic indicators, evolution simulation, and satisfiability evaluation",
    "categories": [
     "grn-inference"
    ],
@@ -177968,6 +178043,9 @@
     "pmid:41497538"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "grn-inference",
    "homepage_status": "",
@@ -178412,10 +178490,9 @@
   {
    "id": "brunensis",
    "name": "Brunensis",
-   "description": "Browser-based workspace for sequence analysis and format converters for researchers and students",
+   "description": "Provides a browser-based workspace for sequence analysis, homology search, gene tree construction, motif discovery, and format conversion, with a focus on plant pathology and comparative genomics",
    "categories": [
-    "motif-discovery",
-    "comparative"
+    "motif-discovery"
    ],
    "tier": "core",
    "homepage": "https://orchard.brunensislabs.com",
@@ -178461,6 +178538,10 @@
    "_select_reason": "operation:Sequence motif discovery",
    "_identifiers": [],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
    "primary_category": "motif-discovery",
    "homepage_status": "",
@@ -178831,9 +178912,8 @@
   {
    "id": "cancersubtyper",
    "name": "CancerSubtyper",
-   "description": "CancerSubtyper is an end-to-end computational deep learning framework for molecular subtyping of tumors using DNA methylation data",
+   "description": "Performs molecular subtyping of tumors from DNA methylation data using a deep learning framework with both semi-supervised and hybrid supervised-unsupervised models",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -178879,8 +178959,12 @@
     "pmid:42374575"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -180770,10 +180854,9 @@
   {
    "id": "cistromemeta",
    "name": "CistromeMeta",
-   "description": "CistromeMeta is a command-line tool that uses large language models (LLMs) to automatically extract and standardize heterogeneous ChIP-seq metadata from GEO XML records",
+   "description": "Extracts and standardizes ChIP-seq metadata from GEO XML records using large language models and validates against biological databases",
    "categories": [
-    "peak-calling",
-    "nucleosome-chromatin"
+    "chip-resources"
    ],
    "tier": "core",
    "homepage": "https://github.com/nickpiccaro/CistromeMetaX",
@@ -180819,8 +180902,12 @@
     "pmid:42287723"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "peak-calling",
+   "primary_category": "chip-resources",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -181100,7 +181187,7 @@
   {
    "id": "codonmoe",
    "name": "CodonMoE",
-   "description": "CodonMoE is a lightweight adapter that transforms DNA language models into highly effective RNA analyzers",
+   "description": "Transforms DNA language models into RNA analyzers for codon-dependent prediction tasks like stability and expression",
    "categories": [
     "regulatory-elements"
    ],
@@ -181147,6 +181234,9 @@
     "pmid:42108565"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "regulatory-elements",
    "homepage_status": "",
@@ -182543,10 +182633,10 @@
   {
    "id": "bioconductor-damidbind",
    "name": "damidBind",
-   "description": "The damidBind package provides a straightforward formal analysis pipeline to analyse and explore differential DamID binding, gene transcription or chromatin accessibility between two conditions",
+   "description": "Analyses differential DamID binding, gene transcription, or chromatin accessibility between two conditions from processed DamID-seq data",
    "categories": [
     "peak-calling",
-    "nucleosome-chromatin"
+    "peak-annotation"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/damidBind",
@@ -182588,6 +182678,10 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/damidBind"
    },
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
    "primary_category": "peak-calling",
    "homepage_status": "",
@@ -183739,9 +183833,8 @@
   {
    "id": "dnabert-2",
    "name": "DNABERT-2: Workflow for Fine-Tuning DNA Language Models",
-   "description": "A detailed computational protocol for preparing training data, fine-tuning DNABERT-2, and evaluating sequence-level binary classifiers for specific genomics tasks like promoter prediction or off-target risk assessment.",
+   "description": "Provides a step-by-step protocol for fine-tuning DNABERT-2 on labeled DNA sequences to build binary classifiers for tasks like promoter prediction and off-target risk assessment",
    "categories": [
-    "tfbs-prediction",
     "regulatory-elements"
    ],
    "tier": "core",
@@ -183788,8 +183881,12 @@
     "pmid:42158023"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -184343,7 +184440,7 @@
   {
    "id": "bioconductor-epidish",
    "name": "EpiDISH",
-   "description": "EpiDISH is a R package to infer the proportions of a priori known cell-types present in a sample representing a mixture of such cell-types",
+   "description": "Infers cell-type proportions from DNA methylation data of blood, epithelial, or breast tissue using a priori reference profiles",
    "categories": [
     "dna-methylation"
    ],
@@ -184385,6 +184482,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/EpiDISH"
    },
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "dna-methylation",
    "homepage_status": "",
@@ -184647,7 +184747,7 @@
   {
    "id": "epinexus",
    "name": "EpiNexus",
-   "description": "Epigenomics data analysis platform",
+   "description": "Web-based platform providing pipelines for ChIP-seq, ATAC-seq, CUT&TAG, CUT&RUN, and DNA methylation analysis without coding",
    "categories": [
     "dna-methylation"
    ],
@@ -184682,6 +184782,9 @@
    "_select_reason": "text:\\bChIP[- ]?(seq|chip|exo|nexus)\\b|\\b",
    "_identifiers": [],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "dna-methylation",
    "homepage_status": "",
@@ -184883,9 +184986,13 @@
   {
    "id": "bioconductor-epistack",
    "name": "epistack",
-   "description": "The epistack package main objective is the visualizations of stacks of genomic tracks (such as, but not restricted to, ChIP-seq, ATAC-seq, DNA methyation or genomic conservation data) centered at genomic regions of interest",
+   "description": "Visualizes stacks of genomic tracks centered on regions of interest, sorted by a user-provided score",
    "categories": [
-    "dna-methylation"
+    "peak-annotation",
+    "nucleosome-chromatin",
+    "histone-marks",
+    "dna-methylation",
+    "comparative"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/epistack",
@@ -184925,8 +185032,12 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/epistack"
    },
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "dna-methylation",
+   "primary_category": "peak-annotation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -186719,7 +186830,7 @@
   {
    "id": "bioconductor-gigsea",
    "name": "GIGSEA",
-   "description": "We presented the Genotype-imputed Gene Set Enrichment Analysis (GIGSEA), a novel method that uses GWAS-and-eQTL-imputed trait-associated differential gene expression to interrogate gene set enrichment for the trait-associated SNPs",
+   "description": "Performs gene set enrichment analysis using GWAS-imputed differential gene expression from eQTL data",
    "categories": [
     "molecular-qtl"
    ],
@@ -186763,6 +186874,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/GIGSEA"
    },
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "molecular-qtl",
    "homepage_status": "",
@@ -186836,7 +186950,7 @@
   {
    "id": "gmispy",
    "name": "gMISpy: Integrated Computational Tool for Metabolic and Regulatory Networks",
-   "description": "gMISpy is a Python package designed to compute genetic Minimal Intervention Sets (gMISs) by integrating complex metabolic and regulatory networks",
+   "description": "Computes genetic Minimal Intervention Sets by integrating genome-scale metabolic and regulatory networks with cyclic regulatory logic",
    "categories": [
     "grn-inference"
    ],
@@ -186883,6 +186997,9 @@
     "pmid:41965071"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "grn-inference",
    "homepage_status": "",
@@ -187096,14 +187213,9 @@
   {
    "id": "bioconductor-granie",
    "name": "GRaNIE",
-   "description": "Genetic variants associated with diseases often affect non-coding regions, thus likely having a regulatory role",
+   "description": "Reconstructs cell-type-specific gene regulatory networks from single-cell or bulk RNA-seq and open chromatin data, optionally integrating Hi-C",
    "categories": [
-    "regulatory-elements",
-    "grn-inference",
-    "regulatory-variants",
-    "nucleosome-chromatin",
-    "chromatin-3d",
-    "single-cell"
+    "grn-inference"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/GRaNIE",
@@ -187145,8 +187257,12 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/GRaNIE"
    },
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "regulatory-elements",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -188177,7 +188293,7 @@
   {
    "id": "bioconductor-hireewas",
    "name": "HIREewas",
-   "description": "In epigenome-wide association studies, the measured signals for each sample are a mixture of methylation profiles from different cell types",
+   "description": "Detects cell-type-specific risk-CpG sites in epigenome-wide association studies using a high-resolution statistical model",
    "categories": [
     "dna-methylation"
    ],
@@ -188219,6 +188335,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/HIREewas"
    },
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "dna-methylation",
    "homepage_status": "",
@@ -188552,8 +188671,10 @@
   {
    "id": "bioconductor-icetea",
    "name": "icetea",
-   "description": "icetea (Integrating Cap Enrichment with Transcript Expression Analysis) provides functions for end-to-end analysis of multiple 5'-profiling methods such as CAGE, RAMPAGE and MAPCap, beginning from raw reads to detection of transcription start sites using replicates",
-   "categories": [],
+   "description": "Analyses 5'-profiling data from CAGE, RAMPAGE, and MAPCap to detect transcription start sites and perform differential TSS analysis between sample groups",
+   "categories": [
+    "regulatory-elements"
+   ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/icetea",
    "repo_url": "https://github.com/vivekbhr/icetea",
@@ -188592,8 +188713,12 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/icetea"
    },
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -188918,9 +189043,9 @@
   {
    "id": "bioconductor-inetgrate",
    "name": "iNETgrate",
-   "description": "The iNETgrate package provides functions to build a correlation network in which nodes are genes",
+   "description": "Builds gene correlation networks from integrated DNA methylation and gene expression data to identify modules and eigengene-based biological signatures",
    "categories": [
-    "dna-methylation"
+    "grn-inference"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/iNETgrate",
@@ -188960,8 +189085,12 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/iNETgrate"
    },
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "dna-methylation",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -189695,11 +189824,10 @@
   {
    "id": "lepae",
    "name": "LEPAE",
-   "description": "LEPAE is a Snakemake-workflow-based tool that uses neural networks to learn pairwise association scores between genomic loci from large-scale human epigenomic and transcription factor binding (ChIP-seq) data; the software and precomputed scores are available on GitHub with a peer-reviewed publication.",
+   "description": "Learns pairwise association scores between genomic loci from human epigenomic and ChIP-seq data using neural networks",
    "categories": [
-    "tfbs-prediction",
-    "peak-calling",
-    "nucleosome-chromatin"
+    "grn-inference",
+    "regulatory-variants"
    ],
    "tier": "core",
    "homepage": "https://github.com/ernstlab/LEPAE",
@@ -189744,8 +189872,12 @@
     "pmid:41557834"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -189961,10 +190093,10 @@
   {
    "id": "bioconductor-linkset",
    "name": "linkSet",
-   "description": "Provides a comprehensive framework for representing, analyzing, and visualizing genomic interactions, particularly focusing on gene-enhancer relationships",
+   "description": "Represents, analyzes, and visualizes genomic interactions from Hi-C, PCHi-C, and single-cell ATAC-seq data, extending GenomicRanges for paired regions",
    "categories": [
-    "chromatin-3d",
-    "single-cell"
+    "regulatory-elements",
+    "chromatin-3d"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/linkSet",
@@ -190004,8 +190136,12 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/linkSet"
    },
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "chromatin-3d",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -191069,7 +191205,7 @@
   {
    "id": "bioconductor-meat",
    "name": "MEAT",
-   "description": "This package estimates epigenetic age in skeletal muscle, using DNA methylation data generated with the Illumina Infinium technology (HM27, HM450 and HMEPIC).",
+   "description": "Estimates epigenetic age in skeletal muscle from Illumina Infinium DNA methylation data",
    "categories": [
     "dna-methylation"
    ],
@@ -191111,6 +191247,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/MEAT"
    },
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "dna-methylation",
    "homepage_status": "",
@@ -191194,9 +191333,8 @@
   {
    "id": "imemod-s",
    "name": "memod-s",
-   "description": "memod-s is a standardized, modular workflow designed to analyze prokaryotic methylation patterns from Nanopore sequencing data",
+   "description": "Standardised Snakemake workflow integrating basecalling, assembly, annotation and methylation profiling from prokaryotic Nanopore sequencing data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -191242,8 +191380,12 @@
     "pmid:41890807"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -191950,9 +192092,8 @@
   {
    "id": "methylcurate",
    "name": "MethylCurate",
-   "description": "MethylCurate is an AI framework designed to automatically curate DNA methylation datasets from public repositories like GEO, standardizing metadata and enabling scalable benchmarking of epigenetic aging clocks.",
+   "description": "Automatically curates DNA methylation datasets from GEO, standardizing metadata for scalable benchmarking of epigenetic aging clocks",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -191998,8 +192139,12 @@
     "doi:10.64898/2026.05.11.723515"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -192281,10 +192426,8 @@
   {
    "id": "methylmodes",
    "name": "MethylModes",
-   "description": "MethylModes is an R package with an accompanying Shiny web application that detects multimodal distributions at individual CpG sites in array-based human DNA methylation data using kernel smoothing of probe-level data, designed for integration into methylation quality-control pipelines.",
+   "description": "Detects multimodal distributions at individual CpG sites in array-based human DNA methylation data using kernel smoothing of probe-level data",
    "categories": [
-    "tfbs-prediction",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -192331,8 +192474,12 @@
     "pmid:41566768"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -192602,7 +192749,7 @@
   {
    "id": "mimicdetector",
    "name": "mimicDetector",
-   "description": "mimicDetector is a Python/Snakemake k-mer-based pipeline that detects protein-level molecular mimicry between pathogen and host proteomes; it was applied to 17 globally important pathogens and published in Bioinformatics (2026).",
+   "description": "Detects protein-level molecular mimicry between pathogen and host proteomes using a k-mer-based pipeline",
    "categories": [
     "motif-scanning"
    ],
@@ -192651,6 +192798,9 @@
     "pmid:41525347"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "motif-scanning",
    "homepage_status": "",
@@ -192668,7 +192818,7 @@
   {
    "id": "bioconductor-mira",
    "name": "MIRA",
-   "description": "DNA methylation contains information about the regulatory state of the cell",
+   "description": "Aggregates genome-scale DNA methylation data into profiles for region sets and scores their collective regulatory activity",
    "categories": [
     "dna-methylation"
    ],
@@ -192710,6 +192860,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/MIRA"
    },
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "dna-methylation",
    "homepage_status": "",
@@ -193059,7 +193212,7 @@
   {
    "id": "modcrelib",
    "name": "ModCRElib",
-   "description": "ModCRElib is a standalone package for analyzing and modeling regulatory elements, specializing in transcription factor (TF)-DNA and regulatory complex interactions",
+   "description": "Predicts transcription factor binding motifs and sites, and models higher-order regulatory complexes from structural interaction data",
    "categories": [
     "tfbs-prediction",
     "regulatory-elements"
@@ -193104,6 +193257,9 @@
     "doi:10.64898/2026.02.18.701901"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "tfbs-prediction",
    "homepage_status": "",
@@ -193268,7 +193424,7 @@
   {
    "id": "moreshiny",
    "name": "MOREshiny: Phenotype-Specific Multi-Omic Regulatory Network Inference",
-   "description": "MOREshiny is an interactive web application designed for inferring phenotype-specific multi-omic regulatory networks, allowing users to analyze complex multi-omic data without requiring coding skills.",
+   "description": "Infers phenotype-specific multi-omic regulatory networks from multi-omics data via an interactive web application",
    "categories": [
     "grn-inference"
    ],
@@ -193315,6 +193471,9 @@
     "pmid:42370334"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "grn-inference",
    "homepage_status": "",
@@ -195339,7 +195498,7 @@
   {
    "id": "bioconductor-norce",
    "name": "NoRCE",
-   "description": "While some non-coding RNAs (ncRNAs) are assigned critical regulatory roles, most remain functionally uncharacterized",
+   "description": "Performs cis enrichment analysis for non-coding RNAs using functional annotations of proximal coding genes, optionally incorporating TAD boundaries, co-expression, and miRNA target data",
    "categories": [
     "chromatin-3d"
    ],
@@ -195381,6 +195540,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/NoRCE"
    },
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "chromatin-3d",
    "homepage_status": "",
@@ -198243,8 +198405,9 @@
   {
    "id": "pylocuszoom",
    "name": "pyLocusZoom",
-   "description": "pyLocusZoom is an open-source Python library for visualizing genome-wide association study (GWAS) results",
+   "description": "Creates LocusZoom-style regional association plots from GWAS results with LD coloring, gene tracks, and recombination overlays",
    "categories": [
+    "regulatory-variants",
     "molecular-qtl"
    ],
    "tier": "core",
@@ -198292,8 +198455,12 @@
     "pypi": "https://pypi.org/project/pylocuszoom/",
     "conda": "https://anaconda.org/bioconda/pylocuszoom"
    },
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "molecular-qtl",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -198918,10 +199085,9 @@
   {
    "id": "bioconductor-rcistarget",
    "name": "RcisTarget",
-   "description": "RcisTarget identifies transcription factor binding motifs (TFBS) over-represented on a gene list",
+   "description": "Identifies transcription factor binding motifs over-represented on a gene list using genome-wide cross-species rankings",
    "categories": [
-    "tfbs-prediction",
-    "comparative"
+    "motif-scanning"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/RcisTarget",
@@ -198961,8 +199127,12 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/RcisTarget"
    },
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "motif-scanning",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -198978,7 +199148,7 @@
   {
    "id": "reactor",
    "name": "REACTOR: REgulon Activity analysis and Comparison Tool",
-   "description": "REACTOR is a computational tool used to detect differential activity of transcriptional regulators (regulons) and their target genes using single-cell RNA-sequencing data",
+   "description": "Detects differential activity of transcriptional regulators and their target genes from single-cell RNA-seq data using a statistical test to contrast biological conditions",
    "categories": [
     "grn-inference",
     "single-cell"
@@ -199027,6 +199197,9 @@
     "pmid:42082398"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "grn-inference",
    "homepage_status": "",
@@ -199554,7 +199727,7 @@
   {
    "id": "researchtools_dna_sequence_toolkit",
    "name": "ResearchTools DNA Sequence Toolkit",
-   "description": "ResearchTools DNA Sequence Toolkit is a free, browser-based tool for basic DNA sequence analysis",
+   "description": "Generates reverse complements, calculates GC content, and identifies CpG dinucleotides from FASTA sequences in the browser",
    "categories": [
     "motif-scanning",
     "dna-methylation"
@@ -199600,6 +199773,9 @@
    "_select_reason": "text:\\bDNA methylation|\\bdifferentially m",
    "_identifiers": [],
    "_registries": {},
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "motif-scanning",
    "homepage_status": "",
@@ -199874,7 +200050,7 @@
   {
    "id": "bioconductor-rifi",
    "name": "rifi",
-   "description": "'rifi' analyses data from rifampicin time series created by microarray or RNAseq",
+   "description": "Analyses rifampicin time-series transcriptome data to fit decay constants, segment transcripts, and detect transcription events independent of genome annotation",
    "categories": [],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/rifi",
@@ -199916,6 +200092,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/rifi"
    },
+   "_llm_applied": [
+    "description"
+   ],
    "featured": "",
    "primary_category": "uncategorised",
    "homepage_status": "",
@@ -200773,11 +200952,9 @@
   {
    "id": "scmultipredict",
    "name": "scMultiPreDICT",
-   "description": "scMultiPreDICT is a computational framework designed to systematically compare the predictive contribution of transcriptional and epigenetic features (like chromatin accessibility) in single-cell multiomics data.",
+   "description": "Compares predictive contribution of transcriptional and epigenetic features for gene expression from single-cell multiomics data",
    "categories": [
     "grn-inference",
-    "nucleosome-chromatin",
-    "chromatin-3d",
     "single-cell"
    ],
    "tier": "core",
@@ -200825,6 +201002,10 @@
     "doi:10.64898/2026.04.08.717080"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
    "primary_category": "grn-inference",
    "homepage_status": "",
@@ -201039,10 +201220,14 @@
   {
    "id": "scriptmanager",
    "name": "ScriptManager",
-   "description": "ScriptManager is a unified, Java-based framework designed for modular and reproducible high-resolution analysis and visualization of various genomics and epigenomics datasets.",
+   "description": "Provides a unified Java framework for modular and reproducible analysis and visualization of genomics and epigenomics datasets",
    "categories": [
     "peak-calling",
-    "nucleosome-chromatin"
+    "peak-annotation",
+    "chip-resources",
+    "nucleosome-chromatin",
+    "histone-marks",
+    "single-cell"
    ],
    "tier": "core",
    "homepage": "https://pughlab.mbg.cornell.edu/scriptmanager-docs/",
@@ -201087,6 +201272,10 @@
     "doi:10.64898/2026.06.14.732163"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
    "primary_category": "peak-calling",
    "homepage_status": "",
@@ -201104,9 +201293,8 @@
   {
    "id": "scsaga",
    "name": "scSAGA: Single-Cell Sampled Gromov Wasserstein Alignment",
-   "description": "scSAGA is a scalable and memory-efficient optimal transport framework for integrating multi-modal single-cell data (scRNA-seq and scATAC-seq)",
+   "description": "Integrates paired and unpaired scRNA-seq and scATAC-seq data using sampled Gromov\u2013Wasserstein alignment with sparse kNN graph geometry",
    "categories": [
-    "chromatin-3d",
     "single-cell"
    ],
    "tier": "core",
@@ -201146,8 +201334,12 @@
     "doi:10.64898/2026.03.26.714573"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "chromatin-3d",
+   "primary_category": "single-cell",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -202999,10 +203191,10 @@
   {
    "id": "sted",
    "name": "STED: Single-cell Topic modeling and Epigenetic deconvolution",
-   "description": "STED is a flexible computational framework that reconstructs cell-type-specific regulatory signals by bridging bulk epigenomic data (ATAC-seq, ChIP-seq) with single-cell transcriptomic references using topic modeling.",
+   "description": "Reconstructs cell-type-specific regulatory signals from bulk ATAC-seq and ChIP-seq data using single-cell transcriptomic references and topic modeling",
    "categories": [
+    "regulatory-elements",
     "peak-calling",
-    "nucleosome-chromatin",
     "single-cell"
    ],
    "tier": "core",
@@ -203048,8 +203240,12 @@
     "pmid:42378398"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "peak-calling",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -203209,8 +203405,9 @@
   {
    "id": "strawberryocrs",
    "name": "StrawberryOCRs",
-   "description": "The database provides a comprehensive platform for predicting and exploring open chromatin regions (OCRs) in Fragaria species and other plants using the plant-dnamamba-BPE-open_chromatin model from PDLLMs (Liu et al., 2025) and a sliding window approach.",
+   "description": "Predicts open chromatin regions in Fragaria species and other plants using a plant-dnamamba-BPE-open_chromatin model and sliding window approach",
    "categories": [
+    "regulatory-elements",
     "nucleosome-chromatin"
    ],
    "tier": "core",
@@ -203248,8 +203445,12 @@
    "_select_reason": "text:\\bchromatin (accessibilit|state|loop",
    "_identifiers": [],
    "_registries": {},
+   "_llm_applied": [
+    "categories",
+    "description"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
