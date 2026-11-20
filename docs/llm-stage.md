@@ -202,11 +202,20 @@ volume; accuracy on the enum is. Run `make bench` and pick on `gold_F1` and
 ## Reviewing proposals
 
 ```bash
-make llm                       # writes curation/llm_proposals.yaml
+make llm                       # add-only: new records, never overwrites an entry
+make llm-regenerate            # re-asks about EVERYTHING and replaces the blocks
 git diff curation/             # read what changed
 make build && make render      # rebuild with proposals merged
 make build-strict              # or rebuild ignoring them entirely
 ```
+
+`make llm` only asks about records missing from that job's `_processed` list
+in `llm_proposals.yaml`, and only adds entries. The audits record their decisions
+by editing entries in place, so a run that replaces a block undoes them: on
+2026-11-20 one plain run reworded about 2,000 audited descriptions, brought back
+category proposals the category audit had removed, and dropped the 21 stable
+scope exclusions, which returned a kidney-stone protein database to the catalog.
+Use `make llm-regenerate` only when you mean to re-audit afterwards.
 
 Anything you agree with should be promoted into `curation/overlay.yaml`, which
 is never overwritten. Treat `llm_proposals.yaml` as a machine-generated

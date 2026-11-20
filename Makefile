@@ -2,7 +2,7 @@ PY ?= python3
 PORT ?= 8000        # override if 8000 is taken: make serve PORT=8420
 PIPELINE := $(PY) pipeline
 
-.PHONY: screenshots all harvest select enrich links build render audit curate refresh clean check test serve llm bench verify-additions repos repos-revalidate discover discover-refresh discover-lit discover-pubs check-links fill-metadata installs audit-scope recheck-pubs search-pubs verify-upstream biotools-edit verify-urls recover-urls
+.PHONY: llm-regenerate screenshots all harvest select enrich links build render audit curate refresh clean check test serve llm bench verify-additions repos repos-revalidate discover discover-refresh discover-lit discover-pubs check-links fill-metadata installs audit-scope recheck-pubs search-pubs verify-upstream biotools-edit verify-urls recover-urls
 
 ## build everything from the existing sweep (no network beyond enrichment)
 all: select enrich repos links build render audit
@@ -129,10 +129,15 @@ discover-pubs:
 
 ## OPTIONAL: LLM proposals for categories, descriptions and the reject pile.
 ## Needs DEEPINFRA_API_KEY. Writes curation/llm_proposals.yaml for review;
-## `make build` merges it BELOW the hand-written overlay. Cached by content
-## hash, so re-runs are free and CI never needs a key.
+## `make build` merges it BELOW the hand-written overlay. Add-only: asks only
+## about records never processed (curation/llm_proposals.yaml: _processed) and
+## never overwrites an entry, because audits store their decisions there.
+## Re-asking about everything is `make llm-regenerate`, and discards them.
 llm:
 	$(PIPELINE)/llm_assist.py --jobs categorise,describe,adjudicate,verify-scope
+
+llm-regenerate:
+	$(PIPELINE)/llm_assist.py --jobs categorise,describe,adjudicate,verify-scope --regenerate
 
 ## OPTIONAL: re-read records admitted on one unreliable EDAM operation.
 ## Writes docs/scope-audit.md; promote rows into overlay.yaml: exclude.

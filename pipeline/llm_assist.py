@@ -366,6 +366,36 @@ def paper_context(t: dict) -> dict:
 
 
 # ---------------------------------------------------------------------------
+# Jobs whose output build.py APPLIES to the catalog. By default they only touch
+# records they have never processed, and only ADD entries. On 2026-11-20 a plain
+# `make llm` re-asked about every record and replaced each block: ~2,000
+# descriptions the description audit had settled were reworded, category
+# proposals the category audit had removed came back, and the 21 stable scope
+# exclusions (runs >= 3, from a one-off re-vote) were dropped, which returned a
+# kidney-stone protein database and PRINTS protein-motif scanners to the
+# catalog. Audits record their decisions by editing these blocks in place
+# (`audited: True`, `description_reverted`), so a replace erases them. Rewriting
+# everything is still possible, but only as a deliberate --regenerate.
+APPLIED_JOBS = ("categorise", "describe", "verify-scope")
+
+
+def unprocessed(tools: list[dict], done: set[str]) -> list[dict]:
+    """The records a default (add-only) run should ask about."""
+    return [t for t in tools if t["id"] not in done]
+
+
+def merge_new(existing: dict, produced: dict) -> dict:
+    """Add entries for keys not already present; never overwrite one.
+
+    An existing entry may carry an audit's decision, so a fresh answer for the
+    same record is not allowed to replace it.
+    """
+    merged = dict(existing or {})
+    for key, value in produced.items():
+        merged.setdefault(key, value)
+    return merged
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--jobs", default="categorise",
@@ -384,6 +414,10 @@ def main() -> None:
                     help="concurrent API calls")
     ap.add_argument("--refresh", action="store_true",
                     help="ignore cached results for the selected jobs")
+    ap.add_argument("--regenerate", action="store_true",
+                    help="categorise/describe/verify-scope: re-ask about EVERY record "
+                         "and replace the blocks, discarding audit decisions. "
+                         "Default is add-only for records never processed.")
     args = ap.parse_args()
 
     api_key = os.environ.get("DEEPINFRA_API_KEY") or os.environ.get("DEEPINFRA_TOKEN")
@@ -431,6 +465,37 @@ def main() -> None:
 
     stats = {"spend": 0.0, "escalations": 0, "invalid": 0, "done": 0}
     lock = threading.Lock()
+
+    # Which records each applied job has already answered for. A record whose
+    # proposal an audit removed has no entry in the block, so "has an entry"
+    # cannot stand in for "was processed"; this list is the record of that.
+    processed_log = proposals.setdefault("_processed", {})
+    processed_now: dict[str, set[str]] = {j: set() for j in APPLIED_JOBS}
+
+    def already_done(job: str) -> set[str]:
+        if args.regenerate:
+            return set()
+        if job not in processed_log:
+            sys.exit(f"{job}: no `_processed.{job}` list in {PROPOSALS.name}, so "
+                     f"there is no way to tell new records from settled ones. "
+                     f"Pass --regenerate to deliberately re-ask about everything.")
+        return set(processed_log[job])
+
+    def finish(job: str, block: str, produced: dict, done: set[str]) -> None:
+        """Write an applied job's output: replace on --regenerate, else add-only."""
+        if args.regenerate:
+            store(block, produced)
+            # A filtered regenerate merges (see store), so it must not shrink
+            # the processed list to the handful it looked at either.
+            partial = bool(args.limit or args.only_uncategorised)
+            keep = set(processed_log.get(job) or []) if partial else set()
+            processed_log[job] = sorted(keep | processed_now[job])
+        else:
+            before = len(proposals.get(block) or {})
+            proposals[block] = merge_new(proposals.get(block) or {}, produced)
+            processed_log[job] = sorted(done | processed_now[job])
+            print(f"  {block}: {len(proposals[block]) - before} added "
+                  f"(add-only; existing entries untouched)")
     valid_keys = set(CATEGORY_KEYS)
 
     def cached_call(job: str, key_parts: tuple[str, ...], system: str, user: str,
@@ -508,6 +573,8 @@ def main() -> None:
             # its description can arrive carrying no category at all - present
             # in the catalog and reachable by none of its category filters.
             tools = [t for t in tools if not t.get("categories")]
+        done_cat = already_done("categorise")
+        tools = unprocessed(tools, done_cat)
         tools = tools[: args.limit] if args.limit else tools
         print(f"categorise: {len(tools)} tools via {args.model} "
               f"({args.workers} workers)")
@@ -522,6 +589,8 @@ def main() -> None:
                 and isinstance(r.get("in_scope"), bool))
             if not res:
                 return None
+            with lock:
+                processed_now["categorise"].add(t["id"])
             proposed = [c for c in CATEGORY_KEYS if c in set(res["categories"])]
             if set(proposed) == set(t["categories"]) and res["in_scope"]:
                 return None
@@ -536,7 +605,7 @@ def main() -> None:
         # tools it never looked at, so it must merge - replacing there silently
         # discards every proposal outside the filter. Found the hard way: one
         # `--only-uncategorised` run cut the block from 741 entries to 58.
-        store("categories", out)
+        finish("categorise", "categories", out, done_cat)
         print(f"  {len(out)} differ from the rule-derived categories")
 
     # --- describe -----------------------------------------------------------
@@ -544,6 +613,8 @@ def main() -> None:
         sources = source_descriptions()
         tools = [t for t in catalog
                  if t["source"] == "bio.tools" and sources.get(t.get("biotools_id"))]
+        done_desc = already_done("describe")
+        tools = unprocessed(tools, done_desc)
         tools = tools[: args.limit] if args.limit else tools
         n_paper = 0
         mismatches: dict[str, dict] = {}
@@ -580,6 +651,9 @@ def main() -> None:
                         "publication": t.get("publication") or "",
                         "reason": (res.get("mismatch_reason") or "").strip(),
                     }
+            if res:
+                with lock:
+                    processed_now["describe"].add(t["id"])
             # An explicit null is the model declining to guess. Keep the
             # harvested text rather than recording a rewrite that never happened.
             if not res or res.get("description") is None:
@@ -588,8 +662,12 @@ def main() -> None:
                               "was": source}}
 
         out = run_batch(tools, do_describe, "describe")
-        store("descriptions", out)
-        store("paper_mismatch", mismatches)
+        finish("describe", "descriptions", out, done_desc)
+        if args.regenerate:
+            store("paper_mismatch", mismatches)
+        else:
+            proposals["paper_mismatch"] = merge_new(proposals.get("paper_mismatch") or {},
+                                                    mismatches)
         print(f"  {len(out)} rewritten; {n_paper} had a paper to draw on, "
               f"{len(tools) - len(out)} left as harvested")
         if mismatches:
@@ -800,7 +878,8 @@ def main() -> None:
         flagged = [k for k, v in (proposals.get("categories") or {}).items()
                    if not v.get("in_scope")]
         by_id = {t["id"]: t for t in catalog}
-        items = [by_id[k] for k in flagged if k in by_id]
+        done_ver = already_done("verify-scope")
+        items = unprocessed([by_id[k] for k in flagged if k in by_id], done_ver)
         second = args.escalate_model
         if _family(second) == _family(args.model):
             # The confirmation has to come from a different vendor to mean
@@ -819,6 +898,7 @@ def main() -> None:
             with lock:
                 if cache_key in cache and not args.refresh:
                     res = cache[cache_key]
+                    processed_now["verify-scope"].add(t["id"])
                     return {t["id"]: res} if res.get("in_scope") is False else None
             try:
                 text, cost, _ = call(second, CATEGORISE_SYSTEM, tool_prompt(t), api_key)
@@ -831,13 +911,14 @@ def main() -> None:
                 return None
             with lock:
                 cache[cache_key] = res
+                processed_now["verify-scope"].add(t["id"])
             if res["in_scope"]:
                 return None
             return {t["id"]: {"name": t["name"], "description": t.get("description", ""),
                               "agreed_by": [args.model, second]}}
 
         confirmed = run_batch(items, do_verify, "verify-scope")
-        store("out_of_scope_confirmed", confirmed)
+        finish("verify-scope", "out_of_scope_confirmed", confirmed, done_ver)
         print(f"  {len(confirmed)}/{len(items)} confirmed out of scope by both models "
               f"({len(items) - len(confirmed)} disagreements kept in the catalog)")
 
