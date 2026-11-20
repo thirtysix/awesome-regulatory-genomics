@@ -33,26 +33,26 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 
 ## Contents
 
-- [Motif discovery](#motif-discovery), 250 tools
-- [Motif scanning & enrichment](#motif-scanning--enrichment), 211 tools
-- [Motif comparison & visualisation](#motif-comparison--visualisation), 57 tools
+- [Motif discovery](#motif-discovery), 249 tools
+- [Motif scanning & enrichment](#motif-scanning--enrichment), 214 tools
+- [Motif comparison & visualisation](#motif-comparison--visualisation), 56 tools
 - [Motif & TF databases](#motif--tf-databases), 119 tools
-- [TFBS prediction](#tfbs-prediction), 711 tools
-- [Promoter & enhancer prediction](#promoter--enhancer-prediction), 548 tools
+- [TFBS prediction](#tfbs-prediction), 708 tools
+- [Promoter & enhancer prediction](#promoter--enhancer-prediction), 546 tools
 - [Reporter assays](#reporter-assays), 14 tools
 - [Footprinting](#footprinting), 58 tools
-- [Peak calling](#peak-calling), 584 tools
-- [Peak annotation & differential binding](#peak-annotation--differential-binding), 107 tools
-- [ChIP/ATAC data resources](#chipatac-data-resources), 133 tools
-- [Gene regulatory networks](#gene-regulatory-networks), 543 tools
-- [Regulatory variant effect](#regulatory-variant-effect), 153 tools
+- [Peak calling](#peak-calling), 573 tools
+- [Peak annotation & differential binding](#peak-annotation--differential-binding), 100 tools
+- [ChIP/ATAC data resources](#chipatac-data-resources), 132 tools
+- [Gene regulatory networks](#gene-regulatory-networks), 539 tools
+- [Regulatory variant effect](#regulatory-variant-effect), 145 tools
 - [Molecular QTL](#molecular-qtl), 135 tools
-- [Nucleosome & chromatin state](#nucleosome--chromatin-state), 475 tools
+- [Nucleosome & chromatin state](#nucleosome--chromatin-state), 487 tools
 - [Histone modifications](#histone-modifications), 65 tools
-- [3D genome & chromatin interactions](#3d-genome--chromatin-interactions), 258 tools
-- [DNA methylation](#dna-methylation), 480 tools
-- [Single-cell regulatory genomics](#single-cell-regulatory-genomics), 249 tools
-- [Comparative & evolutionary](#comparative--evolutionary), 52 tools
+- [3D genome & chromatin interactions](#3d-genome--chromatin-interactions), 259 tools
+- [DNA methylation](#dna-methylation), 484 tools
+- [Single-cell regulatory genomics](#single-cell-regulatory-genomics), 252 tools
+- [Comparative & evolutionary](#comparative--evolutionary), 51 tools
 - [How this list is built](#how-this-list-is-built)
 - [Coverage and known gaps](#coverage-and-known-gaps)
 - [Contributing](#contributing)
@@ -72,7 +72,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[RSAT suite](http://rsat.eu)**: Long-running suite covering matrix scanning, comparison and enrichment
   <sub>[bio.tools](https://bio.tools/rsat) · [paper](https://pubmed.ncbi.nlm.nih.gov/10641039/) · `180 cites`</sub>
 
-<sub>[+ 245 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-discovery)</sub>
+<sub>[+ 244 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-discovery)</sub>
 
 ## Motif scanning & enrichment
 
@@ -89,13 +89,13 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[motifmatchr](https://bioconductor.org/packages/motifmatchr/)**: Fast motif matching over large genomic range sets
   <sub>[code](https://github.com/GreenleafLab/motifmatchr) · [paper](https://doi.org/10.18129/B9.bioc.motifmatchr) · `49 stars`</sub>
 
-<sub>[+ 206 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-scanning)</sub>
+<sub>[+ 209 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-scanning)</sub>
 
 ## Motif comparison & visualisation
 
 *Comparing, clustering, aligning and drawing motifs and logos.*
 
-<sub>[57 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-comparison)</sub>
+<sub>[56 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-comparison)</sub>
 
 ## Motif & TF databases
 
@@ -139,7 +139,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[UniBind](https://unibind.uio.no/)**: TFBS predictions restricted to ChIP-seq-supported, high-confidence sites
   <sub>[code](https://github.com/UniBind/UniBind) · [bio.tools](https://bio.tools/unibind) · [paper](https://doi.org/10.1186/s12864-021-07760-6) · `117 cites`</sub>
 
-<sub>[+ 702 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=tfbs-prediction)</sub>
+<sub>[+ 699 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=tfbs-prediction)</sub>
 
 ## Promoter & enhancer prediction
 
@@ -154,7 +154,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[RSAT suite](http://rsat.eu)**: Long-running suite covering matrix scanning, comparison and enrichment
   <sub>[bio.tools](https://bio.tools/rsat) · [paper](https://pubmed.ncbi.nlm.nih.gov/10641039/) · `180 cites`</sub>
 
-<sub>[+ 544 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=regulatory-elements)</sub>
+<sub>[+ 542 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=regulatory-elements)</sub>
 
 ## Reporter assays
 
@@ -186,13 +186,13 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[Genrich](https://github.com/jsh58/Genrich)**: Peak caller with replicate handling and an ATAC mode
   <sub>[code](https://github.com/jsh58/Genrich) · `203 stars`</sub>
 
-<sub>[+ 580 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=peak-calling)</sub>
+<sub>[+ 569 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=peak-calling)</sub>
 
 ## Peak annotation & differential binding
 
 *Annotating peaks to genes/features and testing differential occupancy.*
 
-<sub>[107 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=peak-annotation)</sub>
+<sub>[100 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=peak-annotation)</sub>
 
 ## ChIP/ATAC data resources
 
@@ -207,7 +207,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[UniBind](https://unibind.uio.no/)**: TFBS predictions restricted to ChIP-seq-supported, high-confidence sites
   <sub>[code](https://github.com/UniBind/UniBind) · [bio.tools](https://bio.tools/unibind) · [paper](https://doi.org/10.1186/s12864-021-07760-6) · `117 cites`</sub>
 
-<sub>[+ 129 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=chip-resources)</sub>
+<sub>[+ 128 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=chip-resources)</sub>
 
 ## Gene regulatory networks
 
@@ -218,13 +218,13 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[pySCENIC](https://github.com/aertslab/pySCENIC)**: Fast implementation of SCENIC
   <sub>[code](https://github.com/aertslab/pySCENIC) · [paper](https://doi.org/10.1038/s41596-020-0336-2) · `628 stars | 1,579 cites`</sub>
 
-<sub>[+ 541 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=grn-inference)</sub>
+<sub>[+ 537 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=grn-inference)</sub>
 
 ## Regulatory variant effect
 
 *Assessing the impact of sequence variants on binding and regulatory activity.*
 
-<sub>[153 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=regulatory-variants)</sub>
+<sub>[145 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=regulatory-variants)</sub>
 
 ## Molecular QTL
 
@@ -239,7 +239,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[ReMap](https://remap.univ-amu.fr/)**: Large-scale atlas of regulatory regions from public DNA-binding experiments
   <sub>[bio.tools](https://bio.tools/inserm-remap) · [paper](https://pubmed.ncbi.nlm.nih.gov/34751401/) · `505 cites, 1,070 across 4 papers`</sub>
 
-<sub>[+ 474 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=nucleosome-chromatin)</sub>
+<sub>[+ 486 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=nucleosome-chromatin)</sub>
 
 ## Histone modifications
 
@@ -251,13 +251,13 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 
 *Hi-C, HiChIP and ChIA-PET; loops, TADs, compartments and enhancer-promoter contacts.*
 
-<sub>[258 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=chromatin-3d)</sub>
+<sub>[259 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=chromatin-3d)</sub>
 
 ## DNA methylation
 
 *Methylation calling, differential methylation and methylome resources.*
 
-<sub>[480 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=dna-methylation)</sub>
+<sub>[484 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=dna-methylation)</sub>
 
 ## Single-cell regulatory genomics
 
@@ -266,13 +266,13 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[pySCENIC](https://github.com/aertslab/pySCENIC)**: Fast implementation of SCENIC
   <sub>[code](https://github.com/aertslab/pySCENIC) · [paper](https://doi.org/10.1038/s41596-020-0336-2) · `628 stars | 1,579 cites`</sub>
 
-<sub>[+ 248 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=single-cell)</sub>
+<sub>[+ 251 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=single-cell)</sub>
 
 ## Comparative & evolutionary
 
 *Cross-species conservation and evolution of regulatory sequence.*
 
-<sub>[52 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=comparative)</sub>
+<sub>[51 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=comparative)</sub>
 
 ## Running the pipeline
 

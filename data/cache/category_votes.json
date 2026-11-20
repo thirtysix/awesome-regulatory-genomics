@@ -9792,6 +9792,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|3DChrom|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|3DChrom|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|3d-footprint|motif-databases|3": {
   "family_no": false,
   "n": 6,
@@ -9911,6 +9925,20 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|4dgbworkflow|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|4dgbworkflow|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|APEC|nucleosome-chromatin|3": {
   "family_no": false,
   "n": 6,
@@ -9932,6 +9960,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|AlphaBeta|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|AlphaBeta|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|ApicoTFdb|motif-databases|3": {
   "family_no": false,
   "n": 6,
@@ -9946,6 +9988,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|BIRD|regulatory-variants|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|BIRD|reporter-assays|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
  "v2|BSGatlas|regulatory-elements|3": {
   "family_no": true,
   "n": 6,
@@ -9954,6 +10010,20 @@
   "unanimous_yes": false
  },
  "v2|BSGatlas|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|BatMeth2|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|BatMeth2|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -9973,6 +10043,20 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|BiSpark|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|BiSpark|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|BindSpace|motif-scanning|3": {
   "family_no": true,
@@ -9994,6 +10078,20 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|BioMethyl|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|BioMethyl|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|CARNIVAL|grn-inference|3": {
   "family_no": true,
@@ -10121,6 +10219,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|Cis-mQTL-mapping-protocol-for-methylome|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|Cis-mQTL-mapping-protocol-for-methylome|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
  "v2|ClinTAD|regulatory-variants|3": {
   "family_no": true,
   "n": 6,
@@ -10129,6 +10241,20 @@
   "unanimous_yes": false
  },
  "v2|ClinTAD|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|CpGtools|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|CpGtools|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -10150,6 +10276,48 @@
   "unanimous_yes": false
  },
  "v2|DAStk_-_Differential_ATAC-seq_toolkit|regulatory-variants|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|DNAm-age-predictor|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|DNAm-age-predictor|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|DNMIVD|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|DNMIVD|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|DNMIVD|molecular-qtl|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|DNMIVD|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -10178,6 +10346,41 @@
   "unanimous_yes": true
  },
  "v2|EPIP|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|EWAS_Data_Hub|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|EWAS_Data_Hub|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|EWAS_Data_Hub|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|EWAS|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|EWAS|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -10275,6 +10478,20 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|EpiSmokEr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|EpiSmokEr|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|GLANET|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
@@ -10290,6 +10507,34 @@
   "unanimous_yes": false
  },
  "v2|GLANET|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|GenePattern_notebook|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|GenePattern_notebook|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|HOME|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|HOME|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -10324,8 +10569,36 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|InfiniumPurify-R|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|InfiniumPurify-R|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|KnockTF|grn-inference|3": {
   "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|LightCpG|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|LightCpG|single-cell|3": {
+  "family_no": false,
   "n": 6,
   "n_no": 3,
   "unanimous_no": false,
@@ -10345,6 +10618,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|MLML2R|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|MLML2R|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|MPRAnator|regulatory-elements|3": {
   "family_no": false,
   "n": 6,
@@ -10353,6 +10640,20 @@
   "unanimous_yes": false
  },
  "v2|MPRAnator|regulatory-variants|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|MPRAscore|regulatory-variants|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|MPRAscore|reporter-assays|3": {
   "family_no": false,
   "n": 6,
   "n_no": 0,
@@ -10374,6 +10675,34 @@
   "unanimous_yes": false
  },
  "v2|MaveDB|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|MethylSeqDesign|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|MethylSeqDesign|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|MethylToSNP|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|MethylToSNP|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -10443,6 +10772,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|P3BSseq|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|P3BSseq|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|PCHi-C|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
@@ -10485,6 +10828,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|PRISM-methylation|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|PRISM-methylation|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|PRP|chip-resources|3": {
   "family_no": true,
   "n": 6,
@@ -10504,6 +10861,20 @@
   "n": 6,
   "n_no": 6,
   "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|PTM-CrossTalkMapper|histone-marks|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|PTM-CrossTalkMapper|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
   "unanimous_yes": false
  },
  "v2|PhagePromoter|regulatory-elements|3": {
@@ -10667,6 +11038,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|SMART_App|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|SMART_App|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|SNPnotes|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
@@ -10716,6 +11101,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|Selfish|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|Selfish|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
  "v2|Signaling_Pathways_Project|chip-resources|3": {
   "family_no": false,
   "n": 6,
@@ -10735,6 +11134,20 @@
   "n": 6,
   "n_no": 5,
   "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|SssI|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|SssI|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
   "unanimous_yes": false
  },
  "v2|TAD-Lactuca|nucleosome-chromatin|3": {
@@ -10765,6 +11178,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|TOAST|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|TOAST|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|VEnCode|regulatory-elements|3": {
   "family_no": false,
   "n": 6,
@@ -10786,6 +11213,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|absp|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|absp|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|abs|motif-databases|3": {
   "family_no": false,
   "n": 6,
@@ -10801,6 +11242,20 @@
   "unanimous_yes": true
  },
  "v2|abs|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|aclust2.0|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|aclust2.0|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -10912,11 +11367,67 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|akita_semifreddo|motif-scanning|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|akita_semifreddo|regulatory-elements|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|akita_semifreddo|regulatory-variants|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|akita_semifreddo|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|alea|regulatory-variants|3": {
   "family_no": true,
   "n": 6,
   "n_no": 3,
   "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|amplicondesign|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|amplicondesign|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|amplikyzer|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|amplikyzer|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
   "unanimous_yes": false
  },
  "v2|ananastra|peak-calling|3": {
@@ -11087,6 +11598,76 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|archvelo|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|archvelo|regulatory-elements|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|archvelo|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|archvelo|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|arpeggio-seq|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|arpeggio-seq|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|arpeggio-wgbs|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|arpeggio-wgbs|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|arrmnormalization|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|arrmnormalization|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|asap|regulatory-elements|3": {
   "family_no": false,
   "n": 6,
@@ -11100,6 +11681,27 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|asmdb|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|asmdb|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|asmdb|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|asseq|peak-annotation|3": {
   "family_no": true,
@@ -11142,6 +11744,27 @@
   "n_no": 6,
   "unanimous_no": true,
   "unanimous_yes": false
+ },
+ "v2|atacamp|chromatin-3d|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|atacamp|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|atacamp|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
  },
  "v2|atacgraph|nucleosome-chromatin|3": {
   "family_no": false,
@@ -11219,6 +11842,27 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|ballc|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ballc|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|ballc|single-cell|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
  },
  "v2|bart-cancer|grn-inference|3": {
   "family_no": false,
@@ -11304,6 +11948,83 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|bcreval|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bcreval|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bcurve|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bcurve|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|beat|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|beat|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|beat|single-cell|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|beclear|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|beclear|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bhitaic|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bhitaic|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|bifet|footprinting|3": {
   "family_no": false,
   "n": 6,
@@ -11339,12 +12060,558 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|biocmap|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|biocmap|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-amaretto|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-amaretto|grn-inference|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-atacseqtfea|footprinting|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-atacseqtfea|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-atacseqtfea|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-cicero|grn-inference|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-cicero|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-cicero|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-damidbind|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-damidbind|peak-annotation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-damidbind|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-degcre|peak-annotation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-degcre|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-dinor|footprinting|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-dinor|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-epigrahmm|histone-marks|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-epigrahmm|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-epigrahmm|peak-annotation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-epigrahmm|peak-calling|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-epimix|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-epimix|regulatory-elements|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-epiregulon.extra|grn-inference|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-epiregulon.extra|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-epiregulon.extra|regulatory-elements|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-epiregulon.extra|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-epiregulon|grn-inference|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-epiregulon|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-epiregulon|regulatory-elements|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-epiregulon|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-epistack|comparative|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-epistack|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-epistack|histone-marks|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-epistack|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-epistack|peak-annotation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-granie|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-granie|grn-inference|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-granie|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-granie|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-granie|regulatory-variants|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-granie|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-icetea|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-inetgrate|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-inetgrate|grn-inference|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-knowyourcg|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-knowyourcg|histone-marks|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-knowyourcg|single-cell|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-linkset|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-linkset|regulatory-elements|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-linkset|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|bioconductor-macsr|peak-calling|3": {
   "family_no": false,
   "n": 6,
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|bioconductor-magar|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-magar|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-magrene|grn-inference|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-magrene|motif-scanning|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-monalisa|motif-comparison|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-monalisa|motif-discovery|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-monalisa|motif-scanning|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-profileplyr|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-profileplyr|peak-annotation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-rcistarget|comparative|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-rcistarget|motif-scanning|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-rcistarget|tfbs-prediction|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-sarks|motif-discovery|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-scmultisim|grn-inference|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-scmultisim|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-scmultisim|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-segmenter|histone-marks|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-segmenter|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-spicey|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-spicey|regulatory-elements|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-spicey|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-tenet|chromatin-3d|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-tenet|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-tenet|grn-inference|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-tenet|motif-scanning|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bioconductor-tenet|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bioconductor-tenet|regulatory-variants|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|bioprospector|motif-discovery|3": {
   "family_no": false,
@@ -11367,12 +12634,54 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|biq_analyzer_himod|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|biq_analyzer_himod|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|biq_analyzer_ht|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|biq_analyzer_ht|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|birte|grn-inference|3": {
   "family_no": false,
   "n": 6,
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|bis-snp|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bis-snp|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|bisa|motif-scanning|3": {
   "family_no": true,
@@ -11382,6 +12691,41 @@
   "unanimous_yes": false
  },
  "v2|bisa|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|biscuit|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|biscuit|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|biscuit|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bison|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bison|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -11486,6 +12830,104 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|brunensis|comparative|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|brunensis|motif-discovery|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bs-virus-finder|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|bs-virus-finder|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bsbolt|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bsbolt|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bsmap|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bsmap|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bstools|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bstools|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bsxplorer|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bsxplorer|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|bwasp|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|bwasp|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|cLoops|peak-calling|3": {
   "family_no": true,
   "n": 6,
@@ -11541,6 +12983,27 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|camelia|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|camelia|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|camelia|single-cell|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
  },
  "v2|camregbase|chip-resources|3": {
   "family_no": true,
@@ -11605,6 +13068,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|cancersubtyper|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|cancersubtyper|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|capC-MAP|peak-annotation|3": {
   "family_no": true,
   "n": 6,
@@ -11644,6 +13121,20 @@
   "family_no": true,
   "n": 6,
   "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|catalogue_-_blood_eqtms_in_children|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|catalogue_-_blood_eqtms_in_children|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
   "unanimous_no": false,
   "unanimous_yes": false
  },
@@ -11752,6 +13243,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|cellstaar|regulatory-variants|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|cellstaar|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
  "v2|cellwalkr|grn-inference|3": {
   "family_no": true,
   "n": 6,
@@ -11830,6 +13335,20 @@
   "unanimous_yes": false
  },
  "v2|cfsp|regulatory-elements|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|cftools|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|cftools|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -12270,6 +13789,27 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|chromswitch|histone-marks|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|chromswitch|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|chromswitch|peak-annotation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|cipher|grn-inference|3": {
   "family_no": false,
   "n": 6,
@@ -12396,6 +13936,27 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|cistromemeta|chip-resources|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|cistromemeta|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|cistromemeta|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|citrus|grn-inference|3": {
   "family_no": false,
   "n": 6,
@@ -12453,6 +14014,20 @@
   "unanimous_yes": true
  },
  "v2|cluster_buster|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|cmf|motif-discovery|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|cmf|motif-scanning|3": {
   "family_no": true,
   "n": 6,
   "n_no": 3,
@@ -12542,6 +14117,48 @@
   "n_no": 3,
   "unanimous_no": false,
   "unanimous_yes": false
+ },
+ "v2|cola|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|cola|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|colocdb|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|colocdb|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|colocdb|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|colocdb|regulatory-variants|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
  },
  "v2|combsafe|chip-resources|3": {
   "family_no": true,
@@ -12767,6 +14384,20 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|cpeltdm|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|cpeltdm|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|cplexa|regulatory-elements|3": {
   "family_no": true,
   "n": 6,
@@ -12914,6 +14545,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|cscan|chip-resources|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|cscan|histone-marks|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
  "v2|csdeconv|peak-calling|3": {
   "family_no": true,
   "n": 6,
@@ -12943,6 +14588,69 @@
   "unanimous_yes": false
  },
  "v2|cshmm-tf|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|csrep|histone-marks|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|csrep|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|csrep|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ctexplorer|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ctexplorer|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|cue|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|cue|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|cvlr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|cvlr|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -13067,6 +14775,34 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|decomppipeline|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|decomppipeline|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|decon2|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|decon2|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|deconpeaker|nucleosome-chromatin|3": {
   "family_no": true,
@@ -13453,12 +15189,61 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|diffmeanvar|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|diffmeanvar|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|discrover|motif-discovery|3": {
   "family_no": false,
   "n": 6,
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|diseasemeth|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|diseasemeth|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|diseasemeth|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|dismiss|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|dismiss|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|dloopcaller|grn-inference|3": {
   "family_no": true,
@@ -13481,12 +15266,166 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|dmrcaller|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|dmrcaller|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|dmrfinder|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|dmrfinder|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|dmrforpairs|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|dmrforpairs|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|dmrseq|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|dmrseq|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|dnabert-2|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|dnabert-2|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|dnamclassmeta|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|dnamclassmeta|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|dorothea|grn-inference|3": {
   "family_no": false,
   "n": 6,
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|drimust|motif-discovery|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|drimust|motif-scanning|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|dxm|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|dxm|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|eaqtldb|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|eaqtldb|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|eaqtldb|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|eaqtldb|regulatory-variants|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|easyewas|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|easyewas|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|eat-uptf|grn-inference|3": {
   "family_no": false,
@@ -13521,6 +15460,20 @@
   "n": 6,
   "n_no": 1,
   "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|edmr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|edmr|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
   "unanimous_yes": false
  },
  "v2|ehecregnet|comparative|3": {
@@ -13564,6 +15517,20 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|emimr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|emimr|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|encode_dcc|chip-resources|3": {
   "family_no": false,
@@ -13677,6 +15644,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|enmix|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|enmix|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|entraf|motif-databases|3": {
   "family_no": false,
   "n": 6,
@@ -13747,6 +15728,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|epialleleR|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|epialleleR|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|epiannotator|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
@@ -13788,6 +15783,41 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|epiclass|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|epiclass|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|epiclomal|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|epiclomal|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|epiclomal|single-cell|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
  },
  "v2|epicoloc|chip-resources|3": {
   "family_no": false,
@@ -13845,6 +15875,55 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|epigbs2|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|epigbs2|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|epigencentral|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|epigencentral|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|epigencentral|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|epigenetic-pacemaker|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|epigenetic-pacemaker|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|epigraph|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
@@ -13857,6 +15936,34 @@
   "n": 6,
   "n_no": 3,
   "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|epihet|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|epihet|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|epimutacions|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|epimutacions|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
   "unanimous_yes": false
  },
  "v2|epiregio|chip-resources|3": {
@@ -13922,6 +16029,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|epitoc2|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|epitoc2|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|ermer|grn-inference|3": {
   "family_no": true,
   "n": 6,
@@ -13944,6 +16065,20 @@
   "unanimous_yes": false
  },
  "v2|ermer|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|erne|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|erne|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -13992,6 +16127,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|estimage|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|estimage|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|etph|chip-resources|3": {
   "family_no": false,
   "n": 6,
@@ -14028,6 +16177,27 @@
   "unanimous_yes": false
  },
  "v2|eucamod|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|ewas_catalog|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|ewas_catalog|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ewas_catalog|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -14195,6 +16365,34 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|fem|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|fem|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|ffw|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ffw|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|figeno|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
@@ -14307,6 +16505,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|fog|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|fog|peak-annotation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|footer|comparative|3": {
   "family_no": false,
   "n": 6,
@@ -14348,6 +16560,20 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|funcepimod|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|funcepimod|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|funchip|peak-annotation|3": {
   "family_no": true,
@@ -14391,6 +16617,104 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|gamp|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|gamp|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|garfield|regulatory-variants|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|gate|histone-marks|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|gate|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|gate|regulatory-elements|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|gbat|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|gbat|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|gbat|regulatory-variants|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|gbdmr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|gbdmr|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|gcic|motif-scanning|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|gcic|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|gcic|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|geees|grn-inference|3": {
   "family_no": false,
   "n": 6,
@@ -14406,6 +16730,34 @@
   "unanimous_yes": true
  },
  "v2|geees|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|gemdecan|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|gemdecan|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|geneattribution|molecular-qtl|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|geneattribution|regulatory-variants|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -14559,6 +16911,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|ggtools|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ggtools|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
  "v2|gibbs_motif_sampler|motif-discovery|3": {
   "family_no": false,
   "n": 6,
@@ -14593,6 +16959,20 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|gmqn|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|gmqn|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|gothic|nucleosome-chromatin|3": {
   "family_no": true,
@@ -14656,6 +17036,20 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|gramene|comparative|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|gramene|molecular-qtl|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|graphsim|grn-inference|3": {
   "family_no": true,
@@ -15007,6 +17401,97 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|hhmd|chip-resources|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hhmd|histone-marks|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hhmd|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hi-compass|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hi-compass|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hi-compass|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|hi-compass|single-cell|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|hiannotator|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|hiannotator|peak-annotation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hibrowser|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hibrowser|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|hicdoc|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hicdoc|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|hichipdb|chip-resources|3": {
   "family_no": false,
   "n": 6,
@@ -15042,6 +17527,34 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|hicimpute|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hicimpute|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|hihmm|histone-marks|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hihmm|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
  "v2|hippie|grn-inference|3": {
   "family_no": true,
   "n": 6,
@@ -15064,6 +17577,69 @@
   "unanimous_yes": true
  },
  "v2|hippie|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|histone_tails|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|histone_tails|histone-marks|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|histone_tails|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|hiview|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hiview|regulatory-variants|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|hmst-seq-analyzer|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hmst-seq-analyzer|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|hpg-dhunter|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|hpg-dhunter|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -15161,6 +17737,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|icancer-pred|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|icancer-pred|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|icis_i-cardio|chip-resources|3": {
   "family_no": false,
   "n": 6,
@@ -15196,12 +17786,96 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|iddmr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|iddmr|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|idna-abt|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|idna-abt|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|idna-methyl|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|idna-methyl|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|idna-openprompt|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|idna-openprompt|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|idrem|grn-inference|3": {
   "family_no": false,
   "n": 6,
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|ienhancer-xg|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|ienhancer-xg|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|iepimutacions|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|iepimutacions|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|iform|motif-discovery|3": {
   "family_no": true,
@@ -15238,6 +17912,55 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|image_r|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|image_r|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|image_r|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|imemod-s|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|imemod-s|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|imix|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|imix|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|imodulondb|chip-resources|3": {
   "family_no": true,
   "n": 6,
@@ -15252,6 +17975,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|improve-rrbs|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|improve-rrbs|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|infima|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
@@ -15263,6 +18000,55 @@
   "family_no": false,
   "n": 6,
   "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|infiniumpurify|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|infiniumpurify|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|inmotifin|motif-discovery|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|inmotifin|motif-scanning|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|inmotifin|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|inmotifin|regulatory-elements|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|inmotifin|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
   "unanimous_no": false,
   "unanimous_yes": false
  },
@@ -15279,6 +18065,55 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|intertads|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|intertads|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|intertads|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|inucs|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|inucs|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ipdmr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ipdmr|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|ipro-gan|regulatory-elements|3": {
   "family_no": false,
@@ -15350,6 +18185,34 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|ison|chromatin-3d|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|ison|grn-inference|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ison|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ison|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
  "v2|itar|peak-annotation|3": {
   "family_no": false,
   "n": 6,
@@ -15371,6 +18234,20 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|iusmmt|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|iusmmt|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|jaspar_ws|motif-databases|3": {
   "family_no": false,
   "n": 6,
@@ -15382,6 +18259,20 @@
   "family_no": false,
   "n": 6,
   "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|jaxqtl|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|jaxqtl|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
   "unanimous_no": false,
   "unanimous_yes": false
  },
@@ -15406,12 +18297,54 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|juicebox|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|juicebox|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|juicer|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|juicer|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|kapac|motif-discovery|3": {
   "family_no": false,
   "n": 6,
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|lambda3|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|lambda3|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|lasagna-search|motif-scanning|3": {
   "family_no": false,
@@ -15442,6 +18375,69 @@
   "unanimous_yes": false
  },
  "v2|lbfextract|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|ledpred|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ledpred|tfbs-prediction|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|lepae|grn-inference|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|lepae|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|lepae|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|lepae|regulatory-variants|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|lepae|tfbs-prediction|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|limenex|grn-inference|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|limenex|tfbs-prediction|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -15490,6 +18486,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|locusfocus|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|locusfocus|regulatory-variants|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|lolaweb|peak-annotation|3": {
   "family_no": true,
   "n": 6,
@@ -15504,12 +18514,82 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|loop_catalog|chip-resources|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|loop_catalog|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
  "v2|lpnet|grn-inference|3": {
   "family_no": false,
   "n": 6,
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|luxhmm|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|luxhmm|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|luxrep|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|luxrep|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|luxus|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|luxus|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|m3d|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|m3d|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|macpet|peak-annotation|3": {
   "family_no": true,
@@ -15524,6 +18604,27 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|madap|peak-annotation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|mada|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|mada|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|maggie|motif-discovery|3": {
   "family_no": false,
@@ -15588,6 +18689,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|mango|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|mango|peak-annotation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|manorm_2|peak-annotation|3": {
   "family_no": true,
   "n": 6,
@@ -15643,6 +18758,20 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|massarray|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|massarray|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|matcha|nucleosome-chromatin|3": {
   "family_no": true,
@@ -15708,6 +18837,48 @@
   "unanimous_yes": true
  },
  "v2|mdag|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|meal|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|meal|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|medips|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|medips|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|meheg|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|meheg|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -15805,12 +18976,166 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|metameth|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|metameth|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|meta|motif-comparison|3": {
   "family_no": false,
   "n": 6,
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|methbank|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methbank|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methbank|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methcancer-gen|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methcancer-gen|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methcoresprofiler|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methcoresprofiler|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methdb|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methdb|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methdb|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|metheor|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|metheor|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methgo|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methgo|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methhc|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methhc|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methimpute|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methimpute|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methinheritsim|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methinheritsim|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|methodical|nucleosome-chromatin|3": {
   "family_no": true,
@@ -15827,6 +19152,335 @@
   "unanimous_yes": false
  },
  "v2|methodical|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methpanel|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methpanel|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methpat|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methpat|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methpipe|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methpipe|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methplotlib|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methplotlib|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methrix|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methrix|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methtargetedngs|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methtargetedngs|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methvisual|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methvisual|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methyanalysis|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methyanalysis|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylCC|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylCC|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylGSA|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylGSA|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylaction|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylaction|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylaid|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylaid|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylc-analyzer|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylc-analyzer|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylcurate|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylcurate|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylextract|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylextract|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylflow|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylflow|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylgrapher|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylgrapher|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylinheritance|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylinheritance|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylkit|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylkit|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylmix|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylmix|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylmnm|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylmnm|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylmodes|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylmodes|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylmodes|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylr|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -15854,6 +19508,69 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|methylsig|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylsig|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylstar|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylstar|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|methylstar|single-cell|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|methylumi|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|methylumi|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|metilene3|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|metilene3|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|met|motif-discovery|3": {
   "family_no": true,
   "n": 6,
@@ -15874,6 +19591,55 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|mhapbrowser|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|mhapbrowser|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|mhapbrowser|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|mhaptools|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|mhaptools|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|micmic|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|micmic|regulatory-variants|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
  },
  "v2|microfootprinter|footprinting|3": {
   "family_no": false,
@@ -15986,6 +19752,48 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|missmethyl|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|missmethyl|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|mlfdr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|mlfdr|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|mliftover|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|mliftover|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|mmeta|motif-comparison|3": {
   "family_no": false,
@@ -16176,6 +19984,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|motifsampler|motif-discovery|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|motifsampler|motif-scanning|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|motto|motif-comparison|3": {
   "family_no": true,
   "n": 6,
@@ -16184,6 +20006,20 @@
   "unanimous_yes": false
  },
  "v2|motto|motif-discovery|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|mpfe|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|mpfe|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -16223,6 +20059,48 @@
   "n": 6,
   "n_no": 4,
   "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|ms-dart-seq|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ms-dart-seq|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|mspipe|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|mspipe|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|msuite|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|msuite|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
   "unanimous_yes": false
  },
  "v2|mugvre|comparative|3": {
@@ -16281,6 +20159,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|musa|motif-discovery|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|musa|motif-scanning|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|mutalisk|regulatory-elements|3": {
   "family_no": true,
   "n": 6,
@@ -16322,6 +20214,20 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|nanomethviz|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|nanomethviz|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|narrowpeaks|peak-annotation|3": {
   "family_no": true,
@@ -16428,6 +20334,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|newcpgreport|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|newcpgreport|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|nf-core-atacseq|footprinting|3": {
   "family_no": true,
   "n": 6,
@@ -16491,6 +20411,27 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|nsrrr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|nsrrr|grn-inference|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|nsrrr|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|ntw|grn-inference|3": {
   "family_no": false,
   "n": 6,
@@ -16540,6 +20481,27 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|nucler|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|nucler|peak-annotation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|nucler|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|odin|peak-annotation|3": {
   "family_no": true,
   "n": 6,
@@ -16562,6 +20524,27 @@
   "unanimous_yes": false
  },
  "v2|onesc|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|open_targets_genetics|chromatin-3d|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|open_targets_genetics|molecular-qtl|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|open_targets_genetics|regulatory-variants|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -16617,12 +20600,61 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|pWGBSSimla|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|pWGBSSimla|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|pWGBSSimla|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|panda|grn-inference|3": {
   "family_no": false,
   "n": 6,
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|pandm|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|pandm|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|pathmethy|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|pathmethy|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|pcagopromoter|motif-scanning|3": {
   "family_no": true,
@@ -16643,6 +20675,20 @@
   "n": 6,
   "n_no": 2,
   "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|pdmethdb|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|pdmethdb|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
   "unanimous_yes": false
  },
  "v2|peakachu|peak-calling|3": {
@@ -16670,6 +20716,20 @@
   "family_no": true,
   "n": 6,
   "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|pentad|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|pentad|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
   "unanimous_no": false,
   "unanimous_yes": false
  },
@@ -16702,6 +20762,20 @@
   "unanimous_yes": false
  },
  "v2|phantompeakqualtools|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|phelige|molecular-qtl|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|phelige|regulatory-variants|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -16841,6 +20915,27 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|pipmaker|comparative|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|pipmaker|regulatory-elements|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|pipmaker|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|plantpan|motif-databases|3": {
   "family_no": true,
   "n": 6,
@@ -16946,6 +21041,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|podcall|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|podcall|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|polygraph|motif-scanning|3": {
   "family_no": true,
   "n": 6,
@@ -16973,6 +21082,34 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|poweredbiseq|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|poweredbiseq|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|powereqtl|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|powereqtl|single-cell|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
  },
  "v2|poxo|motif-discovery|3": {
   "family_no": false,
@@ -17093,6 +21230,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|pretimeth|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|pretimeth|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|primirtss|peak-calling|3": {
   "family_no": true,
   "n": 6,
@@ -17106,6 +21257,20 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|prmeth|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|prmeth|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|pro-coffee|regulatory-elements|3": {
   "family_no": false,
@@ -17156,6 +21321,20 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|progem|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|progem|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|progeny|grn-inference|3": {
   "family_no": true,
   "n": 6,
@@ -17168,6 +21347,20 @@
   "n": 6,
   "n_no": 3,
   "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|pub2tools2020__methylnet|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|pub2tools2020__methylnet|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
   "unanimous_yes": false
  },
  "v2|pwmscan|motif-scanning|3": {
@@ -17184,6 +21377,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|pycometh|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|pycometh|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|pyicoteo|peak-annotation|3": {
   "family_no": true,
   "n": 6,
@@ -17198,7 +21405,84 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|pylluminator|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|pylluminator|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|pylocuszoom|molecular-qtl|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|pylocuszoom|regulatory-variants|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|pymethylprocess|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|pymethylprocess|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|q-nexus|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|qpgraph|grn-inference|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|qpgraph|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|quasr|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|quasr|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|quasr|peak-calling|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -17247,6 +21531,34 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|ramr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|ramr|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|rbowtie2|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|rbowtie2|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|rcade-recognition|chip-resources|3": {
   "family_no": true,
   "n": 6,
@@ -17262,6 +21574,20 @@
   "unanimous_yes": false
  },
  "v2|rcade-recognition|tfbs-prediction|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|rcas|motif-discovery|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|rcas|peak-annotation|3": {
   "family_no": false,
   "n": 6,
   "n_no": 0,
@@ -17443,6 +21769,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|remp|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|remp|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|remus-disease|peak-calling|3": {
   "family_no": true,
   "n": 6,
@@ -17569,6 +21909,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|rlm|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|rlm|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|rsat-retrieve-ensembl-seq|regulatory-elements|3": {
   "family_no": true,
   "n": 6,
@@ -17660,6 +22014,27 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|rsubread|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|rsubread|peak-annotation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|rsubread|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|rvista|comparative|3": {
   "family_no": false,
   "n": 6,
@@ -17680,6 +22055,20 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|saap-bs|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|saap-bs|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|sadmama|motif-scanning|3": {
   "family_no": false,
@@ -17912,6 +22301,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|scbean|chromatin-3d|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scbean|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|scblood|chip-resources|3": {
   "family_no": false,
   "n": 6,
@@ -17927,6 +22330,55 @@
   "unanimous_yes": true
  },
  "v2|scblood|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scbond|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|scbond|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scbond|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|scdart|chromatin-3d|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scdart|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|scdeconv|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|scdeconv|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -17989,6 +22441,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|sceqtl|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|sceqtl|single-cell|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|scgrnom|grn-inference|3": {
   "family_no": false,
   "n": 6,
@@ -18017,6 +22483,76 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|schiccompare|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|schiccompare|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|schiccompare|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|schicdiff|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|schicdiff|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|schicptr|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|schicptr|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 4,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|schicptr|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|schictools|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|schictools|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|sciddo|nucleosome-chromatin|3": {
   "family_no": false,
   "n": 6,
@@ -18030,6 +22566,76 @@
   "n_no": 3,
   "unanimous_no": false,
   "unanimous_yes": false
+ },
+ "v2|scmethcraft|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|scmethcraft|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scmethcraft|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|scmet|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|scmet|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scmet|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|scmultipredict|chromatin-3d|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scmultipredict|grn-inference|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|scmultipredict|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scmultipredict|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
  },
  "v2|scoit|grn-inference|3": {
   "family_no": true,
@@ -18094,6 +22700,97 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|scriptmanager|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scriptmanager|histone-marks|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|scriptmanager|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|scriptmanager|peak-annotation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scriptmanager|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scriptmanager|single-cell|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scsaga|chromatin-3d|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|scsaga|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|sctam-seq|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|sctam-seq|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|sctam-seq|single-cell|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|sczewas|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|sczewas|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|sdda|motif-discovery|3": {
   "family_no": false,
   "n": 6,
@@ -18142,6 +22839,20 @@
   "n_no": 6,
   "unanimous_no": true,
   "unanimous_yes": false
+ },
+ "v2|seagall|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|seagall|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
  },
  "v2|seatac|nucleosome-chromatin|3": {
   "family_no": false,
@@ -18241,6 +22952,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|seqenhdl|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|seqenhdl|single-cell|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|seqpattern|motif-scanning|3": {
   "family_no": false,
   "n": 6,
@@ -18319,6 +23044,55 @@
   "unanimous_yes": false
  },
  "v2|sexannodb|regulatory-variants|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|sherman|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|sherman|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|shinyepico|chip-resources|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|shinyepico|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|shinyepico|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|shinymethyl|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|shinymethyl|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -18451,6 +23225,20 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|snakealtpromoter|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|snakealtpromoter|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|snapatac|footprinting|3": {
   "family_no": true,
   "n": 6,
@@ -18514,6 +23302,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|snipa|molecular-qtl|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|snipa|regulatory-variants|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|snowprint|footprinting|3": {
   "family_no": false,
   "n": 6,
@@ -18549,6 +23351,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|socs|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|socs|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|sparkinferno|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
@@ -18564,6 +23380,20 @@
   "unanimous_yes": true
  },
  "v2|sparkinferno|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|spiky|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|spiky|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -18619,6 +23449,34 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|sted|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|sted|peak-calling|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|sted|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|sted|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
  "v2|stemnesscore|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
@@ -18667,6 +23525,20 @@
   "n_no": 3,
   "unanimous_no": false,
   "unanimous_yes": false
+ },
+ "v2|strawberryocrs|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|strawberryocrs|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
  },
  "v2|suldex|motif-discovery|3": {
   "family_no": true,
@@ -18718,6 +23590,20 @@
   "unanimous_yes": true
  },
  "v2|svmil2|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|swdmr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|swdmr|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,
@@ -18808,6 +23694,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|tadcompare|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|tadcompare|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 3,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
  "v2|tadeus2|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
@@ -18842,6 +23742,20 @@
   "n_no": 6,
   "unanimous_no": true,
   "unanimous_yes": false
+ },
+ "v2|tapioca|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|tapioca|nucleosome-chromatin|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
  },
  "v2|target_explorer|motif-discovery|3": {
   "family_no": true,
@@ -19123,6 +24037,48 @@
   "unanimous_no": false,
   "unanimous_yes": true
  },
+ "v2|tfbsfootprinter|comparative|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|tfbsfootprinter|footprinting|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|tfbsfootprinter|molecular-qtl|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|tfbsfootprinter|motif-scanning|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|tfbsfootprinter|regulatory-elements|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|tfbsfootprinter|tfbs-prediction|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
  "v2|tfbs|motif-scanning|3": {
   "family_no": false,
   "n": 6,
@@ -19298,6 +24254,27 @@
   "unanimous_no": false,
   "unanimous_yes": false
  },
+ "v2|thincr|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|thincr|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|thincr|regulatory-elements|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|threadna|motif-scanning|3": {
   "family_no": true,
   "n": 6,
@@ -19316,6 +24293,20 @@
   "family_no": false,
   "n": 6,
   "n_no": 1,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|thunder|chromatin-3d|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|thunder|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 5,
   "unanimous_no": false,
   "unanimous_yes": false
  },
@@ -19338,6 +24329,27 @@
   "n": 6,
   "n_no": 5,
   "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|torch_ecpg|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 2,
+  "unanimous_no": false,
+  "unanimous_yes": false
+ },
+ "v2|torch_ecpg|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|torch_ecpg|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
   "unanimous_yes": false
  },
  "v2|trafac|comparative|3": {
@@ -19571,6 +24583,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|univi|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|univi|single-cell|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
  "v2|unpairreg|regulatory-elements|3": {
   "family_no": true,
   "n": 6,
@@ -19641,6 +24667,27 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|vepad|dna-methylation|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|vepad|histone-marks|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|vepad|regulatory-variants|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|visionet|grn-inference|3": {
   "family_no": true,
   "n": 6,
@@ -19676,6 +24723,20 @@
   "unanimous_no": true,
   "unanimous_yes": false
  },
+ "v2|watermelon|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|watermelon|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
  "v2|waveseqr|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
@@ -19703,6 +24764,48 @@
   "n_no": 0,
   "unanimous_no": false,
   "unanimous_yes": true
+ },
+ "v2|wenda|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|wenda|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|wg-blimp|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|wg-blimp|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|wgbssuite|dna-methylation|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|wgbssuite|nucleosome-chromatin|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
  },
  "v2|wintf|grn-inference|3": {
   "family_no": false,
@@ -19754,6 +24857,20 @@
   "unanimous_yes": true
  },
  "v2|x2k_web|tfbs-prediction|3": {
+  "family_no": true,
+  "n": 6,
+  "n_no": 6,
+  "unanimous_no": true,
+  "unanimous_yes": false
+ },
+ "v2|xQTLImp|molecular-qtl|3": {
+  "family_no": false,
+  "n": 6,
+  "n_no": 0,
+  "unanimous_no": false,
+  "unanimous_yes": true
+ },
+ "v2|xQTLImp|nucleosome-chromatin|3": {
   "family_no": true,
   "n": 6,
   "n_no": 6,

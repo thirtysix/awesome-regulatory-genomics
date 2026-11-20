@@ -1101,7 +1101,6 @@
    "name": "Rsubread",
    "description": "Alignment, quantification and analysis of RNA sequencing data (including both bulk RNA-seq and scRNA-seq) and DNA sequenicng data (including ATAC-seq, ChIP-seq, WGS, WES etc)",
    "categories": [
-    "peak-calling",
     "peak-annotation",
     "nucleosome-chromatin"
    ],
@@ -1155,7 +1154,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "peak-calling",
+   "primary_category": "peak-annotation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -4160,6 +4159,7 @@
    "description": "Cicero computes putative cis-regulatory maps from single-cell chromatin accessibility data",
    "categories": [
     "grn-inference",
+    "nucleosome-chromatin",
     "single-cell"
    ],
    "tier": "core",
@@ -5582,7 +5582,6 @@
    "name": "Open Targets Genetics",
    "description": "Open Targets Genetics is a robust tool highlighting variant-centric statistical evidence to allow both prioritisation of candidate causal variants at trait-associated loci and identification of potential drug targets",
    "categories": [
-    "regulatory-variants",
     "molecular-qtl"
    ],
    "tier": "core",
@@ -5632,7 +5631,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "regulatory-variants",
+   "primary_category": "molecular-qtl",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -11405,7 +11404,7 @@
    "description": "This package provides a framework for the quantification and analysis of Short Reads",
    "categories": [
     "peak-calling",
-    "chip-resources"
+    "dna-methylation"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/QuasR",
@@ -16627,7 +16626,6 @@
    "name": "deepC",
    "description": "Predicts Hi-C chromatin interactions from megabase-scale DNA sequences using a neural network framework with transfer learning",
    "categories": [
-    "regulatory-elements",
     "nucleosome-chromatin"
    ],
    "tier": "core",
@@ -16682,7 +16680,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "regulatory-elements",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "DeepC: predicting 3D genome folding using megabase-scale transfer learning",
@@ -21003,7 +21001,6 @@
    "name": "Gramene database",
    "description": "This database is a resource for major model and crop plants including Arabidopsis, Brachypodium, maize, sorghum, poplar and grape in addition to several species of rice",
    "categories": [
-    "molecular-qtl",
     "comparative"
    ],
    "tier": "core",
@@ -21055,7 +21052,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "molecular-qtl",
+   "primary_category": "comparative",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -21073,8 +21070,7 @@
    "name": "Peakachu",
    "description": "Predicts chromatin loops from genome-wide contact maps using a Random Forest classifier",
    "categories": [
-    "regulatory-elements",
-    "peak-calling"
+    "regulatory-elements"
    ],
    "tier": "core",
    "homepage": "https://github.com/tariks/peakachu",
@@ -29013,9 +29009,7 @@
    "name": "monaLisa",
    "description": "Useful functions to work with sequence motifs in the analysis of genomics data",
    "categories": [
-    "motif-discovery",
-    "motif-scanning",
-    "motif-comparison"
+    "motif-scanning"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/monaLisa",
@@ -29061,7 +29055,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "motif-discovery",
+   "primary_category": "motif-scanning",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "monaLisa: an R/Bioconductor package for identifying regulatory motifs",
@@ -32464,8 +32458,6 @@
    "name": "GOTHiC",
    "description": "Detects significant distal genomic interactions from Hi-C data using a cumulative binomial test",
    "categories": [
-    "tfbs-prediction",
-    "regulatory-elements",
     "nucleosome-chromatin"
    ],
    "tier": "core",
@@ -32521,7 +32513,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "GOTHiC, a probabilistic model to resolve complex biases and to identify real interactions in Hi-C data",
@@ -33844,8 +33836,6 @@
    "name": "SnapHiC",
    "description": "Identifies chromatin loops from single-cell Hi-C data using a computational pipeline",
    "categories": [
-    "peak-calling",
-    "nucleosome-chromatin",
     "single-cell"
    ],
    "tier": "core",
@@ -33901,7 +33891,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "peak-calling",
+   "primary_category": "single-cell",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "SnapHiC: a computational pipeline to identify chromatin loops from single-cell Hi-C data",
@@ -35151,6 +35141,7 @@
    "description": "Database which focuses on the storage and integration of histone modification datasets that were obtained from laboratory experiments",
    "categories": [
     "chip-resources",
+    "nucleosome-chromatin",
     "histone-marks"
    ],
    "tier": "core",
@@ -37469,8 +37460,7 @@
    "name": "GATE",
    "description": "Probabilistic model to annotate the genome",
    "categories": [
-    "regulatory-elements",
-    "histone-marks"
+    "nucleosome-chromatin"
    ],
    "tier": "core",
    "homepage": "http://systemsbio.ucsd.edu/GATE/",
@@ -37522,7 +37512,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "regulatory-elements",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -48315,6 +48305,7 @@
    "name": "hiHMM",
    "description": "New Bayesian non-parametric method to jointly infer chromatin state maps in multiple genomes (different cell types, developmental stages, even multiple species) using genome-wide histone modification data.",
    "categories": [
+    "nucleosome-chromatin",
     "histone-marks"
    ],
    "tier": "core",
@@ -48366,7 +48357,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "histone-marks",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -49238,6 +49229,7 @@
    "name": "Selfish",
    "description": "discovery of differential chromatin interactions via a self-similarity measure | SELFISH (Discovery of Differential Chromatin Interactions via a Self-Similarity Measure) is a tool for finding differential chromatin interactions between two Hi-C contact maps",
    "categories": [
+    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -49286,7 +49278,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "chromatin-3d",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -66903,7 +66895,8 @@
    "name": "Cscan",
    "description": "Web resource that includes a large collection of genome-wide ChIP-Seq experiments performed on TFs, histone modifications, RNA polymerases and others",
    "categories": [
-    "chip-resources"
+    "chip-resources",
+    "histone-marks"
    ],
    "tier": "core",
    "homepage": "http://www.beaconlab.it/cscan",
@@ -73116,8 +73109,6 @@
    "name": "ChiCMaxima",
    "description": "Detects chromatin looping interactions from Capture Hi-C data using local maxima with biological replicate integration",
    "categories": [
-    "tfbs-prediction",
-    "peak-calling",
     "nucleosome-chromatin"
    ],
    "tier": "core",
@@ -73169,7 +73160,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "ChiCMaxima: a robust and simple pipeline for detection and visualization of chromatin looping in Capture Hi-C",
@@ -75271,7 +75262,6 @@
    "name": "PIRCh-seq",
    "description": "Classifies non-coding RNAs associated with distinct histone modifications from PIRCh-seq data",
    "categories": [
-    "peak-calling",
     "nucleosome-chromatin"
    ],
    "tier": "core",
@@ -75326,7 +75316,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "peak-calling",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "PIRCh-seq: functional classification of non-coding RNAs associated with distinct histone modifications",
@@ -84578,7 +84568,8 @@
    "name": "VEPAD",
    "description": "Predicting the effect of variants associated with Alzheimer's disease using machine learning",
    "categories": [
-    "regulatory-variants"
+    "histone-marks",
+    "dna-methylation"
    ],
    "tier": "core",
    "homepage": "http://web.iitm.ac.in/bioinfo2/vepad/",
@@ -84626,7 +84617,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "regulatory-variants",
+   "primary_category": "histone-marks",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -91746,7 +91737,6 @@
    "name": "PheLiGe",
    "description": "PheLiGe is an interactive database of billions of human genotype-phenotype associations",
    "categories": [
-    "regulatory-variants",
     "molecular-qtl"
    ],
    "tier": "core",
@@ -91796,7 +91786,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "regulatory-variants",
+   "primary_category": "molecular-qtl",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -93358,7 +93348,6 @@
    "name": "decorate",
    "description": "Tests for differential correlation of epigenetic features between groups and finds differentially correlated clusters",
    "categories": [
-    "peak-calling",
     "nucleosome-chromatin"
    ],
    "tier": "core",
@@ -93411,7 +93400,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "peak-calling",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "decorate: differential epigenetic correlation test",
@@ -94385,8 +94374,7 @@
    "name": "plot2DO",
    "description": "Creates 2D occupancy plots from MNase-seq, ChIP-seq, ATAC-seq, and chemical cleavage mapping data to evaluate nucleosome organization and fragment size distribution",
    "categories": [
-    "footprinting",
-    "peak-annotation"
+    "footprinting"
    ],
    "tier": "core",
    "homepage": "https://github.com/rchereji/plot2DO",
@@ -99752,7 +99740,6 @@
    "name": "NsRRR",
    "description": "Multivariate regression model capable of using prior biological knowledge expressed as gene interaction networks to guide the search for associations between gene expression and DNA methylation signatures.",
    "categories": [
-    "grn-inference",
     "dna-methylation"
    ],
    "tier": "core",
@@ -99803,7 +99790,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "grn-inference",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -100856,7 +100843,6 @@
    "name": "THInCR",
    "description": "A Suite of Tools for Investigating HPV-Dependent Human Carcinogenesis.",
    "categories": [
-    "regulatory-elements",
     "dna-methylation"
    ],
    "tier": "core",
@@ -100909,7 +100895,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "regulatory-elements",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -106711,8 +106697,7 @@
    "name": "DeepLUCIA",
    "description": "Predicts tissue-specific chromatin loops from genomic and epigenomic profiles without CTCF signal using deep learning",
    "categories": [
-    "regulatory-elements",
-    "grn-inference"
+    "regulatory-elements"
    ],
    "tier": "core",
    "homepage": "https://github.com/bcbl-kaist/DeepLUCIA",
@@ -109035,7 +109020,6 @@
    "name": "ATACAmp",
    "description": "Tool for detecting ecDNA/HSRs from bulk and single-cell ATAC-seq data.",
    "categories": [
-    "peak-calling",
     "single-cell"
    ],
    "tier": "core",
@@ -109089,7 +109073,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "peak-calling",
+   "primary_category": "single-cell",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -109456,7 +109440,7 @@
    "name": "chromswitch",
    "description": "Flexible method to detect chromatin state switches between samples in two biological conditions in a specific genomic region of interest given peaks or chromatin state calls from ChIP-seq data.",
    "categories": [
-    "peak-annotation",
+    "nucleosome-chromatin",
     "histone-marks"
    ],
    "tier": "core",
@@ -109509,7 +109493,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "peak-annotation",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -111411,7 +111395,6 @@
    "name": "RELICS",
    "description": "Discovers functional sequences from tiling CRISPR screens using a Bayesian hierarchical model",
    "categories": [
-    "tfbs-prediction",
     "regulatory-elements"
    ],
    "tier": "core",
@@ -111464,7 +111447,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "Discovering functional sequences with RELICS, an analysis method for CRISPR screens",
@@ -114396,6 +114379,7 @@
    "name": "Loop Catalog",
    "description": "The Loop Catalog is a database of curated HiChIP data from published work, featuring over 1000 human and mouse samples and embedded analysis modules",
    "categories": [
+    "chip-resources",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -114444,7 +114428,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "chromatin-3d",
+   "primary_category": "chip-resources",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -115435,7 +115419,7 @@
    "description": "Reconciles genomic positions and ranges from replicated experiments into adjustable consensus regions",
    "categories": [
     "peak-calling",
-    "peak-annotation"
+    "nucleosome-chromatin"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/RJMCMCNucleosomes",
@@ -116246,6 +116230,8 @@
    "name": "Structural Genomics of Histone Tail Recognition",
    "description": "The structural genomics of histone tail recognition web server is an open access resource that presents within mini articles all publicly available experimental structures of histone tails in complex with human proteins",
    "categories": [
+    "chip-resources",
+    "nucleosome-chromatin",
     "histone-marks"
    ],
    "tier": "core",
@@ -116297,7 +116283,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "histone-marks",
+   "primary_category": "chip-resources",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -120256,8 +120242,6 @@
    "name": "3DGene",
    "description": "Database and visualization tool for predicted 3D conformations of active genes in GM12878 cells using the e-HiP-HoP framework",
    "categories": [
-    "tfbs-prediction",
-    "peak-calling",
     "nucleosome-chromatin"
    ],
    "tier": "core",
@@ -120310,7 +120294,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "Genome-wide chromosome architecture prediction reveals biophysical principles underlying gene structure",
@@ -125033,7 +125017,8 @@
    "name": "epiregulon",
    "description": "Gene regulatory networks model the underlying gene regulation hierarchies that drive gene expression and observed phenotypes",
    "categories": [
-    "grn-inference"
+    "grn-inference",
+    "single-cell"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/epiregulon",
@@ -126074,6 +126059,7 @@
    "name": "Lambda3",
    "description": "Lambda3 is a local alignment application enabling homology searches for protein, nucleotide, and bisulfite-converted sequences",
    "categories": [
+    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -126124,7 +126110,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "dna-methylation",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -135156,7 +135142,6 @@
    "name": "LBFextract",
    "description": "Extracts features from circulating cell-free DNA data to infer transcription factor activity for biomarker discovery",
    "categories": [
-    "tfbs-prediction",
     "nucleosome-chromatin"
    ],
    "tier": "core",
@@ -135210,7 +135195,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "LBFextract: Unveiling transcription factor dynamics from liquid biopsy data",
@@ -140048,9 +140033,7 @@
    "id": "madap",
    "name": "MADAP",
    "description": "MADAP is a clustering tool for the interpretation annotation data mapped onto complete or partial genome sequences",
-   "categories": [
-    "peak-annotation"
-   ],
+   "categories": [],
    "tier": "core",
    "homepage": "https://epd.expasy.org/madap/",
    "repo_url": "https://github.com/fuzhanrahmanian/MADAP",
@@ -140102,7 +140085,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "peak-annotation",
+   "primary_category": "uncategorised",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -148142,8 +148125,7 @@
    "name": "SexAnnoDB",
    "description": "Provides curated sex-specific regulatory networks and therapeutic targets from multi-omics analyses of human cancers",
    "categories": [
-    "grn-inference",
-    "regulatory-variants"
+    "grn-inference"
    ],
    "tier": "core",
    "homepage": "https://ccsm.uth.edu/SexAnnoDB/",
@@ -149414,7 +149396,8 @@
    "name": "BIRD",
    "description": "Bayesian Estimation of Genetic Regulatory Effects in High-throughput Reporter Assays | Bayesian Inference of Regulatory Differences | Photo by Bill Majoros",
    "categories": [
-    "reporter-assays"
+    "reporter-assays",
+    "regulatory-variants"
    ],
    "tier": "core",
    "homepage": "http://www.geneprediction.org/bird",
@@ -153540,6 +153523,7 @@
    "name": "scBOND: Bidirectional Multiomic Translation",
    "description": "Bidirectionally translates between single-cell RNA-seq and DNA methylation profiles using a mixture-of-experts block to capture context-dependent regulatory patterns",
    "categories": [
+    "dna-methylation",
     "single-cell"
    ],
    "tier": "core",
@@ -153590,7 +153574,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "single-cell",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -157705,6 +157689,7 @@
    "name": "Hi-Compass",
    "description": "Predicts cell-type-specific 3D genome organization and chromatin interactions from ATAC-seq data using a depth-aware deep learning framework",
    "categories": [
+    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -157756,7 +157741,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "chromatin-3d",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -164540,7 +164525,9 @@
    "name": "ISON (Integrated Spatial Omics Network)",
    "description": "Predicts spatial chromatin accessibility and reconstructs gene regulatory networks by integrating spatial transcriptomics with single-cell multiome data",
    "categories": [
-    "grn-inference"
+    "grn-inference",
+    "nucleosome-chromatin",
+    "single-cell"
    ],
    "tier": "core",
    "homepage": "https://github.com/Durenlab/ISON",
@@ -166993,8 +166980,8 @@
    "name": "TENET",
    "description": "TENET identifies key transcription factors (TFs) and regulatory elements (REs) linked to a specific cell type by finding significantly correlated differences in gene expression and RE DNA methylation between case and control input datasets, and identifying the top genes by number of significant RE DNA methylation site links",
    "categories": [
+    "regulatory-elements",
     "grn-inference",
-    "regulatory-variants",
     "dna-methylation"
    ],
    "tier": "core",
@@ -167041,7 +167028,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "grn-inference",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -175654,8 +175641,9 @@
    "name": "Akita Semifreddo",
    "description": "Designs DNA sequences that fold into specific three-dimensional chromatin patterns using a genome folding model and sequence optimizer",
    "categories": [
+    "motif-scanning",
     "tfbs-prediction",
-    "regulatory-variants"
+    "regulatory-elements"
    ],
    "tier": "core",
    "homepage": "https://github.com/PSmaruj/akita_semifreddo",
@@ -175705,7 +175693,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "motif-scanning",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -180180,8 +180168,7 @@
    "name": "ChIPXpress",
    "description": "Ranks transcription factor bound genes from ChIPx data by integrating publicly available gene expression profiles to identify functional targets",
    "categories": [
-    "peak-annotation",
-    "chip-resources"
+    "peak-annotation"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/ChIPXpress",
@@ -184515,7 +184502,8 @@
    "name": "epiregulon.extra",
    "description": "Gene regulatory networks model the underlying gene regulation hierarchies that drive gene expression and observed phenotypes",
    "categories": [
-    "grn-inference"
+    "grn-inference",
+    "single-cell"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/epiregulon.extra",
@@ -184635,11 +184623,7 @@
    "name": "epistack",
    "description": "Visualizes stacks of genomic tracks centered on regions of interest, sorted by a user-provided score",
    "categories": [
-    "peak-annotation",
-    "nucleosome-chromatin",
-    "histone-marks",
-    "dna-methylation",
-    "comparative"
+    "dna-methylation"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/epistack",
@@ -184684,7 +184668,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "peak-annotation",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -186072,7 +186056,7 @@
    "name": "geneAttribution",
    "description": "Identification of the most likely gene or genes through which variation at a given genomic locus in the human genome acts",
    "categories": [
-    "regulatory-variants"
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/geneAttribution",
@@ -186123,7 +186107,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "regulatory-variants",
+   "primary_category": "molecular-qtl",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -186873,7 +186857,9 @@
    "name": "GRaNIE",
    "description": "Reconstructs cell-type-specific gene regulatory networks from single-cell or bulk RNA-seq and open chromatin data, optionally integrating Hi-C",
    "categories": [
-    "grn-inference"
+    "grn-inference",
+    "chromatin-3d",
+    "single-cell"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/GRaNIE",
@@ -189490,8 +189476,8 @@
    "name": "LEPAE",
    "description": "Learns pairwise association scores between genomic loci from human epigenomic and ChIP-seq data using neural networks",
    "categories": [
-    "grn-inference",
-    "regulatory-variants"
+    "tfbs-prediction",
+    "grn-inference"
    ],
    "tier": "core",
    "homepage": "https://github.com/ernstlab/LEPAE",
@@ -189541,7 +189527,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "grn-inference",
+   "primary_category": "tfbs-prediction",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -189696,7 +189682,7 @@
    "name": "LimeNex",
    "description": "LiMeNEx (Lipid Metabolic Network Explorer) is an interactive webserver for exploring lipid biochemical gene-regulatory networks",
    "categories": [
-    "grn-inference"
+    "tfbs-prediction"
    ],
    "tier": "core",
    "homepage": "https://limenex.raylab.iiitd.edu.in/",
@@ -189744,7 +189730,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "grn-inference",
+   "primary_category": "tfbs-prediction",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -189762,7 +189748,6 @@
    "name": "linkSet",
    "description": "Represents, analyzes, and visualizes genomic interactions from Hi-C, PCHi-C, and single-cell ATAC-seq data, extending GenomicRanges for paired regions",
    "categories": [
-    "regulatory-elements",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -189808,7 +189793,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "regulatory-elements",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -190272,6 +190257,7 @@
    "name": "magrene",
    "description": "magrene allows the identification and analysis of graph motifs in (duplicated) gene regulatory networks (GRNs), including lambda, V, PPI V, delta, and bifan motifs",
    "categories": [
+    "motif-scanning",
     "grn-inference"
    ],
    "tier": "core",
@@ -190318,7 +190304,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "grn-inference",
+   "primary_category": "motif-scanning",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -194514,7 +194500,6 @@
    "name": "NarrowPeaks",
    "description": "Applies functional principal component analysis to ChIP-seq peak regions to analyse differential variation between multiple samples with replicates",
    "categories": [
-    "peak-calling",
     "peak-annotation"
    ],
    "tier": "core",
@@ -194568,7 +194553,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "peak-calling",
+   "primary_category": "peak-annotation",
    "homepage_status": "dead",
    "repo_status": "",
    "publication_title": "",
@@ -197649,7 +197634,7 @@
    "name": "profileplyr",
    "description": "Quick and straightforward visualization of read signal over genomic intervals is key for generating hypotheses from sequencing data sets (e.g. ChIP-seq, ATAC-seq, bisulfite/methyl-seq)",
    "categories": [
-    "peak-annotation"
+    "dna-methylation"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/profileplyr",
@@ -197695,7 +197680,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "peak-annotation",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -198043,7 +198028,6 @@
    "name": "pyLocusZoom",
    "description": "Creates LocusZoom-style regional association plots from GWAS results with LD coloring, gene tracks, and recombination overlays",
    "categories": [
-    "regulatory-variants",
     "molecular-qtl"
    ],
    "tier": "core",
@@ -198096,7 +198080,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "regulatory-variants",
+   "primary_category": "molecular-qtl",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -200667,7 +200651,7 @@
    "name": "scMultiSim",
    "description": "scMultiSim simulates paired single cell RNA-seq, single cell ATAC-seq and RNA velocity data, while incorporating mechanisms of gene regulatory networks, chromatin accessibility and cell-cell interactions",
    "categories": [
-    "grn-inference",
+    "nucleosome-chromatin",
     "single-cell"
    ],
    "tier": "core",
@@ -200714,7 +200698,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "grn-inference",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -200866,12 +200850,8 @@
    "name": "ScriptManager",
    "description": "Provides a unified Java framework for modular and reproducible analysis and visualization of genomics and epigenomics datasets",
    "categories": [
-    "peak-calling",
-    "peak-annotation",
-    "chip-resources",
     "nucleosome-chromatin",
-    "histone-marks",
-    "single-cell"
+    "histone-marks"
    ],
    "tier": "core",
    "homepage": "https://pughlab.mbg.cornell.edu/scriptmanager-docs/",
@@ -200921,7 +200901,7 @@
     "description"
    ],
    "featured": "",
-   "primary_category": "peak-calling",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -201127,6 +201107,7 @@
    "name": "segmenter",
    "description": "Chromatin segmentation analysis transforms ChIP-seq data into signals over the genome",
    "categories": [
+    "nucleosome-chromatin",
     "histone-marks"
    ],
    "tier": "core",
@@ -201173,7 +201154,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "histone-marks",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -202843,7 +202824,6 @@
    "description": "Reconstructs cell-type-specific regulatory signals from bulk ATAC-seq and ChIP-seq data using single-cell transcriptomic references and topic modeling",
    "categories": [
     "regulatory-elements",
-    "peak-calling",
     "single-cell"
    ],
    "tier": "core",
@@ -203683,6 +203663,7 @@
    "name": "TAPIOCA",
    "description": "TAPIOCA (Topological Attention and Predictive Inference of Chromatin Arrangement Using Epigenetic Features) is a tool for prediction of Topologically associated domains using epigenetic data as inputs.",
    "categories": [
+    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -203735,7 +203716,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "chromatin-3d",
+   "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -204304,7 +204285,9 @@
    "name": "TFBSFootprinter",
    "description": "Predicts transcription factor binding sites in up to 316 vertebrate species by scoring JASPAR matrices against Ensembl promoter sequences and combining the match with seven contextual experimental datapoints, including evolutionary conservation, CAGE-defined transcription start sites, eQTLs, ChIP-seq peaks, ATAC-seq accessibility, DNase footprints and gene expression correlation, into a single score per site.",
    "categories": [
+    "motif-scanning",
     "tfbs-prediction",
+    "regulatory-elements",
     "footprinting",
     "comparative"
    ],
@@ -204362,7 +204345,7 @@
     "categories"
    ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "motif-scanning",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "TFBSFootprinter: a multiomics tool for prediction of transcription factor binding sites in vertebrate species",
