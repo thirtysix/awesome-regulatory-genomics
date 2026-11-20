@@ -46,7 +46,7 @@ import yaml
 
 from audit_descriptions import MAX_FALSE_POSITIVE, MIN_CATCH
 from config import CATEGORIES, CATEGORY_DESC, CATEGORY_KEYS, CURATION, DATA, DOCS
-from llm_assist import call, parse_json
+from llm_assist import call, digest, parse_json, source_descriptions
 
 PROPOSALS = CURATION / "llm_proposals.yaml"
 SEEDS = CURATION / "seeds.yaml"
@@ -158,6 +158,9 @@ def main() -> None:
     ap.add_argument("--seed", type=int, default=31)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--revote-carried", action="store_true",
+                    help="re-ask pairs whose vote was carried over from v2, i.e. "
+                         "cast on the displayed rewrite, not the harvested text")
     args = ap.parse_args()
     api_key = os.environ.get("DEEPINFRA_API_KEY") or os.environ.get("DEEPINFRA_TOKEN")
     if not api_key:
@@ -174,6 +177,13 @@ def main() -> None:
     blob = yaml.safe_load(PROPOSALS.read_text()) or {}
     props = blob.get("categories") or {}
     rows = {r["id"]: r for r in json.loads(CATALOG.read_text())["tools"]}
+    # Judge the HARVESTED description, which is what the categorise job now
+    # assigns from (llm_assist.with_harvested). The catalog shows the describe
+    # stage's rewrite for most rows; judging that rejects an assignment using
+    # different evidence from the one that made it.
+    sources = source_descriptions()
+    def text(key: str) -> str:
+        return sources.get(rows[key].get("biotools_id") or "") or rows[key].get("description", "")
     targets = [k for k in props if k in rows
                and "categories" in (rows[k].get("_llm_applied") or [])]
     targets = targets[: args.limit] if args.limit else targets
@@ -198,10 +208,31 @@ def main() -> None:
     # - the decision rule has changed under every audit in this pipeline so far.
     cached = json.loads(VOTES.read_text()) if VOTES.exists() else {}
     def vkey(j):
-        # v2 carries the EDAM operations now in the prompt. A cache key must
-        # cover every input or a changed prompt silently returns the old answer.
-        return f"v2|{j[0]}|{j[1]}|{args.samples}"
-    todo = [j for j in jobs if vkey(j) not in cached]
+        # v2 carried the EDAM operations. v3 also carries a digest of the
+        # description judged, because the text is now the harvested one and a
+        # cache key must cover every input or a changed prompt silently returns
+        # the old answer.
+        return f"v3|{j[0]}|{j[1]}|{args.samples}|{digest(text(j[0]))}"
+    # One-time carry-over: every v2 vote stands, even where it was cast on the
+    # text the catalog showed rather than the harvested text. Those votes judged
+    # proposals that were themselves assigned from the shown text, so they are
+    # the matching audit; and re-voting would revisit settled decisions, the
+    # thing `make llm` was made add-only to stop (2026-11-20). Re-asking all of
+    # them is ~1,700 pairs x 6 calls. Only pairs never voted on are asked now,
+    # and from here on a changed harvested description re-asks its pairs.
+    # The v2 key is retired as it moves, so a later change to the text cannot
+    # pull the old vote forward a second time.
+    moved = 0
+    for j in jobs:
+        old = f"v2|{j[0]}|{j[1]}|{args.samples}"
+        if vkey(j) not in cached and old in cached:
+            cached[vkey(j)] = {**cached.pop(old), "carried_from": "v2"}
+            moved += 1
+    if moved:
+        VOTES.write_text(json.dumps(cached, indent=1, sort_keys=True))
+        print(f"  {moved} v2 votes carried over to v3")
+    todo = [j for j in jobs if vkey(j) not in cached
+            or (args.revote_carried and cached[vkey(j)].get("carried_from"))]
     print(f"  {len(jobs) - len(todo)} already voted, {len(todo)} to call")
     CHUNK = 200
     for start in range(0, len(todo), CHUNK):
@@ -209,7 +240,7 @@ def main() -> None:
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
             got = list(pool.map(
                 lambda j: vote(rows[j[0]].get("name", ""),
-                               rows[j[0]].get("description", ""), j[1],
+                               text(j[0]), j[1],
                                args.samples, api_key,
                                ", ".join(rows[j[0]].get("_operations") or [])), batch))
         for j, v in zip(batch, got):

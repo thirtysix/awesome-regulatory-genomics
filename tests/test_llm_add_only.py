@@ -37,3 +37,14 @@ def test_unprocessed_skips_settled_records():
 def test_applied_jobs_cover_every_block_build_applies():
     # build.py applies categories, descriptions and out_of_scope_confirmed.
     assert set(llm_assist.APPLIED_JOBS) == {"categorise", "describe", "verify-scope"}
+
+
+def test_categorise_and_verify_scope_read_the_harvested_description():
+    # The shown description is often the describe stage's rewrite; judging that
+    # made the cache depend on displayed text (1,574 misses on 2026-11-19).
+    from llm_assist import with_harvested
+    row = {"id": "macs", "biotools_id": "macs", "description": "rewrite"}
+    assert with_harvested(row, {"macs": "original"})["description"] == "original"
+    assert row["description"] == "rewrite"            # input untouched
+    seed = {"id": "tobias", "biotools_id": "", "description": "seed text"}
+    assert with_harvested(seed, {"macs": "original"}) is seed

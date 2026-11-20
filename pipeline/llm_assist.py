@@ -319,6 +319,20 @@ def source_descriptions() -> dict[str, str]:
     return out
 
 
+def with_harvested(t: dict, sources: dict[str, str]) -> dict:
+    """A catalog row carrying its HARVESTED description in place of the shown one.
+
+    categorise and verify-scope read the built catalog, where ~1,600 tools show
+    the describe stage's rewrite. Judging scope or categories from the model's own
+    prose is the convergence trap again, and it made their cache keys depend on
+    displayed text: every reworded description was a cache miss, which is why the
+    2026-11-19 `make llm` re-asked about 1,574 settled tools. Rows with no
+    harvested text (seeds) keep what they have.
+    """
+    src = sources.get(t.get("biotools_id") or "")
+    return {**t, "description": src} if src else t
+
+
 def describe_prompt(t: dict, source: str, paper: dict) -> str:
     """The describe input: registry text first, the tool's own paper as backup."""
     ops = ", ".join(t.get("_operations") or []) or "none"
@@ -567,7 +581,8 @@ def main() -> None:
 
     # --- categorise ---------------------------------------------------------
     if "categorise" in jobs:
-        tools = [t for t in catalog if t["source"] == "bio.tools"]
+        sources = source_descriptions()
+        tools = [with_harvested(t, sources) for t in catalog if t["source"] == "bio.tools"]
         if args.only_uncategorised:
             # The rules derive categories from EDAM terms and a narrower text
             # pattern than the one that admits a record, so a tool admitted on
@@ -878,7 +893,8 @@ def main() -> None:
     if "verify-scope" in jobs:
         flagged = [k for k, v in (proposals.get("categories") or {}).items()
                    if not v.get("in_scope")]
-        by_id = {t["id"]: t for t in catalog}
+        sources = source_descriptions()
+        by_id = {t["id"]: with_harvested(t, sources) for t in catalog}
         done_ver = already_done("verify-scope")
         items = unprocessed([by_id[k] for k in flagged if k in by_id], done_ver)
         second = args.escalate_model
