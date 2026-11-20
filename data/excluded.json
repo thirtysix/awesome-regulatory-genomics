@@ -1,6 +1,6 @@
 {
  "meta": {
-  "count": 230,
+  "count": 281,
   "note": "Records the hand-written overlay excludes, with the full row they had when dropped. Delete the id from overlay.yaml: exclude and rebuild to reinstate one."
  },
  "tools": [
@@ -460,6 +460,63 @@
    "primary_category": "motif-discovery"
   },
   {
+   "id": "entrez_gene",
+   "name": "Entrez Gene",
+   "description": "NCBI\u2019s database for gene-specific information",
+   "categories": [
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "http://www.ncbi.nlm.nih.gov/gene",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Database portal"
+   ],
+   "topics": [
+    "Molecular interactions, pathways and networks",
+    "Model organisms",
+    "Gene transcripts",
+    "Mapping"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 2162,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2011",
+   "publication": "pmid:21115458",
+   "publication_is_preprint": false,
+   "biotools_id": "entrez_gene",
+   "biotools_url": "https://bio.tools/entrez_gene",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Data retrieval",
+    "Gene methylation analysis",
+    "Gene prediction",
+    "Genetic variation analysis",
+    "Sequence tag mapping"
+   ],
+   "_select_reason": "operation:Gene methylation analysis",
+   "_identifiers": [
+    "pmid:21115458"
+   ],
+   "_registries": {},
+   "_excluded_reason": "General NCBI gene database; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "dna-methylation"
+  },
+  {
    "id": "bioconductor-chromvar",
    "name": "chromVAR",
    "description": "Determine variation in chromatin accessibility across sets of annotations or peaks",
@@ -627,6 +684,57 @@
    "_excluded_reason": "Transcript-level RNA-seq abundance quantification; admitted by a transcription-factor text match",
    "featured": "",
    "primary_category": "peak-calling"
+  },
+  {
+   "id": "e-crisp",
+   "name": "E-CRISP",
+   "description": "E-CRISP is a computational tool to design and evaluate guide RNAs for use with CRISPR/Cas9",
+   "categories": [
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "http://www.e-crisp.org",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Computational biology"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "Mature",
+   "cost": "Free of charge",
+   "citations": 935,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2014",
+   "publication": "pmid:24481216",
+   "publication_is_preprint": false,
+   "biotools_id": "e-crisp",
+   "biotools_url": "https://bio.tools/e-crisp",
+   "last_update": "2019-01-10",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Prediction and recognition",
+    "Visualisation"
+   ],
+   "_select_reason": "text:\\bCpG (island|site|methylation|dinuc",
+   "_identifiers": [
+    "pmid:24481216"
+   ],
+   "_registries": {},
+   "_excluded_reason": "CRISPR guide RNA design; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "dna-methylation"
   },
   {
    "id": "ferrdb",
@@ -887,6 +995,60 @@
    "_excluded_reason": "Discovers gene fusions from RNA-Seq data, not regulatory genomics; admitted on EDAM 'Sequence motif discovery' alone",
    "featured": "",
    "primary_category": "motif-discovery"
+  },
+  {
+   "id": "snoscan",
+   "name": "snoscan",
+   "description": "Snoscan allows you to search for C/D box methylation guide snoRNA (small nucleolar RNA) genes in a genomic sequence",
+   "categories": [
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "extended",
+   "homepage": "http://lowelab.ucsc.edu/snoscan/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "RNA",
+    "Methylated DNA immunoprecipitation",
+    "Epigenetics"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 479,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:10024243",
+   "publication_is_preprint": false,
+   "biotools_id": "snoscan",
+   "biotools_url": "https://bio.tools/snoscan",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Methylation analysis"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "pmid:10024243"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Finds C/D box snoRNA genes; RNA gene finding; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "nucleosome-chromatin"
   },
   {
    "id": "hotnet",
@@ -1176,6 +1338,65 @@
    "primary_category": "motif-scanning"
   },
   {
+   "id": "uncalled",
+   "name": "UNCALLED",
+   "description": "Targeted nanopore sequencing by real-time mapping of raw electrical signal with UNCALLED.",
+   "categories": [
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "http://github.com/skovaka/UNCALLED",
+   "repo_url": "https://github.com/skovaka/UNCALLED",
+   "repo_origin": "recorded",
+   "repo_stars": 532,
+   "repo_pushed": "2024-03-05",
+   "repo_archived": false,
+   "repo_language": "C++",
+   "repo_license": "MIT",
+   "tool_type": [],
+   "topics": [
+    "Metagenomics",
+    "DNA polymorphism",
+    "Mapping",
+    "Whole genome sequencing",
+    "Gene transcripts"
+   ],
+   "languages": [
+    "C++",
+    "Python"
+   ],
+   "license": "MIT",
+   "maturity": "",
+   "cost": "",
+   "citations": 313,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "doi:10.1038/s41587-020-0731-9",
+   "publication_is_preprint": false,
+   "biotools_id": "uncalled",
+   "biotools_url": "https://bio.tools/uncalled",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Base-calling",
+    "Indel detection",
+    "Methylation calling",
+    "SNP detection"
+   ],
+   "_select_reason": "operation:Methylation calling",
+   "_identifiers": [
+    "doi:10.1101/2020.02.03.931923",
+    "doi:10.1038/s41587-020-0731-9"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Targeted nanopore sequencing by real-time signal mapping; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "dna-methylation"
+  },
+  {
    "id": "eukaryotic_linear_motif",
    "name": "Eukaryotic Linear Motif",
    "description": "This computational biology resource mainly focuses on annotation and detection of eukaryotic linear motifs (ELMs) by providing both a repository of annotated motif data and an exploratory tool for motif prediction.",
@@ -1235,6 +1456,68 @@
    "_excluded_reason": "Annotates and detects short linear motifs in proteins mediating protein-protein interactions, not regulatory genomics; admitted on EDAM 'Sequence motif discovery' alone",
    "featured": "",
    "primary_category": "motif-discovery"
+  },
+  {
+   "id": "ggmsa",
+   "name": "ggmsa",
+   "description": "A visual exploration tool for multiple sequence alignment and associated data",
+   "categories": [
+    "motif-comparison"
+   ],
+   "tier": "core",
+   "homepage": "https://bioconductor.org/packages/ggmsa",
+   "repo_url": "https://github.com/YuLab-SMU/ggmsa",
+   "repo_origin": "recorded",
+   "repo_stars": 220,
+   "repo_pushed": "2026-06-09",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "Mapping",
+    "Phylogeny",
+    "Sequencing",
+    "Structure analysis"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "Artistic-2.0",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 243,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.1093/bib/bbac222",
+   "publication_is_preprint": false,
+   "biotools_id": "ggmsa",
+   "biotools_url": "https://bio.tools/ggmsa",
+   "last_update": "2026-09-01",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Multiple sequence alignment",
+    "Phylogenetic tree visualisation",
+    "Recombination detection",
+    "Sequence visualisation",
+    "Structure visualisation"
+   ],
+   "_select_reason": "text:\\bsequence logo|\\bsequence motifs?\\b",
+   "_identifiers": [
+    "doi:10.1093/bib/bbac222"
+   ],
+   "_registries": {
+    "bioconductor": "https://bioconductor.org/packages/ggmsa"
+   },
+   "_excluded_reason": "Multiple sequence alignment visualisation; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-comparison"
   },
   {
    "id": "iceberg",
@@ -1350,6 +1633,66 @@
    "_excluded_reason": "Tool is for compositional data analysis and proportionality, not regulatory genomics; admitted on EDAM 'Peak calling' alone",
    "featured": "",
    "primary_category": "peak-calling"
+  },
+  {
+   "id": "novoalign",
+   "name": "Novoalign",
+   "description": "Tool designed for mapping short reads from Illumina, IonTorrent or 454 platforms onto a reference genome",
+   "categories": [
+    "dna-methylation"
+   ],
+   "tier": "extended",
+   "homepage": "http://www.novocraft.com/products/novoalign/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Sequence analysis",
+    "RNA-Seq",
+    "Methylated DNA immunoprecipitation"
+   ],
+   "languages": [
+    "C++",
+    "C"
+   ],
+   "license": "Proprietary",
+   "maturity": "",
+   "cost": "",
+   "citations": 236,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2013",
+   "publication": "pmid:23758764",
+   "publication_is_preprint": false,
+   "biotools_id": "novoalign",
+   "biotools_url": "https://bio.tools/novoalign",
+   "last_update": "2021-04-26",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Methylation analysis",
+    "RNA-Seq analysis",
+    "Sequence alignment analysis"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "pmid:23758764",
+    "pmid:27941783",
+    "pmid:28286147",
+    "pmid:24708189"
+   ],
+   "_registries": {},
+   "_excluded_reason": "General short-read aligner; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "dna-methylation"
   },
   {
    "id": "sitehound-web",
@@ -1522,6 +1865,56 @@
    "primary_category": "grn-inference"
   },
   {
+   "id": "jassa",
+   "name": "JASSA",
+   "description": "Predictor that uses a scoring system based on a Position Frequency Matrix derived from the alignment of experimental SUMOylation sites or SIMs.",
+   "categories": [],
+   "tier": "core",
+   "homepage": "http://www.jassa.fr/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Protein modifications",
+    "Pathology",
+    "Cell biology"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 203,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:26142185",
+   "publication_is_preprint": false,
+   "biotools_id": "jassa",
+   "biotools_url": "https://bio.tools/jassa",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Post-translation modification site prediction"
+   ],
+   "_select_reason": "text:\\bposition (weight|frequency|specifi",
+   "_identifiers": [
+    "pmid:26142185"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts protein SUMOylation sites; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "uncategorised"
+  },
+  {
    "id": "msisensor-pro",
    "name": "MSIsensor-pro",
    "description": "Fast, accurate and matched-normal-sample-free detection of microsatellite instability",
@@ -1689,6 +2082,120 @@
    "_excluded_reason": "Tool models protein families and motifs, not regulatory genomics",
    "featured": "",
    "primary_category": "motif-scanning"
+  },
+  {
+   "id": "subtype-gan",
+   "name": "Subtype-GAN",
+   "description": "a deep learning approach for integrative cancer subtyping of multi-omics data",
+   "categories": [
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/haiyang1986/Subtype-GAN",
+   "repo_url": "https://github.com/haiyang1986/Subtype-GAN",
+   "repo_origin": "recorded",
+   "repo_stars": 41,
+   "repo_pushed": "2024-05-05",
+   "repo_archived": false,
+   "repo_language": "C++",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool",
+    "Library"
+   ],
+   "topics": [
+    "Oncology",
+    "Gene transcripts",
+    "Functional, regulatory and non-coding RNA",
+    "Machine learning",
+    "Epigenetics"
+   ],
+   "languages": [
+    "C++",
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 168,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:33599254",
+   "publication_is_preprint": false,
+   "biotools_id": "subtype-gan",
+   "biotools_url": "https://bio.tools/subtype-gan",
+   "last_update": "2021-04-10",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Clustering",
+    "Feature extraction",
+    "Visualisation"
+   ],
+   "_select_reason": "text:\\bDNA methylation|\\bdifferentially m",
+   "_identifiers": [
+    "pmid:33599254"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Multi-omics cancer subtyping; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "nucleosome-chromatin"
+  },
+  {
+   "id": "protein_sequence_logos",
+   "name": "Protein Sequence Logos",
+   "description": "Protein sequence alignment viewed as sequence logos",
+   "categories": [
+    "motif-comparison"
+   ],
+   "tier": "core",
+   "homepage": "https://rth.dk/resources/plogo/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Sequence analysis",
+    "Proteomics",
+    "Sequence sites, features and motifs"
+   ],
+   "languages": [],
+   "license": "Other",
+   "maturity": "",
+   "cost": "",
+   "citations": 163,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "1997",
+   "publication": "pmid:9475985",
+   "publication_is_preprint": false,
+   "biotools_id": "protein_sequence_logos",
+   "biotools_url": "https://bio.tools/protein_sequence_logos",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Sequence visualisation"
+   ],
+   "_select_reason": "text:\\bsequence logo|\\bsequence motifs?\\b",
+   "_identifiers": [
+    "pmid:9475985",
+    "pmid:2172928"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Protein alignment sequence logos; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-comparison"
   },
   {
    "id": "bioconductor-planet",
@@ -2093,6 +2600,111 @@
    "primary_category": "tfbs-prediction"
   },
   {
+   "id": "pombase_motif_search",
+   "name": "PomBase Motif search",
+   "description": "Search PomBase protein set for a given motif.",
+   "categories": [
+    "motif-scanning"
+   ],
+   "tier": "core",
+   "homepage": "https://www.pombase.org/motif_search",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Sequence sites, features and motifs"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 109,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2015",
+   "publication": "pmid:25361970",
+   "publication_is_preprint": false,
+   "biotools_id": "pombase_motif_search",
+   "biotools_url": "https://bio.tools/pombase_motif_search",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Sequence motif recognition"
+   ],
+   "_select_reason": "text:\\bmotif (discovery|enrichment|scan|s",
+   "_identifiers": [
+    "pmid:25361970"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Searches the PomBase protein set for a motif; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-scanning"
+  },
+  {
+   "id": "merantk",
+   "name": "meRanTK",
+   "description": "Versatile high performance toolkit for complete analysis of methylated RNA data.",
+   "categories": [
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "extended",
+   "homepage": "http://www.icbi.at/software/meRanTK/merantk.shtml",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "RNA",
+    "Epigenetics",
+    "Nucleic acid sites, features and motifs"
+   ],
+   "languages": [
+    "Perl"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 109,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:26543174",
+   "publication_is_preprint": false,
+   "biotools_id": "merantk",
+   "biotools_url": "https://bio.tools/merantk",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Methylation analysis"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "pmid:26543174"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Toolkit for methylated RNA (MeRIP) data, an RNA modification; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "nucleosome-chromatin"
+  },
+  {
    "id": "u-shape3D",
    "name": "u-shape3D",
    "description": "Robust and automated detection of subcellular morphological motifs in 3D microscopy images | Detect morphological motifs, such as blebs, filopodia, and lamellipodia, from 3D images of surfaces, particularly images of cell surfaces | Software for 3D Morphological Motif Detection | This suite of software was designed to detect morphological motifs, such as blebs, filopodia, and lamellipodia, from 3D images of surfaces, particularly images of cell surfaces",
@@ -2208,6 +2820,66 @@
    "_excluded_reason": "Analyzes protein structures for allosteric and effector binding sites, not regulatory genomics; admitted on EDAM 'Peak calling' alone",
    "featured": "",
    "primary_category": "tfbs-prediction"
+  },
+  {
+   "id": "radar-rna",
+   "name": "RADAR",
+   "description": "Differential analysis of MeRIP-seq data with a random effect model.",
+   "categories": [
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "extended",
+   "homepage": "https://github.com/scottzijiezhang/RADAR",
+   "repo_url": "https://github.com/scottzijiezhang/RADAR",
+   "repo_origin": "recorded",
+   "repo_stars": 25,
+   "repo_pushed": "2023-09-05",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "GPL-3.0",
+   "tool_type": [],
+   "topics": [
+    "RNA",
+    "Epigenetics",
+    "Oncology",
+    "RNA-Seq",
+    "Transcriptomics"
+   ],
+   "languages": [
+    "R",
+    "C++"
+   ],
+   "license": "GPL-3.0",
+   "maturity": "",
+   "cost": "",
+   "citations": 103,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2019",
+   "publication": "doi:10.1186/s13059-019-1915-9",
+   "publication_is_preprint": false,
+   "biotools_id": "radar-rna",
+   "biotools_url": "https://bio.tools/radar-rna",
+   "last_update": "2021-01-15",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Expression analysis",
+    "Methylation analysis",
+    "PCR primer design",
+    "Simulation analysis"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "doi:10.1101/867903",
+    "pmid:31870409"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Differential MeRIP-seq analysis, an RNA modification; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "nucleosome-chromatin"
   },
   {
    "id": "p-scan",
@@ -2481,6 +3153,57 @@
    "_excluded_reason": "GlyTouCan is a glycan repository, not a regulatory genomics tool",
    "featured": "",
    "primary_category": "motif-discovery"
+  },
+  {
+   "id": "bioconductor-rnaagecalc",
+   "name": "RNAAgeCalc",
+   "description": "It has been shown that both DNA methylation and RNA transcription are linked to chronological age and age related diseases",
+   "categories": [
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "https://bioconductor.org/packages/RNAAgeCalc",
+   "repo_url": "https://github.com/reese3928/RNAAgeCalc",
+   "repo_origin": "recorded",
+   "repo_stars": 9,
+   "repo_pushed": "2020-09-20",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "",
+   "tool_type": [
+    "Library",
+    "Command-line tool"
+   ],
+   "topics": [],
+   "languages": [
+    "R"
+   ],
+   "license": "GPL-2.0",
+   "maturity": "",
+   "cost": "",
+   "citations": 90,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.1371/journal.pone.0237006",
+   "publication_is_preprint": false,
+   "biotools_id": "bioconductor-rnaagecalc",
+   "biotools_url": "https://bio.tools/bioconductor-rnaagecalc",
+   "last_update": "2026-09-01",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [],
+   "_select_reason": "text:\\bDNA methylation|\\bdifferentially m",
+   "_identifiers": [
+    "doi:10.1371/journal.pone.0237006"
+   ],
+   "_registries": {
+    "bioconductor": "https://bioconductor.org/packages/RNAAgeCalc"
+   },
+   "_excluded_reason": "Transcriptional age predictor from RNA-seq; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "dna-methylation"
   },
   {
    "id": "ZincBind",
@@ -2768,6 +3491,56 @@
    "primary_category": "regulatory-elements"
   },
   {
+   "id": "nadbinder",
+   "name": "NADbinder",
+   "description": "NADbinder server discriminate the NAD interacting residues and non-interacting residues from a given sequence",
+   "categories": [],
+   "tier": "core",
+   "homepage": "http://webs.iiitd.edu.in/raghava/nadbinder/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Proteins"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 84,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2010",
+   "publication": "pmid:20353553",
+   "publication_is_preprint": false,
+   "biotools_id": "nadbinder",
+   "biotools_url": "https://bio.tools/nadbinder",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Prediction",
+    "Protein sequence analysis",
+    "Query"
+   ],
+   "_select_reason": "text:\\bposition (weight|frequency|specifi",
+   "_identifiers": [
+    "pmid:20353553"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts NAD-interacting residues in proteins; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "uncategorised"
+  },
+  {
    "id": "bubble_gum",
    "name": "Bubble GUM",
    "description": "Computational tool that allows to automatically extract phenotype signatures based on transcriptomic data and to perform easily multiple GSEA runs in a row.",
@@ -2929,6 +3702,56 @@
    "_excluded_reason": "Tool is for proteomics spectral library generation and rescoring, not regulatory genomics; admitted on EDAM 'Promoter prediction' alone",
    "featured": "",
    "primary_category": "regulatory-elements"
+  },
+  {
+   "id": "mvda",
+   "name": "MVDA",
+   "description": "R package for multi-view genomic data integration methodology",
+   "categories": [
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "http://neuronelab.unisa.it/a-multi-view-genomic-data-integration-methodology/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Biology"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 75,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2015",
+   "publication": "pmid:26283178",
+   "publication_is_preprint": false,
+   "biotools_id": "mvda",
+   "biotools_url": "https://bio.tools/mvda",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Data handling"
+   ],
+   "_select_reason": "text:\\bDNA methylation|\\bdifferentially m",
+   "_identifiers": [
+    "pmid:26283178"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Generic multi-omics data integration; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "dna-methylation"
   },
   {
    "id": "topogsa",
@@ -3457,6 +4280,66 @@
    "primary_category": "chip-resources"
   },
   {
+   "id": "hicbin",
+   "name": "HiCBin",
+   "description": "HiCBin is a new open-source metagenomic Hi-C-based binning pipeline to recover high-quality MAGs",
+   "categories": [
+    "chromatin-3d"
+   ],
+   "tier": "extended",
+   "homepage": "https://github.com/dyxstat/HiCBin",
+   "repo_url": "https://github.com/dyxstat/HiCBin",
+   "repo_origin": "recorded",
+   "repo_stars": 14,
+   "repo_pushed": "2023-05-04",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "AGPL-3.0",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Metagenomics",
+    "Mapping",
+    "Workflows",
+    "Chromosome conformation capture",
+    "Model organisms"
+   ],
+   "languages": [
+    "R",
+    "Python"
+   ],
+   "license": "AGPL-3.0",
+   "maturity": "",
+   "cost": "",
+   "citations": 57,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2022",
+   "publication": "doi:10.1186/s13059-022-02626-w",
+   "publication_is_preprint": false,
+   "biotools_id": "hicbin",
+   "biotools_url": "https://bio.tools/hicbin",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Sequence assembly",
+    "Sequence trimming",
+    "Standardisation and normalisation"
+   ],
+   "_select_reason": "text+topic:\\bHi-?C\\b|\\bChIA-?PET\\b|\\bHiChIP",
+   "_identifiers": [
+    "doi:10.1101/2021.03.22.436521",
+    "doi:10.1186/s13059-022-02626-w"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Metagenomic binning with Hi-C; assembly, not the 3D genome; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "chromatin-3d"
+  },
+  {
    "id": "trapp",
    "name": "TRAPP",
    "description": "TRAnsient Pockets in Proteins",
@@ -3962,6 +4845,60 @@
    "primary_category": "regulatory-elements"
   },
   {
+   "id": "cagecavitycalc_ic_i3",
+   "name": "iCageCavityCalc",
+   "description": "iCageCavityCalc is a Python-based tool for calculating the cavity size of molecular cages",
+   "categories": [],
+   "tier": "core",
+   "homepage": "https://github.com/VicenteMartiCentelles/CageCavityCalc",
+   "repo_url": "https://github.com/VicenteMartiCentelles/CageCavityCalc",
+   "repo_origin": "recorded",
+   "repo_stars": 27,
+   "repo_pushed": "2025-12-07",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "MIT",
+   "tool_type": [],
+   "topics": [
+    "Molecular modelling",
+    "Molecular biology",
+    "Protein structural motifs and surfaces",
+    "Probes and primers"
+   ],
+   "languages": [
+    "PyMOL",
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 52,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:38980812",
+   "publication_is_preprint": false,
+   "biotools_id": "cagecavitycalc_ic_i3",
+   "biotools_url": "https://bio.tools/cagecavitycalc_ic_i3",
+   "last_update": "2026-01-14",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Molecular docking",
+    "Molecular surface analysis",
+    "Visualisation"
+   ],
+   "_select_reason": "text:\\btranscription start site|\\bCAGE\\b",
+   "_identifiers": [
+    "pmid:38980812"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Computes cavity size of molecular cages (chemistry); admitted on 'CAGE'; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "uncategorised"
+  },
+  {
    "id": "flyrnai",
    "name": "FlyRNAi",
    "description": "Database of Dorsophila RNA interference (RNAi) Screening Center.",
@@ -4023,6 +4960,108 @@
    "_excluded_reason": "It is a database for RNAi reagents and screens, not for regulatory genomics; admitted on EDAM 'Transcriptional regulatory element prediction' alone",
    "featured": "",
    "primary_category": "regulatory-elements"
+  },
+  {
+   "id": "raaclogo",
+   "name": "RaacLogo",
+   "description": "a new sequence logo generator by using reduced amino acid clusters",
+   "categories": [
+    "motif-comparison"
+   ],
+   "tier": "core",
+   "homepage": "http://bioinfor.imu.edu.cn/raaclogo",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [],
+   "topics": [
+    "Small molecules",
+    "Protein folding, stability and design",
+    "Sequence composition, complexity and repeats",
+    "Phylogeny",
+    "Protein folds and structural domains"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 51,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "pmid:32524143",
+   "publication_is_preprint": false,
+   "biotools_id": "raaclogo",
+   "biotools_url": "https://bio.tools/raaclogo",
+   "last_update": "2021-02-03",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Clustering",
+    "Sequence alignment",
+    "Visualisation"
+   ],
+   "_select_reason": "text:\\bsequence logo|\\bsequence motifs?\\b",
+   "_identifiers": [
+    "pmid:32524143"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Sequence logos from reduced amino acid clusters; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-comparison"
+  },
+  {
+   "id": "ismp-grey",
+   "name": "iSMP-Grey",
+   "description": "The web-server iSMP-Grey was establish for identifying uncharacterized proteins as secretory proteins of malaria parasite or not according to their evolutionary information in form of position specific scoring matrix (PSSM).",
+   "categories": [],
+   "tier": "core",
+   "homepage": "http://www.jci-bioinfo.cn/iSMP-Grey",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Proteins"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 51,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:23189138",
+   "publication_is_preprint": false,
+   "biotools_id": "ismp-grey",
+   "biotools_url": "https://bio.tools/ismp-grey",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Protein sequence analysis"
+   ],
+   "_select_reason": "text:\\bposition (weight|frequency|specifi",
+   "_identifiers": [
+    "pmid:23189138"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Classifies secretory proteins of the malaria parasite; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "uncategorised"
   },
   {
    "id": "ripseeker",
@@ -4550,6 +5589,116 @@
    "primary_category": "tfbs-prediction"
   },
   {
+   "id": "orfik",
+   "name": "ORFik",
+   "description": "R package for analysis of transcript and translation features through manipulation of sequence data and NGS data like Ribo-Seq, RNA-Seq, TCP-Seq and CAGE",
+   "categories": [],
+   "tier": "core",
+   "homepage": "https://bioconductor.org/packages/ORFik",
+   "repo_url": "https://github.com/Roleren/ORFik",
+   "repo_origin": "recorded",
+   "repo_stars": 38,
+   "repo_pushed": "2026-08-17",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "MIT",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Functional genomics",
+    "RNA-Seq",
+    "Sequencing"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "MIT",
+   "maturity": "",
+   "cost": "",
+   "citations": 44,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.1186/s12859-021-04254-w",
+   "publication_is_preprint": false,
+   "biotools_id": "orfik",
+   "biotools_url": "https://bio.tools/orfik",
+   "last_update": "2026-08-30",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Alignment"
+   ],
+   "_select_reason": "text:\\btranscription start site|\\bCAGE\\b",
+   "_identifiers": [
+    "doi:10.1186/s12859-021-04254-w"
+   ],
+   "_registries": {
+    "bioconductor": "https://bioconductor.org/packages/ORFik"
+   },
+   "_excluded_reason": "Ribo-seq and translation feature analysis; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "uncategorised"
+  },
+  {
+   "id": "fire-pro",
+   "name": "FIRE-pro",
+   "description": "Motif discovery and characterization program for proteins based on mutual information",
+   "categories": [
+    "motif-discovery",
+    "tfbs-prediction"
+   ],
+   "tier": "core",
+   "homepage": "https://tavazoielab.c2b2.columbia.edu/FIRE-pro/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Proteins",
+    "Protein expression",
+    "Transcription factors and regulatory sites"
+   ],
+   "languages": [
+    "Perl"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 42,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:21206902",
+   "publication_is_preprint": false,
+   "biotools_id": "fire-pro",
+   "biotools_url": "https://bio.tools/fire-pro",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Protein sequence analysis",
+    "Sequence motif discovery"
+   ],
+   "_select_reason": "text:\\bmotif (discovery|enrichment|scan|s",
+   "_identifiers": [
+    "pmid:21206902"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Motif discovery in protein sequences; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-discovery"
+  },
+  {
    "id": "ligap",
    "name": "LIGAP",
    "description": "Allows integrative analysis and visualization of multiple lineages over whole time-course profiles.",
@@ -5058,6 +6207,62 @@
    "primary_category": "grn-inference"
   },
   {
+   "id": "omicsprint",
+   "name": "omicsPrint",
+   "description": "omicsPrint provides functionality for cross omic genetic fingerprinting, for example, to verify sample relationships between multiple omics data types, i.e. genomic, transcriptomic and epigenetic (DNA methylation).",
+   "categories": [
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "https://bioconductor.org/packages/omicsPrint",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Genomics",
+    "Omics",
+    "Transcriptomics"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "GPL-2.0-or-later",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 39,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.1093/bioinformatics/bty062",
+   "publication_is_preprint": false,
+   "biotools_id": "omicsprint",
+   "biotools_url": "https://bio.tools/omicsprint",
+   "last_update": "2026-09-01",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Sequence feature detection"
+   ],
+   "_select_reason": "text:\\bDNA methylation|\\bdifferentially m",
+   "_identifiers": [
+    "doi:10.1093/bioinformatics/bty062"
+   ],
+   "_registries": {
+    "bioconductor": "https://bioconductor.org/packages/omicsPrint"
+   },
+   "_excluded_reason": "Cross-omic sample fingerprinting; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "dna-methylation"
+  },
+  {
    "id": "bioconductor-chromscape",
    "name": "ChromSCape",
    "description": "ChromSCape - Chromatin landscape profiling for Single Cells - is a ready-to-launch user-friendly Shiny Application for the analysis of single-cell epigenomics datasets (scChIP-seq, scATAC-seq, scCUT&Tag, ...) from aligned data to differential analysis & gene set enrichment analysis",
@@ -5107,6 +6312,66 @@
    "_excluded_reason": "duplicate bio.tools registration of chromscape",
    "featured": "",
    "primary_category": "single-cell"
+  },
+  {
+   "id": "genesetcluster",
+   "name": "GeneSetCluster",
+   "description": "A tool for summarizing and integrating gene-set analysis results",
+   "categories": [
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster",
+   "repo_url": "https://github.com/TranslationalBioinformaticsUnit/GeneSetCluster",
+   "repo_origin": "recorded",
+   "repo_stars": 17,
+   "repo_pushed": "2024-08-14",
+   "repo_archived": false,
+   "repo_language": "HTML",
+   "repo_license": "GPL-3.0",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Microarray experiment",
+    "Epigenetics",
+    "RNA-Seq",
+    "ChIP-on-chip",
+    "Gene expression"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "GPL-3.0",
+   "maturity": "",
+   "cost": "",
+   "citations": 38,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "pmid:33028195",
+   "publication_is_preprint": false,
+   "biotools_id": "genesetcluster",
+   "biotools_url": "https://bio.tools/genesetcluster",
+   "last_update": "2021-01-22",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Clustering",
+    "Dendrogram visualisation",
+    "Dimethyl",
+    "Gene-set enrichment analysis"
+   ],
+   "_select_reason": "text:\\bDNA methylation|\\bdifferentially m",
+   "_identifiers": [
+    "pmid:33028195"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Summarises gene-set analysis results; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "nucleosome-chromatin"
   },
   {
    "id": "gidetector",
@@ -5275,6 +6540,63 @@
    "primary_category": "motif-discovery"
   },
   {
+   "id": "correlogo",
+   "name": "CorreLogo",
+   "description": "CorreLogo generates a 3D sequence logo for RNA or DNA alignments",
+   "categories": [
+    "motif-comparison"
+   ],
+   "tier": "core",
+   "homepage": "http://users.fred.net/tds/lab/papers/correlogo/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Nucleic acid structure analysis",
+    "RNA",
+    "DNA",
+    "Structure prediction",
+    "Gene transcripts"
+   ],
+   "languages": [
+    "C++"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 36,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2006",
+   "publication": "pmid:16845037",
+   "publication_is_preprint": false,
+   "biotools_id": "correlogo",
+   "biotools_url": "https://bio.tools/correlogo",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Sequence alignment",
+    "Sequence alignment analysis (site correlation)"
+   ],
+   "_select_reason": "text:\\bsequence logo|\\bsequence motifs?\\b",
+   "_identifiers": [
+    "pmid:16845037"
+   ],
+   "_registries": {},
+   "_excluded_reason": "3D sequence logos of covariation in RNA/DNA alignments; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-comparison"
+  },
+  {
    "id": "motifeR",
    "name": "motifeR",
    "description": "An Integrated Web Software for Identification and Visualization of Protein Posttranslational Modification Motifs",
@@ -5335,6 +6657,66 @@
    "_excluded_reason": "Protein motifs at post-translational modification sites; called out of scope by both models in the 2026-11-19 scope audit",
    "featured": "",
    "primary_category": "motif-discovery"
+  },
+  {
+   "id": "bgd",
+   "name": "The Bovine Genome Database (BGD)",
+   "description": "The Bovine Genome Database includes mechanisms to improve annotation of the bovine genome and to integrate the genome sequence with other genomics data",
+   "categories": [
+    "molecular-qtl"
+   ],
+   "tier": "core",
+   "homepage": "http://BovineGenome.org",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Database portal"
+   ],
+   "topics": [
+    "Gene transcripts",
+    "DNA",
+    "Zoology",
+    "Gene expression",
+    "Genetic variation"
+   ],
+   "languages": [
+    "Java"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 35,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2011",
+   "publication": "pmid:21123190",
+   "publication_is_preprint": false,
+   "biotools_id": "bgd",
+   "biotools_url": "https://bio.tools/bgd",
+   "last_update": "2020-12-09",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Gene expression QTL analysis",
+    "Genetic mapping",
+    "Genome annotation",
+    "Scaffolding"
+   ],
+   "_select_reason": "text:\\b[a-z]{1,3}QTLs?\\b|\\bexpression qua",
+   "_identifiers": [
+    "pmid:21123190",
+    "pmid:31647100"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Bovine genome database; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "molecular-qtl"
   },
   {
    "id": "hot_scan",
@@ -5504,6 +6886,64 @@
    "_excluded_reason": "Focuses on breast cancer subtype classification from RNA-Seq data using differential expression and coexpression networks, not on regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "logobar",
+   "name": "LogoBar",
+   "description": "LogoBar is a Java application to display protein sequence logos",
+   "categories": [
+    "motif-comparison"
+   ],
+   "tier": "core",
+   "homepage": "http://www.biosci.ki.se/groups/tbu/logobar/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Small molecules",
+    "Proteins",
+    "Sequence composition, complexity and repeats",
+    "Protein sites, features and motifs",
+    "Gene and protein families"
+   ],
+   "languages": [
+    "Java"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 33,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:16269415",
+   "publication_is_preprint": false,
+   "biotools_id": "logobar",
+   "biotools_url": "https://bio.tools/logobar",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Multiple sequence alignment",
+    "Protein sequence analysis",
+    "Sequence alignment analysis (conservation)"
+   ],
+   "_select_reason": "text:\\bsequence logo|\\bsequence motifs?\\b",
+   "_identifiers": [
+    "pmid:16269415"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Protein sequence logo viewer; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-comparison"
   },
   {
    "id": "tcrconv",
@@ -5694,6 +7134,63 @@
    "_excluded_reason": "Tool performs differential expression and pathway enrichment analysis, not gene regulatory network analysis; admitted on EDAM 'Gene regulatory network analysis' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "hsm6ap",
+   "name": "HSM6AP",
+   "description": "A high-precision predictor for the Homo sapiens N6-methyladenosine (m^6 A) based on multiple weights and feature stitching",
+   "categories": [
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "http://lab.malab.cn/~lijing/HSM6AP.html",
+   "repo_url": "https://github.com/lijingtju/HSm6AP",
+   "repo_origin": "recorded",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [],
+   "topics": [
+    "Epigenetics",
+    "Gene transcripts",
+    "Gene expression",
+    "Machine learning",
+    "Oncology"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 31,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "pmid:33446014",
+   "publication_is_preprint": false,
+   "biotools_id": "hsm6ap",
+   "biotools_url": "https://bio.tools/hsm6ap",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Feature extraction",
+    "PTM site prediction",
+    "Sequence feature detection"
+   ],
+   "_select_reason": "text:\\bDNA methylation|\\bdifferentially m",
+   "_identifiers": [
+    "pmid:33446014"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts RNA m6A sites, an RNA modification; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "nucleosome-chromatin"
   },
   {
    "id": "virnatrap",
@@ -6091,6 +7588,60 @@
    "primary_category": "peak-calling"
   },
   {
+   "id": "sse-pssm",
+   "name": "SSE-PSSM",
+   "description": "A secondary structure-based position-specific scoring matrix applied to the improvement in protein secondary structure prediction.",
+   "categories": [],
+   "tier": "core",
+   "homepage": "http://10.life.nctu.edu.tw/SSE-PSSM",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Machine learning",
+    "Protein secondary structure",
+    "Structure prediction",
+    "Small molecules"
+   ],
+   "languages": [],
+   "license": "Not licensed",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 27,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "pmid:34320027",
+   "publication_is_preprint": false,
+   "biotools_id": "sse-pssm",
+   "biotools_url": "https://bio.tools/sse-pssm",
+   "last_update": "2021-11-17",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Fold recognition",
+    "Protein secondary structure comparison",
+    "Protein secondary structure prediction",
+    "Protein structure prediction"
+   ],
+   "_select_reason": "text:\\bposition (weight|frequency|specifi",
+   "_identifiers": [
+    "pmid:34320027"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Protein secondary structure prediction; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "uncategorised"
+  },
+  {
    "id": "rldock",
    "name": "RLDOCK",
    "description": "RLDOCK method for predicting RNA-small molecule binding modes",
@@ -6378,6 +7929,58 @@
    "primary_category": "motif-scanning"
   },
   {
+   "id": "Bigram-PGK",
+   "name": "Bigram-PGK",
+   "description": "phosphoglycerylation prediction using the technique of bigram probabilities of position specific scoring matrix",
+   "categories": [],
+   "tier": "core",
+   "homepage": "https://github.com/abelavit/Bigram-PGK",
+   "repo_url": "https://github.com/abelavit/Bigram-PGK",
+   "repo_origin": "recorded",
+   "repo_stars": 2,
+   "repo_pushed": "2019-07-16",
+   "repo_archived": false,
+   "repo_language": "MATLAB",
+   "repo_license": "",
+   "tool_type": [],
+   "topics": [
+    "Protein modifications",
+    "Small molecules",
+    "Proteomics"
+   ],
+   "languages": [
+    "MATLAB"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 23,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2019",
+   "publication": "pmid:31856704",
+   "publication_is_preprint": false,
+   "biotools_id": "Bigram-PGK",
+   "biotools_url": "https://bio.tools/Bigram-PGK",
+   "last_update": "2020-12-05",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "PTM localisation",
+    "Post-translation modification site prediction",
+    "Standardisation and normalisation"
+   ],
+   "_select_reason": "text:\\bposition (weight|frequency|specifi",
+   "_identifiers": [
+    "pmid:31856704"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts protein phosphoglycerylation sites; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "uncategorised"
+  },
+  {
    "id": "genomedata",
    "name": "Genomedata",
    "description": "Genomedata is a format for efficient storage of multiple tracks of numeric data anchored to a genome",
@@ -6547,6 +8150,68 @@
    "_excluded_reason": "Annotates 3' UTRs from sequencing reads, not regulatory elements or transcription factor binding; admitted on EDAM 'Peak calling' alone",
    "featured": "",
    "primary_category": "tfbs-prediction"
+  },
+  {
+   "id": "mamba-seq",
+   "name": "MAmBA",
+   "description": "MAmBA is an analysis pipeline to assess m5C in microRNAs following Bisulfite small RNA sequencing",
+   "categories": [
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/flcvlr/MAmBA",
+   "repo_url": "https://github.com/flcvlr/MAmBA",
+   "repo_origin": "recorded",
+   "repo_stars": 1,
+   "repo_pushed": "2021-04-13",
+   "repo_archived": false,
+   "repo_language": "Shell",
+   "repo_license": "MIT",
+   "tool_type": [
+    "Script",
+    "Workflow"
+   ],
+   "topics": [
+    "Functional, regulatory and non-coding RNA",
+    "RNA-Seq",
+    "Microarray experiment",
+    "Methylated DNA immunoprecipitation",
+    "Gene transcripts"
+   ],
+   "languages": [
+    "Shell",
+    "Perl",
+    "R"
+   ],
+   "license": "MIT",
+   "maturity": "",
+   "cost": "",
+   "citations": 22,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "pmid:33980133",
+   "publication_is_preprint": false,
+   "biotools_id": "mamba-seq",
+   "biotools_url": "https://bio.tools/mamba-seq",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Methylation calling",
+    "Sequence trimming",
+    "miRNA expression analysis",
+    "miRNA target prediction"
+   ],
+   "_select_reason": "text:\\bbisulfite\\b|\\bWGBS\\b|\\bRRBS\\b|\\bme",
+   "_identifiers": [
+    "pmid:33980133"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Assesses m5C in microRNAs, an RNA modification; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "dna-methylation"
   },
   {
    "id": "NeSSie",
@@ -6770,6 +8435,65 @@
    "_excluded_reason": "Focuses on general path-based mining of omics-integrated networks, not specific to regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "MOSClip",
+   "name": "MOSClip",
+   "description": "Topological pathway analysis tool able to integrate multi-omics data",
+   "categories": [
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "https://bioconductor.org/packages/MOSClip",
+   "repo_url": "https://github.com/cavei/MOSClip",
+   "repo_origin": "recorded",
+   "repo_stars": 7,
+   "repo_pushed": "2019-03-27",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Epigenetics",
+    "Molecular interactions, pathways and networks",
+    "Oncology"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "AGPL-3.0",
+   "maturity": "Mature",
+   "cost": "Free of charge",
+   "citations": 20,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.1093/nar/gkz324",
+   "publication_is_preprint": false,
+   "biotools_id": "MOSClip",
+   "biotools_url": "https://bio.tools/MOSClip",
+   "last_update": "2026-09-01",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Expression profile pathway mapping",
+    "Gene methylation analysis",
+    "Post-translation modification site prediction"
+   ],
+   "_select_reason": "operation:Gene methylation analysis",
+   "_identifiers": [
+    "doi:10.1093/nar/gkz324"
+   ],
+   "_registries": {
+    "bioconductor": "https://bioconductor.org/packages/MOSClip"
+   },
+   "_excluded_reason": "Multi-omics pathway survival analysis; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "nucleosome-chromatin"
   },
   {
    "id": "capsnh_kcr",
@@ -7333,6 +9057,172 @@
    "_excluded_reason": "Predicts survival risk from gene expression and mutation data, not regulatory genomics; admitted on EDAM 'Gene regulatory network prediction' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "PSMD",
+   "name": "PSMD",
+   "description": "An extensive database for pan-species microsatellite investigation and marker development",
+   "categories": [],
+   "tier": "core",
+   "homepage": "http://big.cdu.edu.cn/psmd/",
+   "repo_url": "https://github.com/lmdu/psmd",
+   "repo_origin": "recorded",
+   "repo_stars": 0,
+   "repo_pushed": "2019-10-28",
+   "repo_archived": false,
+   "repo_language": "HTML",
+   "repo_license": "MIT",
+   "tool_type": [],
+   "topics": [
+    "DNA polymorphism",
+    "Probes and primers",
+    "Database management",
+    "Agricultural science",
+    "Oncology"
+   ],
+   "languages": [
+    "JavaScript",
+    "Python"
+   ],
+   "license": "MIT",
+   "maturity": "",
+   "cost": "",
+   "citations": 17,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "pmid:31599098",
+   "publication_is_preprint": false,
+   "biotools_id": "PSMD",
+   "biotools_url": "https://bio.tools/PSMD",
+   "last_update": "2020-12-10",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Database search",
+    "Genotyping",
+    "PCR primer design",
+    "Repeat sequence analysis"
+   ],
+   "_select_reason": "text:\\bsequence logo|\\bsequence motifs?\\b",
+   "_identifiers": [
+    "pmid:31599098"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Microsatellite marker database; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "uncategorised"
+  },
+  {
+   "id": "dlocalmotif",
+   "name": "DLocalMotif",
+   "description": "DLocalMotif is a discriminitive motif discovery web service specifically designed to discover local motifs in protein sequences that are aligned relative to a defined sequence landmark",
+   "categories": [
+    "motif-discovery",
+    "motif-scanning"
+   ],
+   "tier": "core",
+   "homepage": "http://bioinf.scmb.uq.edu.au/dlocalmotif/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Sequences"
+   ],
+   "languages": [
+    "Java"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 17,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2013",
+   "publication": "doi:10.1093/bioinformatics/bts654",
+   "publication_is_preprint": false,
+   "biotools_id": "dlocalmotif",
+   "biotools_url": "https://bio.tools/dlocalmotif",
+   "last_update": "2018-12-10",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Motif discovery",
+    "Protein sequence analysis"
+   ],
+   "_select_reason": "text:\\bmotif (discovery|enrichment|scan|s",
+   "_identifiers": [
+    "doi:10.1093/bioinformatics/bts654"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Discovers local motifs in protein sequences; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-discovery"
+  },
+  {
+   "id": "full-parasites",
+   "name": "Full-parasites",
+   "description": "Full-Parasites is a transcriptome database of apicomplexa parasites, which include Plasmodium and Toxoplasma species",
+   "categories": [],
+   "tier": "core",
+   "homepage": "http://fullmal.hgc.jp/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Database portal"
+   ],
+   "topics": [
+    "Gene transcripts",
+    "RNA-Seq",
+    "Gene expression",
+    "Transcriptomics",
+    "Mapping"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 17,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2011",
+   "publication": "pmid:21051343",
+   "publication_is_preprint": false,
+   "biotools_id": "full-parasites",
+   "biotools_url": "https://bio.tools/full-parasites",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Differential gene expression analysis",
+    "Gene expression analysis",
+    "Gene expression profiling",
+    "Sequence tag mapping",
+    "Sequence tagged site (STS) mapping"
+   ],
+   "_select_reason": "text:\\btranscription start site|\\bCAGE\\b",
+   "_identifiers": [
+    "pmid:21051343"
+   ],
+   "_registries": {},
+   "_excluded_reason": "General transcriptome database of apicomplexan parasites; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "uncategorised"
   },
   {
    "id": "MotifAnalyzer-PDZ",
@@ -7962,6 +9852,56 @@
    "primary_category": "grn-inference"
   },
   {
+   "id": "rbscore",
+   "name": "RBscore",
+   "description": "RNA binding score is a web server to predict RNA/DNA binding sites on proteins.",
+   "categories": [],
+   "tier": "core",
+   "homepage": "http://ahsoka.u-strasbg.fr/rbscore/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "DNA binding sites",
+    "Protein binding sites",
+    "Protein properties"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 14,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:27084939",
+   "publication_is_preprint": false,
+   "biotools_id": "rbscore",
+   "biotools_url": "https://bio.tools/rbscore",
+   "last_update": "2024-11-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Prediction and recognition"
+   ],
+   "_select_reason": "text:\\bDNA[- ]binding (site|preference|sp",
+   "_identifiers": [
+    "pmid:27084939"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Predicts RNA/DNA binding residues on proteins, not binding sites in DNA; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "uncategorised"
+  },
+  {
    "id": "LDmotif",
    "name": "LDmotif",
    "description": "Proteome-level assessment of origin, prevalence and function of Leucine-Aspartic Acid (LD) motifs",
@@ -8363,6 +10303,65 @@
    "_excluded_reason": "Database of polyglutamine diseases; called out of scope by both models in the 2026-11-19 scope audit",
    "featured": "",
    "primary_category": "dna-methylation"
+  },
+  {
+   "id": "rppocket",
+   "name": "RPpocket",
+   "description": "An RNA-Protein Intuitive Database with RNA Pocket Topology Resources.",
+   "categories": [
+    "motif-discovery",
+    "motif-databases"
+   ],
+   "tier": "extended",
+   "homepage": "http://zhaoserver.com.cn/RPpocket/RPpocket.html",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Database portal"
+   ],
+   "topics": [
+    "Gene transcripts",
+    "Molecular modelling",
+    "Protein interactions",
+    "Small molecules",
+    "Protein structural motifs and surfaces"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 13,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2022",
+   "publication": "pmid:35805909",
+   "publication_is_preprint": false,
+   "biotools_id": "rppocket",
+   "biotools_url": "https://bio.tools/rppocket",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Protein secondary structure prediction",
+    "RNA binding site prediction",
+    "RNA secondary structure prediction",
+    "Structural motif discovery",
+    "Structure visualisation"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "pmid:35805909"
+   ],
+   "_registries": {},
+   "_excluded_reason": "RNA-protein structure pocket database; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-discovery"
   },
   {
    "id": "casilico",
@@ -8835,6 +10834,122 @@
    "primary_category": "grn-inference"
   },
   {
+   "id": "Episo",
+   "name": "Episo",
+   "description": "quantitative estimation of RNA 5-methylcytosine at isoform level by high-throughput sequencing of RNA treated with bisulfite",
+   "categories": [
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/liujunfengtop/Episo",
+   "repo_url": "https://github.com/liujunfengtop/Episo",
+   "repo_origin": "recorded",
+   "repo_stars": 0,
+   "repo_pushed": "2019-08-28",
+   "repo_archived": false,
+   "repo_language": "Perl",
+   "repo_license": "BSD-2-Clause",
+   "tool_type": [],
+   "topics": [
+    "Gene expression",
+    "RNA",
+    "RNA-Seq",
+    "RNA immunoprecipitation",
+    "Methylated DNA immunoprecipitation"
+   ],
+   "languages": [
+    "Perl",
+    "C"
+   ],
+   "license": "BSD-2-Clause",
+   "maturity": "",
+   "cost": "",
+   "citations": 11,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "pmid:31794005",
+   "publication_is_preprint": false,
+   "biotools_id": "Episo",
+   "biotools_url": "https://bio.tools/Episo",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Bisulfite mapping",
+    "Expression analysis",
+    "PCR primer design",
+    "Quantification"
+   ],
+   "_select_reason": "text:\\bbisulfite\\b|\\bWGBS\\b|\\bRRBS\\b|\\bme",
+   "_identifiers": [
+    "pmid:31794005"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Quantifies RNA m5C, an RNA modification; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "dna-methylation"
+  },
+  {
+   "id": "grafss",
+   "name": "GrAfSS",
+   "description": "A webserver for substructure similarity searching and comparisons in the structures of proteins and RNA.",
+   "categories": [
+    "motif-discovery"
+   ],
+   "tier": "extended",
+   "homepage": "http://mfrlab.org/grafss/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Protein structural motifs and surfaces",
+    "RNA",
+    "Nucleic acid structure analysis",
+    "Small molecules",
+    "Sequence sites, features and motifs"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "Free of charge",
+   "citations": 11,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2022",
+   "publication": "pmid:35639505",
+   "publication_is_preprint": false,
+   "biotools_id": "grafss",
+   "biotools_url": "https://bio.tools/grafss",
+   "last_update": "2024-11-24",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Database search",
+    "Protein structure comparison",
+    "Side chain modelling",
+    "Structural motif discovery",
+    "Visualisation"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [
+    "pmid:35639505"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Substructure similarity search in protein and RNA 3D structures; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-discovery"
+  },
+  {
    "id": "promintools",
    "name": "ProminTools",
    "description": "Shedding light on proteins of unknown function in biomineralization with user friendly tools illustrated using mollusc shell matrix protein sequences",
@@ -9168,6 +11283,58 @@
    "primary_category": "grn-inference"
   },
   {
+   "id": "reptilearn",
+   "name": "ReptiLearn",
+   "description": "ReptiLearn is a Python-based system designed for automated, long-term behavioral experiments in reptiles within their home cage environment",
+   "categories": [],
+   "tier": "core",
+   "homepage": "https://github.com/EvolutionaryNeuralCodingLab/reptiLearn",
+   "repo_url": "https://github.com/EvolutionaryNeuralCodingLab/reptiLearn",
+   "repo_origin": "recorded",
+   "repo_stars": 0,
+   "repo_pushed": "2025-02-24",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "GPL-3.0",
+   "tool_type": [],
+   "topics": [
+    "Zoology",
+    "Proteomics experiment",
+    "Neurobiology",
+    "Physiology",
+    "Machine learning"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 9,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:38422162",
+   "publication_is_preprint": false,
+   "biotools_id": "reptilearn",
+   "biotools_url": "https://bio.tools/reptilearn",
+   "last_update": "2026-01-14",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Quantification"
+   ],
+   "_select_reason": "text:\\btranscription start site|\\bCAGE\\b",
+   "_identifiers": [
+    "pmid:38422162"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Reptile home-cage behavioural experiments; admitted on 'cage'; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "uncategorised"
+  },
+  {
    "id": "bioconductor-epialleler",
    "name": "epialleleR",
    "description": "Epialleles are specific DNA methylation patterns that are mitotically and/or meiotically inherited",
@@ -9329,6 +11496,63 @@
    "_excluded_reason": "Focuses on antibody sequence features and immunoproteins, not regulatory genomics",
    "featured": "",
    "primary_category": "motif-scanning"
+  },
+  {
+   "id": "rew-isa",
+   "name": "REW-ISA",
+   "description": "unveiling local functional blocks in epi-transcriptome profiling data via an RNA expression-weighted iterative signature algorithm",
+   "categories": [
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/cst-cumt/REW-ISA",
+   "repo_url": "https://github.com/cst-cumt/REW-ISA",
+   "repo_origin": "recorded",
+   "repo_stars": 0,
+   "repo_pushed": "2020-12-23",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "",
+   "tool_type": [],
+   "topics": [
+    "Epigenetics",
+    "Gene expression",
+    "RNA",
+    "Molecular interactions, pathways and networks",
+    "Microarray experiment"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 8,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "pmid:33036550",
+   "publication_is_preprint": false,
+   "biotools_id": "rew-isa",
+   "biotools_url": "https://bio.tools/rew-isa",
+   "last_update": "2021-02-06",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Expression analysis",
+    "Gene methylation analysis",
+    "Pathway analysis"
+   ],
+   "_select_reason": "operation:Gene methylation analysis",
+   "_identifiers": [
+    "pmid:33036550"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Finds functional blocks in epitranscriptome (m6A) data; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "nucleosome-chromatin"
   },
   {
    "id": "scan_db",
@@ -10089,6 +12313,65 @@
    "primary_category": "motif-discovery"
   },
   {
+   "id": "cdna-detector",
+   "name": "cDNA-detector",
+   "description": "cDNA-detector is a Python tool for detecting and removing contaminating cDNA from vectors and other sources in DNA-Seq data (ATAC-Seq, ChIP-Seq, WES, etc).",
+   "categories": [
+    "peak-calling"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/rheinbaylab/cDNA-detector",
+   "repo_url": "https://github.com/rheinbaylab/cDNA-detector",
+   "repo_origin": "recorded",
+   "repo_stars": 3,
+   "repo_pushed": "2021-11-05",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "BSD-3-Clause",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Gene transcripts",
+    "Sequencing",
+    "DNA",
+    "Gene expression",
+    "RNA immunoprecipitation"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "BSD-3-Clause",
+   "maturity": "",
+   "cost": "Free of charge (with restrictions)",
+   "citations": 5,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.1186/s12859-021-04529-2",
+   "publication_is_preprint": false,
+   "biotools_id": "cdna-detector",
+   "biotools_url": "https://bio.tools/cdna-detector",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Peak calling",
+    "Read pre-processing",
+    "Variant calling"
+   ],
+   "_select_reason": "text:\\bChIP[- ]?(seq|chip|exo|nexus)\\b|\\b",
+   "_identifiers": [
+    "doi:10.1101/2021.08.11.455962",
+    "doi:10.1186/s12859-021-04529-2"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Removes cDNA contamination from DNA-seq; generic QC; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "peak-calling"
+  },
+  {
    "id": "scour",
    "name": "SCOUR",
    "description": "A stepwise machine learning framework for predicting metabolite-dependent regulatory interactions.",
@@ -10146,6 +12429,62 @@
    "_excluded_reason": "Predicts metabolite-dependent regulatory interactions in metabolic networks, not gene regulatory networks; admitted on EDAM 'Gene regulatory network prediction' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "scask",
+   "name": "scASK",
+   "description": "A novel ensemble framework for classifying cell types based on single-cell RNA-seq data",
+   "categories": [
+    "dna-methylation",
+    "single-cell"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/liubo2358/scASKcmd",
+   "repo_url": "https://github.com/liubo2358/scASKcmd",
+   "repo_origin": "recorded",
+   "repo_stars": 1,
+   "repo_pushed": "2020-11-05",
+   "repo_archived": false,
+   "repo_language": "MATLAB",
+   "repo_license": "",
+   "tool_type": [],
+   "topics": [
+    "RNA-Seq",
+    "Cell biology",
+    "Gene expression",
+    "Cytometry"
+   ],
+   "languages": [
+    "MATLAB"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 5,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "doi:10.1109/jbhi.2021.3050963",
+   "publication_is_preprint": false,
+   "biotools_id": "scask",
+   "biotools_url": "https://bio.tools/scask",
+   "last_update": "2026-11-12",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Dimensionality reduction",
+    "Phasing"
+   ],
+   "_select_reason": "text:\\bDNA methylation|\\bdifferentially m",
+   "_identifiers": [
+    "doi:10.1101/2020.06.07.138271",
+    "doi:10.1109/jbhi.2021.3050963"
+   ],
+   "_registries": {},
+   "_excluded_reason": "scRNA-seq cell type classification; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "dna-methylation"
   },
   {
    "id": "ichromo",
@@ -10669,6 +13008,108 @@
    "primary_category": "grn-inference"
   },
   {
+   "id": "bigmpi4py",
+   "name": "BigMPI4py",
+   "description": "BigMPI4py is a Python module that wraps mpi4py, supporting object sizes beyond this boundary",
+   "categories": [
+    "nucleosome-chromatin",
+    "dna-methylation"
+   ],
+   "tier": "core",
+   "homepage": "https://gitlab.com/alexmascension/bigmpi4py",
+   "repo_url": "https://gitlab.com/alexmascension/bigmpi4py",
+   "repo_origin": "recorded",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Methylated DNA immunoprecipitation",
+    "Epigenetics",
+    "DNA",
+    "Sequence sites, features and motifs"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "GPL-3.0",
+   "maturity": "",
+   "cost": "",
+   "citations": 4,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "pmid:33301409",
+   "publication_is_preprint": false,
+   "biotools_id": "bigmpi4py",
+   "biotools_url": "https://bio.tools/bigmpi4py",
+   "last_update": "2021-02-03",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [],
+   "_select_reason": "text:\\bbisulfite\\b|\\bWGBS\\b|\\bRRBS\\b|\\bme",
+   "_identifiers": [
+    "pmid:33301409"
+   ],
+   "_registries": {},
+   "_excluded_reason": "MPI wrapper for large Python objects; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "nucleosome-chromatin"
+  },
+  {
+   "id": "mice",
+   "name": "Mice-N-Mates",
+   "description": "Mice-N-Mates is a software resource providing tools for studying mouse behaviour in home-cage environments, including automated classification using the Activity Labelling Module (ALM) and modeling using a Global Behaviour Model (GBM)",
+   "categories": [],
+   "tier": "core",
+   "homepage": "https://github.com/michael-camilleri/Mice-N-Mates",
+   "repo_url": "https://github.com/michael-camilleri/Mice-N-Mates",
+   "repo_origin": "recorded",
+   "repo_stars": 0,
+   "repo_pushed": "2024-05-27",
+   "repo_archived": false,
+   "repo_language": "Jupyter Notebook",
+   "repo_license": "GPL-3.0",
+   "tool_type": [],
+   "topics": [
+    "Model organisms",
+    "Mouse clinic",
+    "Data acquisition"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 4,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "pmid:39554493",
+   "publication_is_preprint": false,
+   "biotools_id": "mice",
+   "biotools_url": "https://bio.tools/mice",
+   "last_update": "2026-01-15",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Essential dynamics"
+   ],
+   "_select_reason": "text:\\btranscription start site|\\bCAGE\\b",
+   "_identifiers": [
+    "pmid:39554493"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Mouse home-cage behaviour analysis; admitted on 'cage'; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "uncategorised"
+  },
+  {
    "id": "evoprinter",
    "name": "EvoPrinter",
    "description": "Comparative genomics tool for discovering conserved DNA sequences that are shared among three or more orthologous DNAs.",
@@ -10837,6 +13278,63 @@
    "_excluded_reason": "Focuses on metabolic network reconstruction from Tn-seq and RNA-seq, not regulatory genomics; admitted on EDAM 'Gene regulatory network analysis' alone",
    "featured": "",
    "primary_category": "grn-inference"
+  },
+  {
+   "id": "hgfdb",
+   "name": "HGFDB",
+   "description": "A collective database of helmeted guinea fowl genomics",
+   "categories": [
+    "chromatin-3d"
+   ],
+   "tier": "core",
+   "homepage": "http://hgfdb.ynau.edu.cn/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Database portal"
+   ],
+   "topics": [
+    "DNA polymorphism",
+    "Sequence assembly",
+    "Mapping",
+    "Zoology",
+    "Biological databases"
+   ],
+   "languages": [],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 3,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2021",
+   "publication": "pmid:33417691",
+   "publication_is_preprint": false,
+   "biotools_id": "hgfdb",
+   "biotools_url": "https://bio.tools/hgfdb",
+   "last_update": "2021-03-30",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Essential dynamics",
+    "Genome assembly",
+    "Scaffolding",
+    "Variant calling"
+   ],
+   "_select_reason": "text:\\bchromatin (accessibilit|state|loop",
+   "_identifiers": [
+    "pmid:33417691"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Helmeted guinea fowl genome database; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "chromatin-3d"
   },
   {
    "id": "maga",
@@ -11737,6 +14235,58 @@
    "primary_category": "grn-inference"
   },
   {
+   "id": "mutationmotif",
+   "name": "MutationMotif",
+   "description": "This library provides capabilities for analysis of mutation properties",
+   "categories": [
+    "motif-comparison"
+   ],
+   "tier": "core",
+   "homepage": "https://bitbucket.org/pycogent3/mutationmotif",
+   "repo_url": "https://bitbucket.org/pycogent3/mutationmotif",
+   "repo_origin": "recorded",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Biology"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "",
+   "maturity": "",
+   "cost": "",
+   "citations": 1,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.7287/peerj.preprints.2236v3",
+   "publication_is_preprint": false,
+   "biotools_id": "mutationmotif",
+   "biotools_url": "https://bio.tools/mutationmotif",
+   "last_update": "2018-12-10",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Analysis"
+   ],
+   "_select_reason": "text:\\bsequence logo|\\bsequence motifs?\\b",
+   "_identifiers": [
+    "doi:10.7287/peerj.preprints.2236v3"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Sequence context of mutations; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-comparison"
+  },
+  {
    "id": "mimicdetector",
    "name": "mimicDetector",
    "description": "mimicDetector is a Python/Snakemake k-mer-based pipeline that detects protein-level molecular mimicry between pathogen and host proteomes; it was applied to 17 globally important pathogens and published in Bioinformatics (2026).",
@@ -11789,6 +14339,124 @@
    ],
    "_registries": {},
    "_excluded_reason": "Detects protein-level molecular mimicry between pathogen and host; called out of scope by both models in the 2026-11-19 scope audit",
+   "featured": "",
+   "primary_category": "motif-scanning"
+  },
+  {
+   "id": "ab1lens",
+   "name": "ab1lens",
+   "description": "Browser-based viewer for Sanger sequencing chromatograms in AB1/ABIF and SCF format, and for the .srd raw files of the Nanofor-05 capillary sequencer, converted to ABIF as they open",
+   "categories": [
+    "motif-scanning"
+   ],
+   "tier": "core",
+   "homepage": "https://fishka.bio/ab1lens",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Desktop application",
+    "Web application"
+   ],
+   "topics": [
+    "Sequencing",
+    "Sequence analysis",
+    "Data visualisation"
+   ],
+   "languages": [
+    "TypeScript"
+   ],
+   "license": "Freeware",
+   "maturity": "Mature",
+   "cost": "Free of charge",
+   "citations": 0,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.5281/zenodo.21444547",
+   "publication_is_preprint": false,
+   "biotools_id": "ab1lens",
+   "biotools_url": "https://bio.tools/ab1lens",
+   "last_update": "2026-08-21",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Chromatogram visualisation",
+    "Pairwise sequence alignment",
+    "Reverse complement",
+    "Sequence conversion",
+    "Sequence motif recognition",
+    "Sequence trimming",
+    "Sequencing quality control"
+   ],
+   "_select_reason": "text:\\bmotif (discovery|enrichment|scan|s",
+   "_identifiers": [
+    "doi:10.5281/zenodo.21444547"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Sanger chromatogram viewer; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-scanning"
+  },
+  {
+   "id": "computase",
+   "name": "Computase",
+   "description": "Local Python sequence utilities for nucleotide composition, DNA and RNA reverse complements, NCBI genetic-code translation, six-frame candidate ORF enumeration, and IUPAC motif searches",
+   "categories": [
+    "motif-scanning"
+   ],
+   "tier": "core",
+   "homepage": "https://github.com/madhusudan-kulkarni/computase",
+   "repo_url": "https://github.com/madhusudan-kulkarni/computase",
+   "repo_origin": "recorded",
+   "repo_stars": 0,
+   "repo_pushed": "2026-08-22",
+   "repo_archived": false,
+   "repo_language": "Python",
+   "repo_license": "MIT",
+   "tool_type": [
+    "Library"
+   ],
+   "topics": [
+    "Sequence analysis",
+    "Nucleic acids"
+   ],
+   "languages": [
+    "Python"
+   ],
+   "license": "MIT",
+   "maturity": "Emerging",
+   "cost": "Free of charge",
+   "citations": null,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "",
+   "publication_is_preprint": false,
+   "biotools_id": "computase",
+   "biotools_url": "https://bio.tools/computase",
+   "last_update": "2026-08-11",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "DNA translation",
+    "Reverse complement",
+    "Sequence composition calculation",
+    "Sequence feature detection",
+    "Sequence motif recognition"
+   ],
+   "_select_reason": "text:\\bmotif (discovery|enrichment|scan|s",
+   "_identifiers": [],
+   "_registries": {
+    "pypi": "https://pypi.org/project/computase/"
+   },
+   "_excluded_reason": "General nucleotide sequence utilities; called out of scope by both models in the 2026-11-20 check of the September additions",
    "featured": "",
    "primary_category": "motif-scanning"
   },
@@ -12574,6 +15242,61 @@
    "primary_category": "grn-inference"
   },
   {
+   "id": "novoaligncs",
+   "name": "NovoalignCS",
+   "description": "Tool designed for mapping short reads in color space from the SOLID platform onto a reference genome",
+   "categories": [
+    "dna-methylation"
+   ],
+   "tier": "extended",
+   "homepage": "http://www.novocraft.com/products/novoalign/",
+   "repo_url": "",
+   "repo_origin": "",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Command-line tool"
+   ],
+   "topics": [
+    "Sequence analysis",
+    "RNA-Seq",
+    "Methylated DNA immunoprecipitation"
+   ],
+   "languages": [
+    "C++",
+    "C"
+   ],
+   "license": "Proprietary",
+   "maturity": "",
+   "cost": "",
+   "citations": null,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "",
+   "publication_is_preprint": false,
+   "biotools_id": "novoaligncs",
+   "biotools_url": "https://bio.tools/novoaligncs",
+   "last_update": "2021-04-26",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Methylation analysis",
+    "RNA-Seq analysis",
+    "Sequence alignment analysis"
+   ],
+   "_select_reason": "weak-operation+topic",
+   "_identifiers": [],
+   "_registries": {},
+   "_excluded_reason": "General colour-space short-read aligner; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "dna-methylation"
+  },
+  {
    "id": "ctdpathsim",
    "name": "CTDPathSim",
    "description": "The R package CTDPathSim is a computational pipeline to compute similarity scores between patient samples and cell lines using a pathway activity-based approach",
@@ -12847,6 +15570,58 @@
    "primary_category": "regulatory-elements"
   },
   {
+   "id": "bioconductor-adimpute",
+   "name": "ADImpute",
+   "description": "Single-cell RNA sequencing (scRNA-seq) methods are typically unable to quantify the expression levels of all genes in a cell, creating a need for the computational prediction of missing values (\u2018dropout imputation\u2019)",
+   "categories": [
+    "grn-inference",
+    "single-cell"
+   ],
+   "tier": "core",
+   "homepage": "https://bioconductor.org/packages/ADImpute",
+   "repo_url": "https://github.com/anacarolinaleote/ADImpute",
+   "repo_origin": "inferred",
+   "repo_stars": null,
+   "repo_pushed": "",
+   "repo_archived": null,
+   "repo_language": "",
+   "repo_license": "",
+   "tool_type": [
+    "Library",
+    "Command-line tool"
+   ],
+   "topics": [],
+   "languages": [
+    "R"
+   ],
+   "license": "GPL-3.0",
+   "maturity": "",
+   "cost": "",
+   "citations": null,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "",
+   "publication": "doi:10.18129/B9.bioc.ADImpute",
+   "publication_is_preprint": false,
+   "biotools_id": "bioconductor-adimpute",
+   "biotools_url": "https://bio.tools/bioconductor-adimpute",
+   "last_update": "2026-09-01",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [],
+   "_select_reason": "text:\\bgene regulatory network|\\bregulato",
+   "_identifiers": [
+    "doi:10.18129/B9.bioc.ADImpute"
+   ],
+   "_registries": {
+    "bioconductor": "https://bioconductor.org/packages/ADImpute"
+   },
+   "_excluded_reason": "Dropout imputation for scRNA-seq; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "grn-inference"
+  },
+  {
    "id": "bioconductor-methylscaper",
    "name": "methylscaper",
    "description": "methylscaper is an R package for processing and visualizing data jointly profiling methylation and chromatin accessibility (MAPit, NOMe-seq, scNMT-seq, nanoNOMe, etc.)",
@@ -12895,6 +15670,63 @@
    "_excluded_reason": "duplicate bio.tools registration of methylscaper",
    "featured": "",
    "primary_category": "nucleosome-chromatin"
+  },
+  {
+   "id": "Dynalogo",
+   "name": "Dynalogo",
+   "description": "Interactive sequence logo with dynamic thresholding of matched quantitative proteomic data",
+   "categories": [
+    "motif-comparison"
+   ],
+   "tier": "core",
+   "homepage": "https://dynalogo.cam.uchc.edu",
+   "repo_url": "https://github.com/lafontaine-uchc/dynalogo",
+   "repo_origin": "recorded",
+   "repo_stars": 0,
+   "repo_pushed": "2019-10-07",
+   "repo_archived": false,
+   "repo_language": "R",
+   "repo_license": "GPL-3.0",
+   "tool_type": [
+    "Web application"
+   ],
+   "topics": [
+    "Small molecules",
+    "Proteomics",
+    "Sequence analysis",
+    "Microarray experiment"
+   ],
+   "languages": [
+    "R"
+   ],
+   "license": "GPL-3.0",
+   "maturity": "",
+   "cost": "",
+   "citations": 0,
+   "citation_note": "",
+   "citations_total": null,
+   "citations_papers": null,
+   "year": "2020",
+   "publication": "pmid:31609429",
+   "publication_is_preprint": false,
+   "biotools_id": "Dynalogo",
+   "biotools_url": "https://bio.tools/Dynalogo",
+   "last_update": "2020-12-25",
+   "source": "bio.tools",
+   "tags": [],
+   "_operations": [
+    "Filtering",
+    "Quantification",
+    "Visualisation"
+   ],
+   "_select_reason": "text:\\bsequence logo|\\bsequence motifs?\\b",
+   "_identifiers": [
+    "pmid:31609429"
+   ],
+   "_registries": {},
+   "_excluded_reason": "Sequence logos for quantitative proteomics data; called out of scope by both models in the 2026-11-20 check of the September additions",
+   "featured": "",
+   "primary_category": "motif-comparison"
   },
   {
    "id": "bioconductor-spatzie",

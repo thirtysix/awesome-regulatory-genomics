@@ -1,11 +1,11 @@
 # Awesome Regulatory Genomics
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Tools](https://img.shields.io/badge/tools-3101-blue)](https://thirtysix.github.io/awesome-regulatory-genomics/) [![License: CC BY 4.0](https://img.shields.io/badge/data-CC--BY--4.0-lightgrey)](LICENSE-DATA) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21755613.svg)](https://doi.org/10.5281/zenodo.21755613) [![Updated](https://img.shields.io/badge/updated-2026--11--20-brightgreen)](#)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Tools](https://img.shields.io/badge/tools-3050-blue)](https://thirtysix.github.io/awesome-regulatory-genomics/) [![License: CC BY 4.0](https://img.shields.io/badge/data-CC--BY--4.0-lightgrey)](LICENSE-DATA) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21755613.svg)](https://doi.org/10.5281/zenodo.21755613) [![Updated](https://img.shields.io/badge/updated-2026--11--20-brightgreen)](#)
 
 A catalog of tools, databases and methods for **transcription-factor binding, sequence motifs, regulatory elements, chromatin and gene-regulatory networks**.
 
 <p align="center">
-  <a href="https://thirtysix.github.io/awesome-regulatory-genomics/"><img alt="Open the interactive catalog" src="https://img.shields.io/badge/Open_the_interactive_catalog-search%2C_filter_and_chart_3101_tools_%E2%86%92-1f6feb?style=for-the-badge"></a>
+  <a href="https://thirtysix.github.io/awesome-regulatory-genomics/"><img alt="Open the interactive catalog" src="https://img.shields.io/badge/Open_the_interactive_catalog-search%2C_filter_and_chart_3050_tools_%E2%86%92-1f6feb?style=for-the-badge"></a>
 </p>
 
 <a href="https://thirtysix.github.io/awesome-regulatory-genomics/"><picture>
@@ -13,7 +13,7 @@ A catalog of tools, databases and methods for **transcription-factor binding, se
   <img alt="The interactive catalog: category filters, charts of publication year, maintenance, stars and citations, and the searchable table" src="docs/screenshots/catalog-light.png">
 </picture></a>
 
-**[Browse and search all 3101 tools →](https://thirtysix.github.io/awesome-regulatory-genomics/)**. Filter by category, tool type, language, repository activity, and per column by name, description, links, package availability, stars, citations and year. The panel above the table charts publication year, repository activity, citations and stars **for whatever is currently filtered**, so "when were the peak callers written, and are they still maintained" is one click rather than a download.
+**[Browse and search all 3050 tools →](https://thirtysix.github.io/awesome-regulatory-genomics/)**. Filter by category, tool type, language, repository activity, and per column by name, description, links, package availability, stars, citations and year. The panel above the table charts publication year, repository activity, citations and stars **for whatever is currently filtered**, so "when were the peak callers written, and are they still maintained" is one click rather than a download.
 
 <details><summary>The same view filtered to peak calling, where every chart follows the filter</summary>
 
@@ -33,25 +33,25 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 
 ## Contents
 
-- [Motif discovery](#motif-discovery), 249 tools
-- [Motif scanning & enrichment](#motif-scanning--enrichment), 214 tools
-- [Motif comparison & visualisation](#motif-comparison--visualisation), 56 tools
-- [Motif & TF databases](#motif--tf-databases), 119 tools
-- [TFBS prediction](#tfbs-prediction), 708 tools
+- [Motif discovery](#motif-discovery), 245 tools
+- [Motif scanning & enrichment](#motif-scanning--enrichment), 210 tools
+- [Motif comparison & visualisation](#motif-comparison--visualisation), 49 tools
+- [Motif & TF databases](#motif--tf-databases), 118 tools
+- [TFBS prediction](#tfbs-prediction), 707 tools
 - [Promoter & enhancer prediction](#promoter--enhancer-prediction), 546 tools
 - [Reporter assays](#reporter-assays), 14 tools
 - [Footprinting](#footprinting), 58 tools
-- [Peak calling](#peak-calling), 573 tools
+- [Peak calling](#peak-calling), 572 tools
 - [Peak annotation & differential binding](#peak-annotation--differential-binding), 100 tools
 - [ChIP/ATAC data resources](#chipatac-data-resources), 132 tools
-- [Gene regulatory networks](#gene-regulatory-networks), 539 tools
+- [Gene regulatory networks](#gene-regulatory-networks), 538 tools
 - [Regulatory variant effect](#regulatory-variant-effect), 145 tools
-- [Molecular QTL](#molecular-qtl), 135 tools
-- [Nucleosome & chromatin state](#nucleosome--chromatin-state), 487 tools
+- [Molecular QTL](#molecular-qtl), 134 tools
+- [Nucleosome & chromatin state](#nucleosome--chromatin-state), 478 tools
 - [Histone modifications](#histone-modifications), 65 tools
-- [3D genome & chromatin interactions](#3d-genome--chromatin-interactions), 259 tools
-- [DNA methylation](#dna-methylation), 484 tools
-- [Single-cell regulatory genomics](#single-cell-regulatory-genomics), 252 tools
+- [3D genome & chromatin interactions](#3d-genome--chromatin-interactions), 257 tools
+- [DNA methylation](#dna-methylation), 464 tools
+- [Single-cell regulatory genomics](#single-cell-regulatory-genomics), 250 tools
 - [Comparative & evolutionary](#comparative--evolutionary), 51 tools
 - [How this list is built](#how-this-list-is-built)
 - [Coverage and known gaps](#coverage-and-known-gaps)
@@ -72,7 +72,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[RSAT suite](http://rsat.eu)**: Long-running suite covering matrix scanning, comparison and enrichment
   <sub>[bio.tools](https://bio.tools/rsat) · [paper](https://pubmed.ncbi.nlm.nih.gov/10641039/) · `180 cites`</sub>
 
-<sub>[+ 244 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-discovery)</sub>
+<sub>[+ 240 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-discovery)</sub>
 
 ## Motif scanning & enrichment
 
@@ -89,13 +89,13 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[motifmatchr](https://bioconductor.org/packages/motifmatchr/)**: Fast motif matching over large genomic range sets
   <sub>[code](https://github.com/GreenleafLab/motifmatchr) · [paper](https://doi.org/10.18129/B9.bioc.motifmatchr) · `49 stars`</sub>
 
-<sub>[+ 209 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-scanning)</sub>
+<sub>[+ 205 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-scanning)</sub>
 
 ## Motif comparison & visualisation
 
 *Comparing, clustering, aligning and drawing motifs and logos.*
 
-<sub>[56 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-comparison)</sub>
+<sub>[49 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-comparison)</sub>
 
 ## Motif & TF databases
 
@@ -114,7 +114,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[UniBind](https://unibind.uio.no/)**: TFBS predictions restricted to ChIP-seq-supported, high-confidence sites
   <sub>[code](https://github.com/UniBind/UniBind) · [bio.tools](https://bio.tools/unibind) · [paper](https://doi.org/10.1186/s12864-021-07760-6) · `117 cites`</sub>
 
-<sub>[+ 113 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-databases)</sub>
+<sub>[+ 112 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=motif-databases)</sub>
 
 ## TFBS prediction
 
@@ -139,7 +139,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[UniBind](https://unibind.uio.no/)**: TFBS predictions restricted to ChIP-seq-supported, high-confidence sites
   <sub>[code](https://github.com/UniBind/UniBind) · [bio.tools](https://bio.tools/unibind) · [paper](https://doi.org/10.1186/s12864-021-07760-6) · `117 cites`</sub>
 
-<sub>[+ 699 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=tfbs-prediction)</sub>
+<sub>[+ 698 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=tfbs-prediction)</sub>
 
 ## Promoter & enhancer prediction
 
@@ -186,7 +186,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[Genrich](https://github.com/jsh58/Genrich)**: Peak caller with replicate handling and an ATAC mode
   <sub>[code](https://github.com/jsh58/Genrich) · `203 stars`</sub>
 
-<sub>[+ 569 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=peak-calling)</sub>
+<sub>[+ 568 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=peak-calling)</sub>
 
 ## Peak annotation & differential binding
 
@@ -218,7 +218,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[pySCENIC](https://github.com/aertslab/pySCENIC)**: Fast implementation of SCENIC
   <sub>[code](https://github.com/aertslab/pySCENIC) · [paper](https://doi.org/10.1038/s41596-020-0336-2) · `628 stars | 1,579 cites`</sub>
 
-<sub>[+ 537 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=grn-inference)</sub>
+<sub>[+ 536 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=grn-inference)</sub>
 
 ## Regulatory variant effect
 
@@ -230,7 +230,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 
 *eQTL, caQTL and related mapping of variants to regulatory phenotypes.*
 
-<sub>[135 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=molecular-qtl)</sub>
+<sub>[134 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=molecular-qtl)</sub>
 
 ## Nucleosome & chromatin state
 
@@ -239,7 +239,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[ReMap](https://remap.univ-amu.fr/)**: Large-scale atlas of regulatory regions from public DNA-binding experiments
   <sub>[bio.tools](https://bio.tools/inserm-remap) · [paper](https://pubmed.ncbi.nlm.nih.gov/34751401/) · `505 cites, 1,070 across 4 papers`</sub>
 
-<sub>[+ 486 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=nucleosome-chromatin)</sub>
+<sub>[+ 477 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=nucleosome-chromatin)</sub>
 
 ## Histone modifications
 
@@ -251,13 +251,13 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 
 *Hi-C, HiChIP and ChIA-PET; loops, TADs, compartments and enhancer-promoter contacts.*
 
-<sub>[259 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=chromatin-3d)</sub>
+<sub>[257 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=chromatin-3d)</sub>
 
 ## DNA methylation
 
 *Methylation calling, differential methylation and methylome resources.*
 
-<sub>[484 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=dna-methylation)</sub>
+<sub>[464 tools in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=dna-methylation)</sub>
 
 ## Single-cell regulatory genomics
 
@@ -266,7 +266,7 @@ It builds on [bio.tools](https://bio.tools), the ELIXIR registry, which is what 
 - **[pySCENIC](https://github.com/aertslab/pySCENIC)**: Fast implementation of SCENIC
   <sub>[code](https://github.com/aertslab/pySCENIC) · [paper](https://doi.org/10.1038/s41596-020-0336-2) · `628 stars | 1,579 cites`</sub>
 
-<sub>[+ 251 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=single-cell)</sub>
+<sub>[+ 249 more in this category →](https://thirtysix.github.io/awesome-regulatory-genomics/?category=single-cell)</sub>
 
 ## Comparative & evolutionary
 
@@ -317,14 +317,14 @@ Two design decisions are worth stating, because they are where most tool tables 
 
 ## Coverage and known gaps
 
-- **3101 tools**: 2398 harvested from bio.tools, 703 added by hand because bio.tools does not index them.
-- **1598 (52%) have a resolvable source repository.** bio.tools rarely records one directly, so repositories are also recovered from Bioconductor, CRAN and PyPI metadata, from bioconda recipes and from links on the tool's own homepage. Every candidate is validated against the tool's description before it is used: matching on name alone resolves MEME to a meme generator and MEDUSA to a genome scaffolder that merely shares the name. Near-misses are listed in [`docs/repo-review.md`](docs/repo-review.md) rather than applied. Publication links get the same treatment in [`docs/link-check.md`](docs/link-check.md), which records every preprint upgraded to its published version and every DOI that does not resolve.
+- **3050 tools**: 2347 harvested from bio.tools, 703 added by hand because bio.tools does not index them.
+- **1573 (52%) have a resolvable source repository.** bio.tools rarely records one directly, so repositories are also recovered from Bioconductor, CRAN and PyPI metadata, from bioconda recipes and from links on the tool's own homepage. Every candidate is validated against the tool's description before it is used: matching on name alone resolves MEME to a meme generator and MEDUSA to a genome scaffolder that merely shares the name. Near-misses are listed in [`docs/repo-review.md`](docs/repo-review.md) rather than applied. Publication links get the same treatment in [`docs/link-check.md`](docs/link-check.md), which records every preprint upgraded to its published version and every DOI that does not resolve.
 
-**If you maintain a tool listed here and its link is wrong, please say so.** Of the 1598 links shown, 1235 are recorded upstream, 255 are hand-verified and 108 are *inferred* from a homepage or a GitHub search. Inferred links are marked with a dotted underline on the [catalog site](https://thirtysix.github.io/awesome-regulatory-genomics/) and carry a one-click report button; there are [issue templates](.github/ISSUE_TEMPLATE) for a wrong repository and for a wrong category, description or scope decision. Correcting the entry at [bio.tools](https://bio.tools) instead fixes it here on the next refresh, and for every other consumer of that registry.
-- **1942 (63%) have a website of their own**, meaning a project page, web server or database front end that is not just their source repository. The rest live on a code host alone. The catalog site shows this as a sortable *Site* column, so "web-only resource" and "code, no documentation site" are both answerable questions.
-- **587 can be installed from a package registry** (Bioconductor, CRAN, PyPI, conda or Docker), shown as a sortable *Install* column. "Can I install this today?" is a more useful maintenance signal than a star count, and it is not a question bio.tools answers. A package is only linked when its description agrees with the tool's, never on a matching name: bioconda's `medusa` is a genome scaffolder, and this catalog's MEDUSA is a motif model.
+**If you maintain a tool listed here and its link is wrong, please say so.** Of the 1573 links shown, 1211 are recorded upstream, 255 are hand-verified and 107 are *inferred* from a homepage or a GitHub search. Inferred links are marked with a dotted underline on the [catalog site](https://thirtysix.github.io/awesome-regulatory-genomics/) and carry a one-click report button; there are [issue templates](.github/ISSUE_TEMPLATE) for a wrong repository and for a wrong category, description or scope decision. Correcting the entry at [bio.tools](https://bio.tools) instead fixes it here on the next refresh, and for every other consumer of that registry.
+- **1908 (63%) have a website of their own**, meaning a project page, web server or database front end that is not just their source repository. The rest live on a code host alone. The catalog site shows this as a sortable *Site* column, so "web-only resource" and "code, no documentation site" are both answerable questions.
+- **580 can be installed from a package registry** (Bioconductor, CRAN, PyPI, conda or Docker), shown as a sortable *Install* column. "Can I install this today?" is a more useful maintenance signal than a star count, and it is not a question bio.tools answers. A package is only linked when its description agrees with the tool's, never on a matching name: bioconda's `medusa` is a genome scaffolder, and this catalog's MEDUSA is a motif model.
 - **141 links are known to be dead** and are struck through on the catalog site rather than quietly left to disappoint. Every homepage is checked (`make check-links`), which matters because nearly half this catalog has no repository, only a homepage, and academic URLs rot. Only a 404 or 410 counts: a timeout is as often a slow institutional host as a departed one, and 429 means the server is up and busy. The full grading is in [`docs/homepage-check.md`](docs/homepage-check.md).
-- **1991 have a publication year**, recovered from OpenAlex where the registry did not record one.
+- **1962 have a publication year**, recovered from OpenAlex where the registry did not record one.
 - **18 tools are featured** in the curated sections above; the rest are in the [full catalog](https://thirtysix.github.io/awesome-regulatory-genomics/).
 
 Honest limitations:

@@ -694,6 +694,57 @@ exclude:
   bayesmotif: Discovers protein sorting motifs; called out of scope by both models in the 2026-11-19 scope audit
   ctdpathsim: Pathway-activity similarity between samples; called out of scope by both models in the 2026-11-19 scope audit
   webgmap: General cDNA-to-genome alignment and gene annotation; called out of scope by both models in the 2026-11-19 scope audit
+  Bigram-PGK: Predicts protein phosphoglycerylation sites; called out of scope by both models in the 2026-11-20 check of the September additions
+  Dynalogo: Sequence logos for quantitative proteomics data; called out of scope by both models in the 2026-11-20 check of the September additions
+  dlocalmotif: Discovers local motifs in protein sequences; called out of scope by both models in the 2026-11-20 check of the September additions
+  fire-pro: Motif discovery in protein sequences; called out of scope by both models in the 2026-11-20 check of the September additions
+  grafss: Substructure similarity search in protein and RNA 3D structures; called out of scope by both models in the 2026-11-20 check of the September additions
+  ismp-grey: Classifies secretory proteins of the malaria parasite; called out of scope by both models in the 2026-11-20 check of the September additions
+  jassa: Predicts protein SUMOylation sites; called out of scope by both models in the 2026-11-20 check of the September additions
+  logobar: Protein sequence logo viewer; called out of scope by both models in the 2026-11-20 check of the September additions
+  nadbinder: Predicts NAD-interacting residues in proteins; called out of scope by both models in the 2026-11-20 check of the September additions
+  pombase_motif_search: Searches the PomBase protein set for a motif; called out of scope by both models in the 2026-11-20 check of the September additions
+  protein_sequence_logos: Protein alignment sequence logos; called out of scope by both models in the 2026-11-20 check of the September additions
+  raaclogo: Sequence logos from reduced amino acid clusters; called out of scope by both models in the 2026-11-20 check of the September additions
+  sse-pssm: Protein secondary structure prediction; called out of scope by both models in the 2026-11-20 check of the September additions
+  rbscore: Predicts RNA/DNA binding residues on proteins, not binding sites in DNA; called out of scope by both models in the 2026-11-20 check of the September additions
+  rppocket: RNA-protein structure pocket database; called out of scope by both models in the 2026-11-20 check of the September additions
+  Episo: Quantifies RNA m5C, an RNA modification; called out of scope by both models in the 2026-11-20 check of the September additions
+  hsm6ap: Predicts RNA m6A sites, an RNA modification; called out of scope by both models in the 2026-11-20 check of the September additions
+  mamba-seq: Assesses m5C in microRNAs, an RNA modification; called out of scope by both models in the 2026-11-20 check of the September additions
+  merantk: Toolkit for methylated RNA (MeRIP) data, an RNA modification; called out of scope by both models in the 2026-11-20 check of the September additions
+  radar-rna: Differential MeRIP-seq analysis, an RNA modification; called out of scope by both models in the 2026-11-20 check of the September additions
+  rew-isa: Finds functional blocks in epitranscriptome (m6A) data; called out of scope by both models in the 2026-11-20 check of the September additions
+  snoscan: Finds C/D box snoRNA genes; RNA gene finding; called out of scope by both models in the 2026-11-20 check of the September additions
+  PSMD: Microsatellite marker database; called out of scope by both models in the 2026-11-20 check of the September additions
+  ab1lens: Sanger chromatogram viewer; called out of scope by both models in the 2026-11-20 check of the September additions
+  bgd: Bovine genome database; called out of scope by both models in the 2026-11-20 check of the September additions
+  bigmpi4py: MPI wrapper for large Python objects; called out of scope by both models in the 2026-11-20 check of the September additions
+  bioconductor-adimpute: Dropout imputation for scRNA-seq; called out of scope by both models in the 2026-11-20 check of the September additions
+  bioconductor-rnaagecalc: Transcriptional age predictor from RNA-seq; called out of scope by both models in the 2026-11-20 check of the September additions
+  cagecavitycalc_ic_i3: Computes cavity size of molecular cages (chemistry); admitted on 'CAGE'; called out of scope by both models in the 2026-11-20 check of the September additions
+  cdna-detector: Removes cDNA contamination from DNA-seq; generic QC; called out of scope by both models in the 2026-11-20 check of the September additions
+  computase: General nucleotide sequence utilities; called out of scope by both models in the 2026-11-20 check of the September additions
+  correlogo: 3D sequence logos of covariation in RNA/DNA alignments; called out of scope by both models in the 2026-11-20 check of the September additions
+  e-crisp: CRISPR guide RNA design; called out of scope by both models in the 2026-11-20 check of the September additions
+  entrez_gene: General NCBI gene database; called out of scope by both models in the 2026-11-20 check of the September additions
+  full-parasites: General transcriptome database of apicomplexan parasites; called out of scope by both models in the 2026-11-20 check of the September additions
+  genesetcluster: Summarises gene-set analysis results; called out of scope by both models in the 2026-11-20 check of the September additions
+  ggmsa: Multiple sequence alignment visualisation; called out of scope by both models in the 2026-11-20 check of the September additions
+  hgfdb: Helmeted guinea fowl genome database; called out of scope by both models in the 2026-11-20 check of the September additions
+  hicbin: Metagenomic binning with Hi-C; assembly, not the 3D genome; called out of scope by both models in the 2026-11-20 check of the September additions
+  mice: Mouse home-cage behaviour analysis; admitted on 'cage'; called out of scope by both models in the 2026-11-20 check of the September additions
+  mutationmotif: Sequence context of mutations; called out of scope by both models in the 2026-11-20 check of the September additions
+  mvda: Generic multi-omics data integration; called out of scope by both models in the 2026-11-20 check of the September additions
+  novoalign: General short-read aligner; called out of scope by both models in the 2026-11-20 check of the September additions
+  novoaligncs: General colour-space short-read aligner; called out of scope by both models in the 2026-11-20 check of the September additions
+  omicsprint: Cross-omic sample fingerprinting; called out of scope by both models in the 2026-11-20 check of the September additions
+  orfik: Ribo-seq and translation feature analysis; called out of scope by both models in the 2026-11-20 check of the September additions
+  reptilearn: Reptile home-cage behavioural experiments; admitted on 'cage'; called out of scope by both models in the 2026-11-20 check of the September additions
+  scask: scRNA-seq cell type classification; called out of scope by both models in the 2026-11-20 check of the September additions
+  subtype-gan: Multi-omics cancer subtyping; called out of scope by both models in the 2026-11-20 check of the September additions
+  uncalled: Targeted nanopore sequencing by real-time signal mapping; called out of scope by both models in the 2026-11-20 check of the September additions
+  MOSClip: Multi-omics pathway survival analysis; called out of scope by both models in the 2026-11-20 check of the September additions
 publications:
   ep3: pmid:18096745
   pyPINTS: ''
