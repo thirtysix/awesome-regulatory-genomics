@@ -2,7 +2,7 @@
 # build.py merges this BELOW curation/overlay.yaml, so any hand-written
 # correction always wins. Review before trusting; promote what you agree
 # with into overlay.yaml, which is never overwritten.
-# model: deepseek-ai/DeepSeek-V4-Flash  jobs: categorise,describe,verify-scope
+# model: deepseek-ai/DeepSeek-V4-Flash  jobs: categorise,verify-scope
 
 _processed:
   categorise:
@@ -4806,46 +4806,72 @@ _processed:
   verify-scope:
   - 3DGV
   - ACCOST
+  - Bigram-PGK
   - BioSwitch
   - DLO_Hi-C
   - DNA_Rchitect
   - Dr.seq2
+  - Dynalogo
+  - Episo
   - FreeHi-C
   - GOPHER
   - HiCNAtra
   - HiCNN
   - HiCeekR
   - IDDomainSpotter
+  - MOSClip
   - Meffil
+  - PSMD
   - PathwayCommons_SPARQL_endpoint
+  - PlaNET
+  - QTLpoly
   - REPIC
+  - R_qtl2
   - SALSA
   - SCOM
+  - Scan
   - SilkDB_3.0
   - StanEx1
   - TRI_tool
+  - ab1lens
   - aging-atlas
   - allenricher
+  - animalqtldb
   - artdeco
   - ashic
   - atlasxploretm
   - bacon
   - bat
   - bcbio-nextgen
+  - bgd
   - bhi-cect
+  - bigmpi4py
   - bij
+  - bioconductor-adimpute
+  - bioconductor-deconvr
   - bioconductor-epidish
+  - bioconductor-geotcgadata
+  - bioconductor-pagerank
   - bioconductor-rifi
+  - bioconductor-rnaagecalc
+  - bioconductor-scdblfinder
+  - bioconductor-seqtometry
   - biolqm
   - bioword
   - bpforms
+  - cagecavitycalc_ic_i3
+  - caomicsv
   - cat_e
+  - cdna-detector
+  - cgga
   - champ
   - chip-seq-analysis
   - coliformer
   - comeback
   - comet_visualisation
+  - computase
   - coolpuppy
+  - correlogo
   - coverageview
   - covnorm
   - cpg_transformer
@@ -4854,114 +4880,175 @@ _processed:
   - csynth
   - d-mirt
   - dact
+  - damsel
   - dbgap
   - dchic
   - ddpc
   - derfinder
   - diffgr
   - discovery_environment
+  - dlocalmotif
   - dorina
+  - dosurvive
   - drivergroup
   - driverpower
+  - e-crisp
+  - ebv_gcr
   - enhic
+  - entrez_gene
   - epinexus
   - epivisr
   - erma
   - escdb
   - esshi-c
   - ewas_open_platform
+  - fc-r2
   - fccac
   - fgviewer
+  - fire-pro
   - firecaller
   - fithic-py
   - flyterminalia
+  - full-parasites
   - gdcrnatools
   - gdesigner
   - genepalette
   - geneset2mirna
+  - genesetcluster
+  - ggmsa
   - giloop
   - gm_gcn
   - gpcr-sas
+  - grafss
+  - grit
   - grok
   - haforest
+  - hgfdb
   - hi-c_aggregate
   - hicGAN
+  - hicbin
   - hicenterprise
   - hicexplorer
   - hichap
   - hicrayon
+  - hicres
   - hicube
   - hicup
   - hifi
   - hisif
   - hlungdb
+  - hsm6ap
   - idbp-dep
+  - idog
   - iepicas-dl
   - igliosub
+  - incromap
   - instaGRAAL
+  - intersim
   - ioda
+  - ismp-grey
+  - jassa
   - les
   - linnorm
   - lncecell
   - lncrna
   - lncrnadb
+  - logobar
   - longgenedb
   - magia2
   - malacoda
+  - mamba-seq
   - maracas
+  - mbqtl
   - mea
+  - merantk
   - miRDRN
+  - mice
+  - microtss
   - minepath
   - mirage
   - mirstart_20
   - mirvestigator
+  - mountainClimber
   - mouse_genome_informatics
   - msdb_h
   - multimm
   - mustard
+  - mutationmotif
+  - mvda
+  - nadbinder
   - ngs-qc_generator
+  - novoalign
+  - novoaligncs
   - numbat-multiome
+  - omicsprint
+  - oncodb
   - oncoenrichr
   - onto-tools
   - orchestrating_chromosome_conformation
+  - orfik
   - p6ma
   - pareidolia
   - peakhood
   - peril
   - phasetank
   - pipipes
+  - piranha-peak
   - pluto_bio
   - polya-dg
+  - pombase_motif_search
+  - princess_snv
+  - protein_sequence_logos
   - proteomirexpress
   - r-loopbase
   - r_spider
+  - raaclogo
+  - radar-rna
+  - randomize
   - rbioapi
+  - rbscore
   - reactr
   - renco
+  - reptilearn
   - researchtools_dna_sequence_toolkit
+  - rew-isa
   - ricepilaf
   - rlbase
   - rm2target
+  - rppocket
   - salad
   - sanpolya
   - sbgn_bricks
   - scamace
+  - scask
   - scdec-hi-c
   - sclc
+  - seq2logo
+  - seq2pathway
   - sequence_searcher
   - sigprofilertopography
   - skipper
   - smoothie
   - snapfish
   - snapper
+  - snoscan
   - spechap
+  - spliceplot
+  - sqtlseeker
+  - sse-pssm
+  - subtype-gan
   - survivalmeth
+  - svinterpreter
+  - swam
   - tadbd
   - tadreg
   - tcbf
   - tcgabiolinks
+  - tcgabiolinksgui
+  - tdbasedufe
   - timirgen
   - tlsea
+  - tmle.npvi
   - to_ast
   - toppcluster
   - transcrispr
@@ -4969,9 +5056,12 @@ _processed:
   - transsynw
   - transtermhp
   - trdistiller
+  - trim_galore
   - triplexfpp
   - triplexicon
+  - uncalled
   - viennngs
+  - viralcc
   - virhostlncr
   - yahs
 admitted_out_of_scope:
@@ -5769,6 +5859,14 @@ admitted_out_of_scope:
     runs: 6
     unanimous: true
 categories:
+  3DChrom:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
   3DGV:
     categories: []
     confidence: high
@@ -5868,6 +5966,14 @@ categories:
     - tfbs-prediction
     - nucleosome-chromatin
     - single-cell
+  AlphaBeta:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   ApicoTFdb:
     categories:
     - motif-databases
@@ -5876,6 +5982,14 @@ categories:
     was:
     - motif-databases
     - tfbs-prediction
+  BIRD:
+    categories:
+    - reporter-assays
+    confidence: high
+    in_scope: true
+    was:
+    - reporter-assays
+    - regulatory-variants
   BSGatlas:
     audited: true
     categories:
@@ -5884,6 +5998,14 @@ categories:
     in_scope: true
     was:
     - tfbs-prediction
+  BatMeth2:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   BayesPI-BAR2:
     audited: true
     categories:
@@ -5893,6 +6015,19 @@ categories:
     in_scope: true
     was:
     - tfbs-prediction
+  BiSpark:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  Bigram-PGK:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
   BindSpace:
     audited: true
     categories:
@@ -5902,6 +6037,14 @@ categories:
     was:
     - tfbs-prediction
     - peak-calling
+  BioMethyl:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   BioSwitch:
     categories: []
     confidence: high
@@ -5978,6 +6121,14 @@ categories:
     - tfbs-prediction
     - peak-calling
     - nucleosome-chromatin
+  Cis-mQTL-mapping-protocol-for-methylome:
+    categories:
+    - molecular-qtl
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
+    - dna-methylation
   ClinTAD:
     audited: true
     categories:
@@ -5986,6 +6137,14 @@ categories:
     in_scope: true
     was:
     - tfbs-prediction
+  CpGtools:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   Cropper:
     categories: []
     confidence: high
@@ -6014,6 +6173,24 @@ categories:
     was:
     - peak-calling
     - nucleosome-chromatin
+  DNAm-age-predictor:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  DNMIVD:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - molecular-qtl
+    - nucleosome-chromatin
+    - dna-methylation
   Dr.seq2:
     categories: []
     confidence: high
@@ -6021,6 +6198,12 @@ categories:
     was:
     - nucleosome-chromatin
     - single-cell
+  Dynalogo:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-comparison
   EPEE:
     categories:
     - grn-inference
@@ -6035,6 +6218,22 @@ categories:
     in_scope: true
     was:
     - tfbs-prediction
+  EWAS:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+  EWAS_Data_Hub:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - dna-methylation
   EnhancerDB:
     categories:
     - regulatory-elements
@@ -6072,6 +6271,20 @@ categories:
     in_scope: true
     was:
     - peak-calling
+  EpiSmokEr:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  Episo:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
   FreeHi-C:
     categories: []
     confidence: high
@@ -6092,12 +6305,28 @@ categories:
     in_scope: false
     was:
     - tfbs-prediction
+  GenePattern_notebook:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   HLMethy:
     categories: []
     confidence: high
     in_scope: false
     was:
     - peak-calling
+  HOME:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   HOT:
     categories:
     - tfbs-prediction
@@ -6141,6 +6370,14 @@ categories:
     was:
     - regulatory-elements
     - regulatory-variants
+  InfiniumPurify-R:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   KnockTF:
     categories:
     - grn-inference
@@ -6154,6 +6391,14 @@ categories:
     was:
     - regulatory-elements
     - single-cell
+  LightCpG:
+    categories:
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - dna-methylation
+    - single-cell
   MAPS:
     audited: true
     categories:
@@ -6162,6 +6407,21 @@ categories:
     in_scope: true
     was:
     - peak-calling
+  MLML2R:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  MOSClip:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   MPRAnator:
     categories:
     - regulatory-elements
@@ -6170,6 +6430,14 @@ categories:
     in_scope: true
     was:
     - regulatory-variants
+  MPRAscore:
+    categories:
+    - reporter-assays
+    - regulatory-variants
+    confidence: high
+    in_scope: true
+    was:
+    - reporter-assays
   MaveDB:
     categories:
     - regulatory-variants
@@ -6190,6 +6458,22 @@ categories:
     in_scope: false
     was:
     - regulatory-elements
+  MethylSeqDesign:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  MethylToSNP:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   MtBNN:
     categories:
     - regulatory-variants
@@ -6221,6 +6505,14 @@ categories:
     in_scope: true
     was:
     - peak-calling
+  P3BSseq:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   PCHi-C:
     audited: true
     categories:
@@ -6239,6 +6531,14 @@ categories:
     was:
     - peak-calling
     - nucleosome-chromatin
+  PRISM-methylation:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   PRP:
     audited: true
     categories:
@@ -6249,6 +6549,19 @@ categories:
     - regulatory-elements
     - chip-resources
     - grn-inference
+  PSMD:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
+  PTM-CrossTalkMapper:
+    categories:
+    - histone-marks
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - histone-marks
   PathwayCommons_SPARQL_endpoint:
     categories: []
     confidence: high
@@ -6261,6 +6574,13 @@ categories:
     confidence: high
     in_scope: true
     was: []
+  PlaNET:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   PlantCircNet:
     categories: []
     confidence: high
@@ -6282,6 +6602,12 @@ categories:
     was:
     - tfbs-prediction
     - regulatory-elements
+  QTLpoly:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - molecular-qtl
   RAEdb:
     categories:
     - regulatory-elements
@@ -6342,6 +6668,12 @@ categories:
     - tfbs-prediction
     - regulatory-elements
     - nucleosome-chromatin
+  R_qtl2:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - molecular-qtl
   ReMap2020:
     audited: true
     categories:
@@ -6369,6 +6701,14 @@ categories:
     in_scope: false
     was:
     - grn-inference
+  SMART_App:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   SNPnotes:
     categories:
     - regulatory-variants
@@ -6386,6 +6726,13 @@ categories:
     - motif-databases
     - tfbs-prediction
     - regulatory-elements
+  Scan:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - grn-inference
+    - single-cell
   SciApps:
     categories:
     - chip-resources
@@ -6393,6 +6740,14 @@ categories:
     in_scope: true
     was:
     - peak-calling
+  Selfish:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
   Signaling_Pathways_Project:
     audited: true
     categories:
@@ -6409,6 +6764,14 @@ categories:
     confidence: high
     in_scope: false
     was: []
+  SssI:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   StanEx1:
     categories: []
     confidence: high
@@ -6430,6 +6793,14 @@ categories:
     in_scope: true
     was:
     - tfbs-prediction
+  TOAST:
+    categories:
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   TRI_tool:
     categories: []
     confidence: high
@@ -6455,6 +6826,12 @@ categories:
     in_scope: false
     was:
     - grn-inference
+  ab1lens:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-scanning
   abs:
     categories:
     - motif-databases
@@ -6464,6 +6841,22 @@ categories:
     was:
     - motif-databases
     - tfbs-prediction
+  absp:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  aclust2.0:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   agent:
     categories:
     - motif-scanning
@@ -6541,6 +6934,22 @@ categories:
     in_scope: false
     was:
     - nucleosome-chromatin
+  amplicondesign:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  amplikyzer:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   ananastra:
     audited: true
     categories:
@@ -6568,6 +6977,12 @@ categories:
     in_scope: true
     was:
     - motif-databases
+  animalqtldb:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - molecular-qtl
   annominer:
     categories:
     - regulatory-elements
@@ -6625,6 +7040,22 @@ categories:
     - regulatory-elements
     - nucleosome-chromatin
     - single-cell
+  arpeggio-seq:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  arpeggio-wgbs:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   arrmnormalization:
     categories:
     - dna-methylation
@@ -6656,6 +7087,15 @@ categories:
     in_scope: false
     was:
     - peak-calling
+  asmdb:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - dna-methylation
   asseq:
     categories:
     - regulatory-variants
@@ -6675,6 +7115,15 @@ categories:
     - motif-scanning
     - tfbs-prediction
     - regulatory-elements
+  atacamp:
+    categories:
+    - peak-calling
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - chromatin-3d
+    - single-cell
   atacgraph:
     audited: true
     categories:
@@ -6739,6 +7188,16 @@ categories:
     in_scope: false
     was:
     - nucleosome-chromatin
+  ballc:
+    categories:
+    - dna-methylation
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+    - single-cell
   bart:
     categories:
     - tfbs-prediction
@@ -6797,6 +7256,46 @@ categories:
     was:
     - motif-discovery
     - tfbs-prediction
+  bcreval:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  bcurve:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  beat:
+    categories:
+    - dna-methylation
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+    - single-cell
+  beclear:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  bgd:
+    categories: []
+    confidence: low
+    in_scope: false
+    was:
+    - molecular-qtl
   bhi-cect:
     categories: []
     confidence: high
@@ -6804,6 +7303,14 @@ categories:
     was:
     - peak-calling
     - nucleosome-chromatin
+  bhitaic:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   bifet:
     categories:
     - footprinting
@@ -6811,6 +7318,13 @@ categories:
     in_scope: true
     was:
     - nucleosome-chromatin
+  bigmpi4py:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   bij:
     categories: []
     confidence: medium
@@ -6837,6 +7351,53 @@ categories:
     - tfbs-prediction
     - nucleosome-chromatin
     - single-cell
+  biocmap:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  bioconductor-adimpute:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - grn-inference
+    - single-cell
+  bioconductor-amaretto:
+    categories:
+    - grn-inference
+    confidence: medium
+    in_scope: true
+    was:
+    - dna-methylation
+  bioconductor-atacseqtfea:
+    categories:
+    - footprinting
+    - peak-calling
+    - nucleosome-chromatin
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+  bioconductor-betahmm:
+    categories:
+    - nucleosome-chromatin
+    confidence: low
+    in_scope: true
+    was:
+    - dna-methylation
+  bioconductor-cicero:
+    categories:
+    - grn-inference
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - single-cell
   bioconductor-damidbind:
     categories:
     - peak-calling
@@ -6846,12 +7407,71 @@ categories:
     was:
     - peak-calling
     - nucleosome-chromatin
+  bioconductor-deconvr:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
+  bioconductor-degcre:
+    categories:
+    - regulatory-elements
+    - peak-annotation
+    confidence: high
+    in_scope: true
+    was:
+    - regulatory-elements
+  bioconductor-dinor:
+    categories:
+    - footprinting
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
   bioconductor-epidish:
     categories: []
     confidence: high
     in_scope: false
     was:
     - dna-methylation
+  bioconductor-epigrahmm:
+    categories:
+    - peak-calling
+    - nucleosome-chromatin
+    - histone-marks
+    confidence: medium
+    in_scope: true
+    was:
+    - peak-calling
+    - peak-annotation
+  bioconductor-epimix:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - regulatory-elements
+    - dna-methylation
+  bioconductor-epiregulon:
+    categories:
+    - grn-inference
+    confidence: high
+    in_scope: true
+    was:
+    - regulatory-elements
+    - grn-inference
+    - nucleosome-chromatin
+    - single-cell
+  bioconductor-epiregulon.extra:
+    categories:
+    - grn-inference
+    confidence: high
+    in_scope: true
+    was:
+    - regulatory-elements
+    - grn-inference
+    - nucleosome-chromatin
+    - single-cell
   bioconductor-epistack:
     categories:
     - peak-annotation
@@ -6870,6 +7490,12 @@ categories:
     confidence: low
     in_scope: true
     was: []
+  bioconductor-geotcgadata:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
   bioconductor-granie:
     categories:
     - grn-inference
@@ -6895,6 +7521,15 @@ categories:
     in_scope: true
     was:
     - dna-methylation
+  bioconductor-knowyourcg:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - histone-marks
+    - dna-methylation
+    - single-cell
   bioconductor-linkset:
     categories:
     - regulatory-elements
@@ -6910,10 +7545,33 @@ categories:
     confidence: high
     in_scope: true
     was: []
+  bioconductor-magar:
+    categories:
+    - molecular-qtl
+    confidence: high
+    in_scope: true
+    was:
+    - dna-methylation
+  bioconductor-magrene:
+    categories:
+    - grn-inference
+    confidence: high
+    in_scope: true
+    was:
+    - motif-scanning
+    - grn-inference
   bioconductor-metapod:
     categories: []
     confidence: high
     in_scope: false
+    was: []
+  bioconductor-monalisa:
+    categories:
+    - motif-discovery
+    - motif-scanning
+    - motif-comparison
+    confidence: high
+    in_scope: true
     was: []
   bioconductor-norce:
     categories:
@@ -6922,6 +7580,19 @@ categories:
     in_scope: true
     was:
     - chromatin-3d
+  bioconductor-pagerank:
+    categories: []
+    confidence: low
+    in_scope: false
+    was:
+    - grn-inference
+  bioconductor-profileplyr:
+    categories:
+    - peak-annotation
+    confidence: medium
+    in_scope: true
+    was:
+    - dna-methylation
   bioconductor-rcistarget:
     categories:
     - motif-scanning
@@ -6935,6 +7606,69 @@ categories:
     confidence: high
     in_scope: false
     was: []
+  bioconductor-rnaagecalc:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
+  bioconductor-sarks:
+    categories:
+    - motif-discovery
+    confidence: high
+    in_scope: true
+    was: []
+  bioconductor-scdblfinder:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - single-cell
+  bioconductor-scmultisim:
+    categories:
+    - grn-inference
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - grn-inference
+    - nucleosome-chromatin
+    - single-cell
+  bioconductor-segmenter:
+    categories:
+    - histone-marks
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - histone-marks
+  bioconductor-seqtometry:
+    categories: []
+    confidence: low
+    in_scope: false
+    was:
+    - single-cell
+  bioconductor-spicey:
+    categories:
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - regulatory-elements
+    - nucleosome-chromatin
+    - single-cell
+  bioconductor-tenet:
+    categories:
+    - grn-inference
+    - regulatory-variants
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - motif-scanning
+    - regulatory-elements
+    - chromatin-3d
+    - dna-methylation
   biolqm:
     categories: []
     confidence: high
@@ -6972,18 +7706,59 @@ categories:
     in_scope: false
     was:
     - motif-discovery
+  biq_analyzer_himod:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  biq_analyzer_ht:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   birte:
     categories:
     - grn-inference
     confidence: high
     in_scope: true
     was: []
+  bis-snp:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   bisa:
     audited: true
     categories: []
     confidence: medium
     in_scope: true
     was: []
+  biscuit:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+    - single-cell
+  bison:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   bit:
     audited: true
     categories:
@@ -7055,6 +7830,54 @@ categories:
     was:
     - motif-discovery
     - comparative
+  bs-virus-finder:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  bsbolt:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  bsmap:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  bstools:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  bsxplorer:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  bwasp:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   cLoops:
     categories:
     - peak-calling
@@ -7071,6 +7894,11 @@ categories:
     in_scope: true
     was:
     - tfbs-prediction
+  cagecavitycalc_ic_i3:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
   cagefightr:
     audited: true
     categories:
@@ -7083,6 +7911,16 @@ categories:
     - regulatory-elements
     - peak-calling
     - peak-annotation
+  camelia:
+    categories:
+    - dna-methylation
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+    - single-cell
   camregbase:
     audited: true
     categories:
@@ -7124,6 +7962,12 @@ categories:
     was:
     - nucleosome-chromatin
     - dna-methylation
+  caomicsv:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
   capC-MAP:
     audited: true
     categories:
@@ -7164,6 +8008,13 @@ categories:
     was:
     - peak-calling
     - chip-resources
+  catalogue_-_blood_eqtms_in_children:
+    categories:
+    - molecular-qtl
+    confidence: high
+    in_scope: true
+    was:
+    - dna-methylation
   catch:
     audited: true
     categories:
@@ -7178,6 +8029,12 @@ categories:
     - tfbs-prediction
     confidence: medium
     in_scope: true
+    was:
+    - peak-calling
+  cdna-detector:
+    categories: []
+    confidence: high
+    in_scope: false
     was:
     - peak-calling
   ceas:
@@ -7263,6 +8120,22 @@ categories:
     was:
     - motif-discovery
     - motif-scanning
+  cftools:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  cgga:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - dna-methylation
   cgnaweb:
     categories: []
     confidence: high
@@ -7488,6 +8361,14 @@ categories:
     - peak-calling
     - peak-annotation
     - single-cell
+  chromswitch:
+    categories:
+    - peak-annotation
+    - histone-marks
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
   cipher:
     categories:
     - regulatory-elements
@@ -7598,6 +8479,14 @@ categories:
     in_scope: true
     was:
     - tfbs-prediction
+  cmf:
+    categories:
+    - motif-discovery
+    - motif-scanning
+    confidence: high
+    in_scope: true
+    was:
+    - motif-discovery
   cobind:
     audited: true
     categories:
@@ -7652,12 +8541,30 @@ categories:
     was:
     - chip-resources
     - nucleosome-chromatin
+  cola:
+    categories:
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   coliformer:
     categories: []
     confidence: high
     in_scope: false
     was:
     - regulatory-elements
+  colocdb:
+    categories:
+    - regulatory-variants
+    - molecular-qtl
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - molecular-qtl
+    - nucleosome-chromatin
   combsafe:
     audited: true
     categories:
@@ -7699,6 +8606,12 @@ categories:
     in_scope: true
     was:
     - nucleosome-chromatin
+  computase:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-scanning
   confac:
     audited: true
     categories:
@@ -7760,6 +8673,12 @@ categories:
     - motif-discovery
     - tfbs-prediction
     - grn-inference
+  correlogo:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-comparison
   coryneregnet:
     categories:
     - chip-resources
@@ -7798,6 +8717,14 @@ categories:
     was:
     - tfbs-prediction
     - nucleosome-chromatin
+  cpeltdm:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   cpg_transformer:
     categories: []
     confidence: high
@@ -7893,6 +8820,13 @@ categories:
     was:
     - peak-calling
     - peak-annotation
+  cscan:
+    categories:
+    - chip-resources
+    confidence: high
+    in_scope: true
+    was:
+    - histone-marks
   csdeconv:
     categories:
     - tfbs-prediction
@@ -7910,12 +8844,45 @@ categories:
     was:
     - tfbs-prediction
     - single-cell
+  csrep:
+    categories:
+    - regulatory-elements
+    - nucleosome-chromatin
+    - histone-marks
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
   csynth:
     categories: []
     confidence: high
     in_scope: false
     was:
     - peak-calling
+  ctexplorer:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  cue:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  cvlr:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   cwas-plus:
     categories:
     - regulatory-variants
@@ -7946,6 +8913,13 @@ categories:
     was:
     - peak-calling
     - peak-annotation
+  damsel:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-scanning
+    - peak-calling
   datf:
     categories:
     - motif-databases
@@ -8015,6 +8989,22 @@ categories:
     - motif-databases
     - tfbs-prediction
     - regulatory-elements
+  decomppipeline:
+    categories:
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  decon2:
+    categories:
+    - molecular-qtl
+    confidence: medium
+    in_scope: true
+    was:
+    - molecular-qtl
+    - nucleosome-chromatin
   deconpeaker:
     audited: true
     categories:
@@ -8226,6 +9216,14 @@ categories:
     was:
     - peak-calling
     - nucleosome-chromatin
+  diffmeanvar:
+    categories:
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   discovery_environment:
     categories: []
     confidence: low
@@ -8237,6 +9235,30 @@ categories:
     confidence: high
     in_scope: true
     was: []
+  diseasemeth:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - dna-methylation
+  dismiss:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  dlocalmotif:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-discovery
+    - motif-scanning
   dloopcaller:
     audited: true
     categories:
@@ -8246,6 +9268,38 @@ categories:
     was:
     - regulatory-elements
     - grn-inference
+  dmrcaller:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  dmrfinder:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  dmrforpairs:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  dmrseq:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   dnabert-2:
     categories:
     - regulatory-elements
@@ -8254,6 +9308,14 @@ categories:
     was:
     - tfbs-prediction
     - regulatory-elements
+  dnamclassmeta:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   dorina:
     categories: []
     confidence: high
@@ -8265,6 +9327,21 @@ categories:
     confidence: medium
     in_scope: true
     was: []
+  dosurvive:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - dna-methylation
+  drimust:
+    categories:
+    - motif-discovery
+    confidence: high
+    in_scope: true
+    was:
+    - motif-scanning
   drivergroup:
     categories: []
     confidence: high
@@ -8277,6 +9354,38 @@ categories:
     in_scope: false
     was:
     - nucleosome-chromatin
+  dxm:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  e-crisp:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
+  eaqtldb:
+    categories:
+    - regulatory-variants
+    - molecular-qtl
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - molecular-qtl
+    - nucleosome-chromatin
+  easyewas:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   eat-uptf:
     audited: true
     categories:
@@ -8286,6 +9395,13 @@ categories:
     was:
     - motif-scanning
     - grn-inference
+  ebv_gcr:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   echolocator:
     categories:
     - regulatory-variants
@@ -8293,6 +9409,14 @@ categories:
     in_scope: true
     was:
     - nucleosome-chromatin
+  edmr:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   ehecregnet:
     audited: true
     categories:
@@ -8368,6 +9492,14 @@ categories:
     was:
     - tfbs-prediction
     - nucleosome-chromatin
+  enmix:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   entraf:
     categories:
     - motif-databases
@@ -8375,6 +9507,12 @@ categories:
     in_scope: true
     was:
     - tfbs-prediction
+  entrez_gene:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
   epd:
     categories:
     - regulatory-elements
@@ -8401,6 +9539,14 @@ categories:
     was:
     - nucleosome-chromatin
     - single-cell
+  epialleleR:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   epianno:
     categories:
     - peak-annotation
@@ -8417,6 +9563,24 @@ categories:
     in_scope: true
     was:
     - nucleosome-chromatin
+  epiclass:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  epiclomal:
+    categories:
+    - dna-methylation
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+    - single-cell
   epicoloc:
     categories:
     - chip-resources
@@ -8439,6 +9603,31 @@ categories:
     - peak-calling
     - peak-annotation
     - chip-resources
+  epigbs2:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  epigencentral:
+    categories:
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - dna-methylation
+  epigenetic-pacemaker:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   epigraph:
     categories:
     - regulatory-elements
@@ -8447,6 +9636,22 @@ categories:
     in_scope: true
     was:
     - nucleosome-chromatin
+  epihet:
+    categories:
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  epimutacions:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   epinexus:
     categories: []
     confidence: low
@@ -8482,6 +9687,14 @@ categories:
     was:
     - peak-calling
     - nucleosome-chromatin
+  epitoc2:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   epivisr:
     categories: []
     confidence: high
@@ -8503,6 +9716,14 @@ categories:
     was:
     - motif-databases
     - tfbs-prediction
+  erne:
+    categories:
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   es-arcnn:
     categories:
     - regulatory-elements
@@ -8534,6 +9755,14 @@ categories:
     was:
     - nucleosome-chromatin
     - single-cell
+  estimage:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   etph:
     categories:
     - regulatory-elements
@@ -8558,6 +9787,14 @@ categories:
     in_scope: true
     was:
     - peak-calling
+  ewas_catalog:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - nucleosome-chromatin
   ewas_open_platform:
     categories: []
     confidence: high
@@ -8626,6 +9863,11 @@ categories:
     - tfbs-prediction
     - chip-resources
     - nucleosome-chromatin
+  fc-r2:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
   fccac:
     categories: []
     confidence: low
@@ -8642,6 +9884,22 @@ categories:
     was:
     - tfbs-prediction
     - regulatory-variants
+  fem:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  ffw:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   fgviewer:
     categories: []
     confidence: high
@@ -8685,6 +9943,13 @@ categories:
     was:
     - motif-scanning
     - regulatory-elements
+  fire-pro:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-discovery
+    - tfbs-prediction
   firecaller:
     categories: []
     confidence: high
@@ -8721,6 +9986,13 @@ categories:
     was:
     - motif-databases
     - tfbs-prediction
+  fog:
+    categories:
+    - peak-annotation
+    confidence: medium
+    in_scope: true
+    was:
+    - dna-methylation
   footer:
     audited: true
     categories:
@@ -8743,6 +10015,19 @@ categories:
     was:
     - regulatory-elements
     - regulatory-variants
+  full-parasites:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
+  funcepimod:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   funchip:
     audited: true
     categories:
@@ -8775,6 +10060,44 @@ categories:
     - motif-scanning
     - tfbs-prediction
     - nucleosome-chromatin
+  gamp:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  garfield:
+    categories:
+    - regulatory-variants
+    confidence: high
+    in_scope: true
+    was: []
+  gate:
+    categories:
+    - regulatory-elements
+    - histone-marks
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+  gbat:
+    categories:
+    - regulatory-variants
+    - molecular-qtl
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+  gbdmr:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   gcic:
     categories:
     - regulatory-elements
@@ -8805,6 +10128,21 @@ categories:
     was:
     - tfbs-prediction
     - single-cell
+  gemdecan:
+    categories:
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  geneattribution:
+    categories:
+    - regulatory-variants
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
   genecodis:
     audited: true
     categories:
@@ -8846,6 +10184,13 @@ categories:
     in_scope: false
     was:
     - regulatory-elements
+  genesetcluster:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   genome_surveyor:
     audited: true
     categories:
@@ -8895,6 +10240,20 @@ categories:
     confidence: medium
     in_scope: true
     was: []
+  ggmsa:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-comparison
+  ggtools:
+    categories:
+    - molecular-qtl
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - dna-methylation
   gibbs_motif_sampler:
     audited: true
     categories:
@@ -8943,6 +10302,14 @@ categories:
     in_scope: false
     was:
     - grn-inference
+  gmqn:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   gothic:
     audited: true
     categories:
@@ -8986,6 +10353,20 @@ categories:
     was:
     - motif-scanning
     - tfbs-prediction
+  grafss:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-discovery
+  gramene:
+    categories:
+    - molecular-qtl
+    - comparative
+    confidence: medium
+    in_scope: true
+    was:
+    - molecular-qtl
   graphsim:
     audited: true
     categories:
@@ -9063,6 +10444,11 @@ categories:
     in_scope: true
     was:
     - peak-calling
+  grit:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
   grndb:
     audited: true
     categories:
@@ -9160,6 +10546,12 @@ categories:
     in_scope: true
     was:
     - grn-inference
+  hgfdb:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - chromatin-3d
   hhcdb:
     audited: true
     categories:
@@ -9173,6 +10565,16 @@ categories:
     - tfbs-prediction
     - chip-resources
     - nucleosome-chromatin
+  hhmd:
+    categories:
+    - chip-resources
+    - histone-marks
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - histone-marks
   hi-c_aggregate:
     categories: []
     confidence: high
@@ -9189,12 +10591,41 @@ categories:
     - nucleosome-chromatin
     - chromatin-3d
     - single-cell
+  hiannotator:
+    categories:
+    - peak-annotation
+    confidence: medium
+    in_scope: true
+    was:
+    - dna-methylation
+  hibrowser:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
   hicGAN:
     categories: []
     confidence: high
     in_scope: false
     was:
     - tfbs-prediction
+  hicbin:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - chromatin-3d
+  hicdoc:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
   hicenterprise:
     categories: []
     confidence: high
@@ -9226,6 +10657,14 @@ categories:
     - tfbs-prediction
     - chip-resources
     - nucleosome-chromatin
+  hicimpute:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - chromatin-3d
+    - single-cell
   hicrayon:
     categories: []
     confidence: high
@@ -9233,6 +10672,12 @@ categories:
     was:
     - tfbs-prediction
     - peak-calling
+  hicres:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - chromatin-3d
   hicube:
     categories: []
     confidence: high
@@ -9251,6 +10696,14 @@ categories:
     in_scope: false
     was:
     - peak-calling
+  hihmm:
+    categories:
+    - histone-marks
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - histone-marks
   hippie:
     categories:
     - regulatory-elements
@@ -9266,12 +10719,45 @@ categories:
     in_scope: false
     was:
     - peak-calling
+  histone_tails:
+    categories:
+    - histone-marks
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - histone-marks
+  hiview:
+    categories:
+    - regulatory-variants
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - chromatin-3d
   hlungdb:
     categories: []
     confidence: high
     in_scope: false
     was:
     - grn-inference
+  hmst-seq-analyzer:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  hpg-dhunter:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   hrm-rna:
     categories: []
     confidence: high
@@ -9290,6 +10776,13 @@ categories:
     - motif-databases
     - regulatory-elements
     - chip-resources
+  hsm6ap:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   human-scatac-corpus:
     audited: true
     categories:
@@ -9333,6 +10826,14 @@ categories:
     in_scope: true
     was:
     - peak-calling
+  icancer-pred:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   iceberg:
     categories: []
     confidence: high
@@ -9367,18 +10868,71 @@ categories:
     in_scope: false
     was:
     - tfbs-prediction
+  iddmr:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  idna-abt:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  idna-methyl:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  idna-openprompt:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  idog:
+    categories: []
+    confidence: low
+    in_scope: false
+    was:
+    - nucleosome-chromatin
   idrem:
     categories:
     - grn-inference
     confidence: high
     in_scope: true
     was: []
+  ienhancer-xg:
+    categories:
+    - regulatory-elements
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
   iepicas-dl:
     categories: []
     confidence: high
     in_scope: false
     was:
     - nucleosome-chromatin
+  iepimutacions:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   iform:
     categories:
     - motif-discovery
@@ -9402,10 +10956,28 @@ categories:
     was:
     - tfbs-prediction
     - nucleosome-chromatin
+  image_r:
+    categories:
+    - molecular-qtl
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
+    - nucleosome-chromatin
+    - dna-methylation
   imemod-s:
     categories:
     - dna-methylation
     confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  imix:
+    categories:
+    - dna-methylation
+    confidence: medium
     in_scope: true
     was:
     - nucleosome-chromatin
@@ -9418,6 +10990,21 @@ categories:
     in_scope: true
     was:
     - grn-inference
+  improve-rrbs:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  incromap:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   infima:
     categories:
     - regulatory-variants
@@ -9425,6 +11012,14 @@ categories:
     in_scope: true
     was:
     - nucleosome-chromatin
+  infiniumpurify:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   inmotifin:
     categories:
     - motif-discovery
@@ -9450,18 +11045,49 @@ categories:
     confidence: high
     in_scope: false
     was: []
+  intersim:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
+  intertads:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
+    - dna-methylation
   introme:
     categories: []
     confidence: high
     in_scope: false
     was:
     - regulatory-variants
+  inucs:
+    categories:
+    - nucleosome-chromatin
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
   ioda:
     categories: []
     confidence: high
     in_scope: false
     was:
     - peak-calling
+  ipdmr:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   ipro-gan:
     categories:
     - regulatory-elements
@@ -9502,6 +11128,11 @@ categories:
     in_scope: false
     was:
     - motif-discovery
+  ismp-grey:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
   ison:
     categories:
     - grn-inference
@@ -9521,6 +11152,14 @@ categories:
     was:
     - regulatory-elements
     - peak-annotation
+  iusmmt:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   jaspar_ws:
     categories:
     - motif-databases
@@ -9529,6 +11168,19 @@ categories:
     was:
     - motif-scanning
     - motif-databases
+  jassa:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
+  jaxqtl:
+    categories:
+    - molecular-qtl
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
   jpredictor:
     audited: true
     categories:
@@ -9540,12 +11192,36 @@ categories:
     was:
     - tfbs-prediction
     - regulatory-elements
+  juicebox:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
+  juicer:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
   kapac:
     categories:
     - motif-discovery
     confidence: high
     in_scope: true
     was: []
+  lambda3:
+    categories:
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   lasagna-search:
     audited: true
     categories:
@@ -9566,6 +11242,13 @@ categories:
     was:
     - tfbs-prediction
     - nucleosome-chromatin
+  ledpred:
+    categories:
+    - tfbs-prediction
+    - regulatory-elements
+    confidence: high
+    in_scope: true
+    was: []
   lepae:
     categories:
     - grn-inference
@@ -9589,6 +11272,13 @@ categories:
     in_scope: true
     was:
     - regulatory-elements
+  limenex:
+    categories:
+    - grn-inference
+    confidence: medium
+    in_scope: true
+    was:
+    - tfbs-prediction
   linnorm:
     categories: []
     confidence: low
@@ -9642,6 +11332,20 @@ categories:
     in_scope: true
     was:
     - regulatory-elements
+  locusfocus:
+    categories:
+    - regulatory-variants
+    - molecular-qtl
+    confidence: medium
+    in_scope: true
+    was:
+    - molecular-qtl
+  logobar:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-comparison
   lolaweb:
     audited: true
     categories:
@@ -9657,12 +11361,52 @@ categories:
     was:
     - chip-resources
     - nucleosome-chromatin
+  loop_catalog:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - chromatin-3d
   lpnet:
     categories:
     - grn-inference
     confidence: medium
     in_scope: true
     was: []
+  luxhmm:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  luxrep:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  luxus:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  m3d:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   macpet:
     audited: true
     categories:
@@ -9671,6 +11415,20 @@ categories:
     in_scope: true
     was:
     - peak-calling
+  mada:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  madap:
+    categories:
+    - peak-annotation
+    confidence: medium
+    in_scope: true
+    was: []
   maggie:
     audited: true
     categories:
@@ -9715,6 +11473,20 @@ categories:
     in_scope: false
     was:
     - tfbs-prediction
+  mamba-seq:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
+  mango:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - peak-annotation
+    - chromatin-3d
   manorm_2:
     audited: true
     categories:
@@ -9750,6 +11522,14 @@ categories:
     was:
     - regulatory-elements
     - peak-annotation
+  massarray:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   matcha:
     categories:
     - nucleosome-chromatin
@@ -9767,6 +11547,12 @@ categories:
     - motif-discovery
     - tfbs-prediction
     - peak-calling
+  mbqtl:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - molecular-qtl
   mcland:
     audited: true
     categories:
@@ -9791,6 +11577,30 @@ categories:
     was:
     - peak-calling
     - nucleosome-chromatin
+  meal:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  medips:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  meheg:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   melinaii:
     categories:
     - motif-discovery
@@ -9816,6 +11626,13 @@ categories:
     - tfbs-prediction
     - footprinting
     - regulatory-variants
+  merantk:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   met:
     audited: true
     categories:
@@ -9850,12 +11667,94 @@ categories:
     in_scope: true
     was:
     - nucleosome-chromatin
+  metameth:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   metaron:
     categories: []
     confidence: high
     in_scope: false
     was:
     - regulatory-elements
+  methbank:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - dna-methylation
+  methcancer-gen:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methcoresprofiler:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methdb:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - dna-methylation
+  metheor:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methgo:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methhc:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methimpute:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methinheritsim:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   methodical:
     categories:
     - regulatory-elements
@@ -9865,7 +11764,175 @@ categories:
     - tfbs-prediction
     - regulatory-elements
     - nucleosome-chromatin
+  methpanel:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methpat:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methped:
+    categories:
+    - dna-methylation
+    confidence: low
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methpipe:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methplotlib:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methrix:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methtargetedngs:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methvisual:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methyanalysis:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylCC:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylGSA:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylaction:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylaid:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylc-analyzer:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   methylcurate:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylextract:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylflow:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylgrapher:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylinheritance:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylkit:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylmix:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylmnm:
     categories:
     - dna-methylation
     confidence: high
@@ -9882,6 +11949,14 @@ categories:
     - tfbs-prediction
     - nucleosome-chromatin
     - dna-methylation
+  methylr:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   methylscaper:
     categories:
     - nucleosome-chromatin
@@ -9891,11 +11966,74 @@ categories:
     - tfbs-prediction
     - nucleosome-chromatin
     - single-cell
+  methylsig:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  methylstar:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+    - single-cell
+  methylumi:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  metilene3:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  mhapbrowser:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - dna-methylation
+  mhaptools:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   miRDRN:
     categories: []
     confidence: high
     in_scope: false
     was: []
+  mice:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
+  micmic:
+    categories:
+    - regulatory-variants
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - dna-methylation
   microfootprinter:
     audited: true
     categories:
@@ -9918,6 +12056,11 @@ categories:
     - motif-scanning
     - tfbs-prediction
     - regulatory-elements
+  microtss:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
   mimicdetector:
     categories: []
     confidence: high
@@ -9983,7 +12126,23 @@ categories:
     was:
     - motif-discovery
     - motif-scanning
+  missmethyl:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   mlfdr:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  mliftover:
     categories:
     - dna-methylation
     confidence: high
@@ -10088,6 +12247,14 @@ categories:
     - motif-discovery
     - motif-scanning
     - peak-calling
+  motifsampler:
+    categories:
+    - motif-discovery
+    confidence: high
+    in_scope: true
+    was:
+    - motif-discovery
+    - motif-scanning
   motto:
     audited: true
     categories:
@@ -10098,12 +12265,25 @@ categories:
     was:
     - motif-discovery
     - motif-comparison
+  mountainClimber:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
   mouse_genome_informatics:
     categories: []
     confidence: high
     in_scope: false
     was:
     - regulatory-elements
+  mpfe:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   mpra:
     categories:
     - regulatory-elements
@@ -10132,12 +12312,36 @@ categories:
     in_scope: true
     was:
     - grn-inference
+  ms-dart-seq:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   msdb_h:
     categories: []
     confidence: high
     in_scope: false
     was:
     - grn-inference
+  mspipe:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  msuite:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   mugvre:
     audited: true
     categories:
@@ -10173,6 +12377,14 @@ categories:
     in_scope: true
     was:
     - nucleosome-chromatin
+  musa:
+    categories:
+    - motif-discovery
+    confidence: high
+    in_scope: true
+    was:
+    - motif-discovery
+    - motif-scanning
   mustard:
     categories: []
     confidence: high
@@ -10188,6 +12400,18 @@ categories:
     in_scope: true
     was:
     - regulatory-variants
+  mutationmotif:
+    categories: []
+    confidence: low
+    in_scope: false
+    was:
+    - motif-comparison
+  mvda:
+    categories: []
+    confidence: low
+    in_scope: false
+    was:
+    - dna-methylation
   mybs:
     audited: true
     categories:
@@ -10200,6 +12424,19 @@ categories:
     - motif-scanning
     - tfbs-prediction
     - regulatory-elements
+  nadbinder:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
+  nanomethviz:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   narrowpeaks:
     audited: true
     categories:
@@ -10280,6 +12517,13 @@ categories:
     in_scope: false
     was:
     - grn-inference
+  newcpgreport:
+    categories:
+    - regulatory-elements
+    confidence: high
+    in_scope: true
+    was:
+    - dna-methylation
   nf-core-atacseq:
     categories:
     - regulatory-elements
@@ -10337,6 +12581,27 @@ categories:
     confidence: high
     in_scope: true
     was: []
+  novoalign:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
+  novoaligncs:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
+  nsrrr:
+    categories:
+    - grn-inference
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   ntw:
     categories:
     - grn-inference
@@ -10385,6 +12650,20 @@ categories:
     in_scope: true
     was:
     - peak-calling
+  omicsprint:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
+  oncodb:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - dna-methylation
   oncoenrichr:
     categories: []
     confidence: high
@@ -10405,6 +12684,15 @@ categories:
     in_scope: false
     was:
     - tfbs-prediction
+  open_targets_genetics:
+    categories:
+    - regulatory-variants
+    - molecular-qtl
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
+    - chromatin-3d
   openannotate:
     categories:
     - regulatory-elements
@@ -10419,6 +12707,11 @@ categories:
     in_scope: false
     was:
     - nucleosome-chromatin
+  orfik:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
   owas:
     audited: true
     categories:
@@ -10448,12 +12741,29 @@ categories:
     in_scope: false
     was:
     - nucleosome-chromatin
+  pWGBSSimla:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
+    - nucleosome-chromatin
+    - dna-methylation
   panda:
     categories:
     - grn-inference
     confidence: high
     in_scope: true
     was: []
+  pandm:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   pareidolia:
     categories: []
     confidence: high
@@ -10473,6 +12783,14 @@ categories:
     in_scope: false
     was:
     - grn-inference
+  pathmethy:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   paxtoolsr:
     categories: []
     confidence: high
@@ -10488,6 +12806,14 @@ categories:
     was:
     - regulatory-elements
     - peak-annotation
+  pdmethdb:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   peakachu:
     audited: true
     categories:
@@ -10511,6 +12837,14 @@ categories:
     in_scope: true
     was:
     - nucleosome-chromatin
+  pentad:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
   peril:
     categories: []
     confidence: high
@@ -10543,6 +12877,14 @@ categories:
     in_scope: false
     was:
     - regulatory-elements
+  phelige:
+    categories:
+    - regulatory-variants
+    - molecular-qtl
+    confidence: medium
+    in_scope: true
+    was:
+    - molecular-qtl
   phire:
     audited: true
     categories:
@@ -10610,6 +12952,20 @@ categories:
     in_scope: false
     was:
     - peak-calling
+  pipmaker:
+    categories:
+    - comparative
+    confidence: high
+    in_scope: true
+    was:
+    - tfbs-prediction
+    - regulatory-elements
+  piranha-peak:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - peak-annotation
   plantpan:
     categories:
     - motif-discovery
@@ -10668,6 +13024,14 @@ categories:
     confidence: high
     in_scope: false
     was: []
+  podcall:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   pol3base:
     categories: []
     confidence: high
@@ -10689,6 +13053,20 @@ categories:
     in_scope: true
     was:
     - regulatory-elements
+  pombase_motif_search:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-scanning
+  poolhap2:
+    categories:
+    - dna-methylation
+    confidence: low
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   possum-cis:
     categories:
     - motif-scanning
@@ -10697,6 +13075,22 @@ categories:
     in_scope: true
     was:
     - motif-scanning
+  poweredbiseq:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  powereqtl:
+    categories:
+    - molecular-qtl
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
+    - single-cell
   poxo:
     categories:
     - motif-discovery
@@ -10761,6 +13155,14 @@ categories:
     in_scope: true
     was:
     - motif-databases
+  pretimeth:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   primirtss:
     categories:
     - regulatory-elements
@@ -10768,6 +13170,21 @@ categories:
     in_scope: true
     was:
     - peak-calling
+  princess_snv:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  prmeth:
+    categories:
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   pro-coffee:
     categories:
     - regulatory-elements
@@ -10793,6 +13210,14 @@ categories:
     - motif-databases
     - tfbs-prediction
     - grn-inference
+  progem:
+    categories:
+    - molecular-qtl
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
+    - nucleosome-chromatin
   progeny:
     audited: true
     categories: []
@@ -10818,11 +13243,25 @@ categories:
     in_scope: false
     was:
     - tfbs-prediction
+  protein_sequence_logos:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-comparison
   proteomirexpress:
     categories: []
     confidence: high
     in_scope: false
     was: []
+  pub2tools2020__methylnet:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   pwmscan:
     categories:
     - motif-scanning
@@ -10831,6 +13270,14 @@ categories:
     in_scope: true
     was:
     - motif-scanning
+  pycometh:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   pyicoteo:
     audited: true
     categories:
@@ -10838,6 +13285,14 @@ categories:
     confidence: medium
     in_scope: true
     was: []
+  pylluminator:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   pylocuszoom:
     categories:
     - regulatory-variants
@@ -10846,12 +13301,37 @@ categories:
     in_scope: true
     was:
     - molecular-qtl
+  pymethylprocess:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   q-nexus:
     audited: true
     categories: []
     confidence: high
     in_scope: true
     was: []
+  qpgraph:
+    categories:
+    - grn-inference
+    - molecular-qtl
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
+  quasr:
+    categories:
+    - peak-calling
+    - chip-resources
+    confidence: medium
+    in_scope: true
+    was:
+    - peak-calling
+    - dna-methylation
   r-loop:
     audited: true
     categories:
@@ -10883,18 +13363,54 @@ categories:
     in_scope: false
     was:
     - grn-inference
+  raaclogo:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-comparison
   racipe:
     audited: true
     categories: []
     confidence: high
     in_scope: true
     was: []
+  radar-rna:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  ramr:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  randomize:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   rbioapi:
     categories: []
     confidence: high
     in_scope: false
     was:
     - grn-inference
+  rbowtie2:
+    categories:
+    - peak-calling
+    - nucleosome-chromatin
+    confidence: medium
+    in_scope: true
+    was:
+    - peak-calling
   rbpbench:
     categories: []
     confidence: high
@@ -10903,6 +13419,11 @@ categories:
     - motif-scanning
     - motif-databases
     - peak-calling
+  rbscore:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
   rcade-recognition:
     audited: true
     categories:
@@ -10912,6 +13433,13 @@ categories:
     was:
     - motif-discovery
     - tfbs-prediction
+  rcas:
+    categories:
+    - peak-annotation
+    confidence: medium
+    in_scope: true
+    was:
+    - motif-discovery
   reactr:
     categories: []
     confidence: high
@@ -11007,6 +13535,14 @@ categories:
     confidence: high
     in_scope: true
     was: []
+  remp:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   remus-disease:
     categories:
     - regulatory-variants
@@ -11038,6 +13574,11 @@ categories:
     - regulatory-elements
     - peak-calling
     - peak-annotation
+  reptilearn:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
   researchtools_dna_sequence_toolkit:
     categories: []
     confidence: high
@@ -11067,6 +13608,13 @@ categories:
     was:
     - tfbs-prediction
     - regulatory-variants
+  rew-isa:
+    categories: []
+    confidence: low
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   rgreat:
     categories:
     - peak-annotation
@@ -11100,6 +13648,14 @@ categories:
     was:
     - peak-calling
     - chip-resources
+  rlm:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   rm2target:
     categories:
     - peak-calling
@@ -11109,6 +13665,13 @@ categories:
     was:
     - peak-calling
     - chip-resources
+  rppocket:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-discovery
+    - motif-databases
   rsat:
     audited: true
     categories:
@@ -11151,6 +13714,14 @@ categories:
     was:
     - chip-resources
     - regulatory-variants
+  rsubread:
+    categories:
+    - peak-calling
+    - peak-annotation
+    - nucleosome-chromatin
+    confidence: medium
+    in_scope: true
+    was: []
   rvista:
     audited: true
     categories:
@@ -11163,6 +13734,14 @@ categories:
     - tfbs-prediction
     - regulatory-elements
     - comparative
+  saap-bs:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   sadmama:
     categories:
     - motif-scanning
@@ -11283,6 +13862,13 @@ categories:
     was:
     - motif-scanning
     - motif-comparison
+  scask:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
+    - single-cell
   scatanno:
     categories:
     - single-cell
@@ -11312,6 +13898,14 @@ categories:
     - peak-calling
     - nucleosome-chromatin
     - single-cell
+  scbean:
+    categories:
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - chromatin-3d
+    - single-cell
   scblood:
     categories:
     - chip-resources
@@ -11330,6 +13924,14 @@ categories:
     - nucleosome-chromatin
     - dna-methylation
     - single-cell
+  scdart:
+    categories:
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - chromatin-3d
+    - single-cell
   scdec-hi-c:
     categories: []
     confidence: high
@@ -11337,6 +13939,14 @@ categories:
     was:
     - nucleosome-chromatin
     - single-cell
+  scdeconv:
+    categories:
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   scenicplus:
     categories:
     - grn-inference
@@ -11367,6 +13977,14 @@ categories:
     - chip-resources
     - nucleosome-chromatin
     - single-cell
+  sceqtl:
+    categories:
+    - molecular-qtl
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
+    - single-cell
   scgrnom:
     audited: true
     categories:
@@ -11377,6 +13995,41 @@ categories:
     was:
     - regulatory-elements
     - grn-inference
+    - single-cell
+  schiccompare:
+    categories:
+    - chromatin-3d
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
+    - single-cell
+  schicdiff:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - chromatin-3d
+    - single-cell
+  schicptr:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
+    - single-cell
+  schictools:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - chromatin-3d
     - single-cell
   sciddo:
     categories:
@@ -11392,6 +14045,16 @@ categories:
     in_scope: false
     was:
     - regulatory-elements
+  scmet:
+    categories:
+    - dna-methylation
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+    - single-cell
   scmethcraft:
     categories:
     - dna-methylation
@@ -11464,6 +14127,24 @@ categories:
     was:
     - chromatin-3d
     - single-cell
+  sctam-seq:
+    categories:
+    - dna-methylation
+    - single-cell
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+    - single-cell
+  sczewas:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   sdda:
     audited: true
     categories:
@@ -11529,6 +14210,18 @@ categories:
     was:
     - peak-calling
     - nucleosome-chromatin
+  seq2logo:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - motif-comparison
+  seq2pathway:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - peak-calling
   seqcode:
     audited: true
     categories:
@@ -11539,6 +14232,13 @@ categories:
     was:
     - footprinting
     - peak-calling
+  seqenhdl:
+    categories:
+    - regulatory-elements
+    confidence: high
+    in_scope: true
+    was:
+    - single-cell
   seqpattern:
     categories:
     - motif-scanning
@@ -11596,6 +14296,31 @@ categories:
     confidence: high
     in_scope: false
     was: []
+  sherman:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  shinyepico:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - chip-resources
+    - nucleosome-chromatin
+    - dna-methylation
+  shinymethyl:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   signac:
     categories:
     - peak-calling
@@ -11735,6 +14460,20 @@ categories:
     in_scope: true
     was:
     - nucleosome-chromatin
+  snipa:
+    categories:
+    - regulatory-variants
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
+  snoscan:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   snowprint:
     categories:
     - motif-discovery
@@ -11753,6 +14492,14 @@ categories:
     was:
     - tfbs-prediction
     - regulatory-variants
+  socs:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   sparkinferno:
     categories:
     - regulatory-variants
@@ -11780,6 +14527,26 @@ categories:
     confidence: high
     in_scope: false
     was: []
+  spiky:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  spliceplot:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - molecular-qtl
+  sqtlseeker:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - molecular-qtl
   sratailor:
     audited: true
     categories:
@@ -11799,6 +14566,11 @@ categories:
     was:
     - motif-discovery
     - motif-scanning
+  sse-pssm:
+    categories: []
+    confidence: high
+    in_scope: false
+    was: []
   stan:
     categories:
     - regulatory-elements
@@ -11864,6 +14636,13 @@ categories:
     was:
     - motif-scanning
     - motif-comparison
+  subtype-gan:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   suldex:
     audited: true
     categories:
@@ -11879,6 +14658,12 @@ categories:
     was:
     - tfbs-prediction
     - nucleosome-chromatin
+  svinterpreter:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - chromatin-3d
   svm2crm:
     audited: true
     categories:
@@ -11895,6 +14680,21 @@ categories:
     was:
     - tfbs-prediction
     - regulatory-elements
+  swam:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - regulatory-variants
+    - molecular-qtl
+  swdmr:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   swembl:
     categories:
     - peak-calling
@@ -11954,6 +14754,14 @@ categories:
     in_scope: false
     was:
     - tfbs-prediction
+  tadcompare:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
   tadeus2:
     categories:
     - regulatory-variants
@@ -11976,6 +14784,14 @@ categories:
     was:
     - tfbs-prediction
     - peak-calling
+  tapioca:
+    categories:
+    - chromatin-3d
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
   target_explorer:
     audited: true
     categories:
@@ -12024,6 +14840,13 @@ categories:
     was:
     - nucleosome-chromatin
     - dna-methylation
+  tcgabiolinksgui:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   tcof-db:
     audited: true
     categories:
@@ -12042,6 +14865,15 @@ categories:
     was:
     - peak-calling
     - nucleosome-chromatin
+  tdbasedufe:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - histone-marks
+    - dna-methylation
+    - single-cell
   tdthub:
     audited: true
     categories:
@@ -12149,6 +14981,20 @@ categories:
     confidence: medium
     in_scope: true
     was: []
+  tfbsfootprinter:
+    categories:
+    - tfbs-prediction
+    - footprinting
+    - comparative
+    confidence: high
+    in_scope: true
+    was:
+    - motif-scanning
+    - tfbs-prediction
+    - regulatory-elements
+    - footprinting
+    - molecular-qtl
+    - comparative
   tfcancer:
     categories:
     - motif-databases
@@ -12234,6 +15080,15 @@ categories:
     in_scope: true
     was:
     - tfbs-prediction
+  thincr:
+    categories:
+    - regulatory-elements
+    - dna-methylation
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   threadna:
     audited: true
     categories:
@@ -12243,6 +15098,14 @@ categories:
     was:
     - tfbs-prediction
     - regulatory-variants
+  thunder:
+    categories:
+    - chromatin-3d
+    confidence: medium
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - chromatin-3d
   tigre:
     categories:
     - grn-inference
@@ -12268,6 +15131,13 @@ categories:
     in_scope: false
     was:
     - grn-inference
+  tmle.npvi:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   to_ast:
     categories: []
     confidence: high
@@ -12287,6 +15157,16 @@ categories:
     in_scope: false
     was:
     - grn-inference
+  torch_ecpg:
+    categories:
+    - molecular-qtl
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
+    - nucleosome-chromatin
+    - dna-methylation
   trafac:
     audited: true
     categories:
@@ -12346,6 +15226,12 @@ categories:
     confidence: high
     in_scope: false
     was: []
+  trim_galore:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
   triplexfpp:
     categories: []
     confidence: high
@@ -12421,6 +15307,19 @@ categories:
     was:
     - regulatory-variants
     - nucleosome-chromatin
+  txreginfra:
+    categories:
+    - grn-inference
+    confidence: low
+    in_scope: true
+    was:
+    - molecular-qtl
+  uncalled:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - dna-methylation
   underiicrms:
     categories:
     - comparative
@@ -12506,12 +15405,26 @@ categories:
     in_scope: true
     was:
     - tfbs-prediction
+  vepad:
+    categories:
+    - regulatory-variants
+    confidence: medium
+    in_scope: true
+    was:
+    - histone-marks
+    - dna-methylation
   viennngs:
     categories: []
     confidence: high
     in_scope: false
     was:
     - peak-calling
+  viralcc:
+    categories: []
+    confidence: high
+    in_scope: false
+    was:
+    - chromatin-3d
   virhostlncr:
     categories: []
     confidence: high
@@ -12546,6 +15459,14 @@ categories:
     in_scope: true
     was:
     - nucleosome-chromatin
+  watermelon:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   waveseqr:
     categories:
     - peak-calling
@@ -12562,6 +15483,30 @@ categories:
     in_scope: true
     was:
     - motif-discovery
+  wenda:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  wg-blimp:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
+  wgbssuite:
+    categories:
+    - dna-methylation
+    confidence: high
+    in_scope: true
+    was:
+    - nucleosome-chromatin
+    - dna-methylation
   wintf:
     categories:
     - grn-inference
@@ -12599,6 +15544,14 @@ categories:
     in_scope: true
     was:
     - tfbs-prediction
+  xQTLImp:
+    categories:
+    - molecular-qtl
+    confidence: high
+    in_scope: true
+    was:
+    - molecular-qtl
+    - nucleosome-chromatin
   yahs:
     categories: []
     confidence: high
@@ -23803,6 +26756,10 @@ out_of_scope_confirmed:
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Assigns statistical significance to differences in contact counts in Hi-C experiments
     name: ACCOST
+  Bigram-PGK:
+    categories: []
+    confidence: high
+    in_scope: false
   CancerLSP:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -23817,6 +26774,14 @@ out_of_scope_confirmed:
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Analyses chromosome conformation capture data using digestion-ligation-only Hi-C protocol
     name: DLO Hi-C
+  Dynalogo:
+    categories: []
+    confidence: high
+    in_scope: false
+  Episo:
+    categories: []
+    confidence: high
+    in_scope: false
   Fertility-GRU:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -23850,6 +26815,10 @@ out_of_scope_confirmed:
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Analyses Hi-C data with filtering, binning, normalisation, and visualisation
     name: HiCeekR
+  MOSClip:
+    categories: []
+    confidence: high
+    in_scope: false
   Meffil:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -23857,6 +26826,10 @@ out_of_scope_confirmed:
     description: Analyzes DNA methylation data from Infinium BeadChips for epigenome-wide association
       studies
     name: Meffil
+  PSMD:
+    categories: []
+    confidence: high
+    in_scope: false
   PlantCircNet:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -23864,6 +26837,14 @@ out_of_scope_confirmed:
     description: Provides plant circRNA-miRNA-gene regulatory networks, circRNA information, and expression
       profiles
     name: PlantCircNet
+  Scan:
+    categories: []
+    confidence: high
+    in_scope: false
+  ab1lens:
+    categories: []
+    confidence: high
+    in_scope: false
   aptcompare:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -23886,12 +26867,52 @@ out_of_scope_confirmed:
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Analyses bisulfite sequencing data for mapping, annotation, and variant calling
     name: BAT
+  bgd:
+    categories: []
+    confidence: medium
+    in_scope: false
   bhi-cect:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Finds preferentially self-interacting chromosome clusters using Hi-C data
     name: BHi-Cect
+  bigmpi4py:
+    categories: []
+    confidence: high
+    in_scope: false
+  bioconductor-adimpute:
+    categories: []
+    confidence: high
+    in_scope: false
+  bioconductor-deconvr:
+    categories: []
+    confidence: medium
+    in_scope: false
+  bioconductor-pagerank:
+    categories: []
+    confidence: high
+    in_scope: false
+  bioconductor-rnaagecalc:
+    categories: []
+    confidence: high
+    in_scope: false
+  bioconductor-scdblfinder:
+    categories: []
+    confidence: high
+    in_scope: false
+  bioconductor-seqtometry:
+    categories: []
+    confidence: low
+    in_scope: false
+  cagecavitycalc_ic_i3:
+    categories: []
+    confidence: high
+    in_scope: false
+  cdna-detector:
+    categories: []
+    confidence: high
+    in_scope: false
   champ:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -23911,12 +26932,20 @@ out_of_scope_confirmed:
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Visualises regional epigenome-wide association scan results and DNA co-methylation patterns
     name: coMET
+  computase:
+    categories: []
+    confidence: high
+    in_scope: false
   coolpuppy:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Performs pile-up analysis on Hi-C data in .cool format
     name: coolpup.py
+  correlogo:
+    categories: []
+    confidence: high
+    in_scope: false
   covnorm:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -23948,6 +26977,14 @@ out_of_scope_confirmed:
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Detects differential genomic regions at TAD level between two Hi-C contact maps
     name: DiffGR
+  dlocalmotif:
+    categories: []
+    confidence: high
+    in_scope: false
+  e-crisp:
+    categories: []
+    confidence: high
+    in_scope: false
   effectR:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -23962,12 +26999,20 @@ out_of_scope_confirmed:
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Generates fine-resolution Hi-C contact maps using a generative adversarial framework
     name: EnHiC
+  entrez_gene:
+    categories: []
+    confidence: high
+    in_scope: false
   esshi-c:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Performs essential component analysis on Hi-C matrices for clustering, phasing, and quantification
     name: essHi-C
+  fc-r2:
+    categories: []
+    confidence: high
+    in_scope: false
   fingerprintscan:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -23976,6 +27021,10 @@ out_of_scope_confirmed:
     note: 6 samples, 2 families, all out of scope (2026-09-07)
     runs: 6
     unanimous: true
+  fire-pro:
+    categories: []
+    confidence: high
+    in_scope: false
   firecaller:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -23988,12 +27037,36 @@ out_of_scope_confirmed:
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Assigns statistical confidence estimates to chromosomal contact maps from Hi-C data
     name: FitHiC
+  full-parasites:
+    categories: []
+    confidence: high
+    in_scope: false
+  genesetcluster:
+    categories: []
+    confidence: high
+    in_scope: false
+  ggmsa:
+    categories: []
+    confidence: high
+    in_scope: false
+  grafss:
+    categories: []
+    confidence: high
+    in_scope: false
+  grit:
+    categories: []
+    confidence: high
+    in_scope: false
   hammock:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Clusters peptide sequences from input data
     name: Hammock
+  hgfdb:
+    categories: []
+    confidence: high
+    in_scope: false
   hicGAN:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24001,6 +27074,10 @@ out_of_scope_confirmed:
     description: Infers super-resolution Hi-C data from low-resolution data using generative adversarial
       networks
     name: hicGAN
+  hicbin:
+    categories: []
+    confidence: high
+    in_scope: false
   hicenterprise:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24058,6 +27135,10 @@ out_of_scope_confirmed:
     note: 6 samples, 2 families, all out of scope (2026-09-07)
     runs: 6
     unanimous: true
+  hsm6ap:
+    categories: []
+    confidence: high
+    in_scope: false
   idbp-dep:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24073,6 +27154,18 @@ out_of_scope_confirmed:
     note: 6 samples, 2 families, all out of scope (2026-09-07)
     runs: 6
     unanimous: true
+  ismp-grey:
+    categories: []
+    confidence: high
+    in_scope: false
+  jassa:
+    categories: []
+    confidence: high
+    in_scope: false
+  logobar:
+    categories: []
+    confidence: high
+    in_scope: false
   malacoda:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24080,6 +27173,18 @@ out_of_scope_confirmed:
     description: Bayesian modelling of high-throughput sequencing assays for DNA barcoding, genome annotation,
       and variant calling
     name: malacoda
+  mamba-seq:
+    categories: []
+    confidence: high
+    in_scope: false
+  merantk:
+    categories: []
+    confidence: high
+    in_scope: false
+  mice:
+    categories: []
+    confidence: high
+    in_scope: false
   motif3d:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24088,12 +27193,28 @@ out_of_scope_confirmed:
     note: 6 samples, 2 families, all out of scope (2026-09-07)
     runs: 6
     unanimous: true
+  mountainClimber:
+    categories: []
+    confidence: high
+    in_scope: false
   multimm:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Reconstructs whole genome 3D structures using OpenMM for modelling and visualisation
     name: MultiMM
+  mutationmotif:
+    categories: []
+    confidence: medium
+    in_scope: false
+  mvda:
+    categories: []
+    confidence: low
+    in_scope: false
+  nadbinder:
+    categories: []
+    confidence: high
+    in_scope: false
   ncfans-v2:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24116,6 +27237,18 @@ out_of_scope_confirmed:
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Discovers sequence motifs in quantitative peptide data
     name: NNAlign
+  novoalign:
+    categories: []
+    confidence: high
+    in_scope: false
+  novoaligncs:
+    categories: []
+    confidence: high
+    in_scope: false
+  omicsprint:
+    categories: []
+    confidence: high
+    in_scope: false
   orchestrating_chromosome_conformation:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24123,12 +27256,24 @@ out_of_scope_confirmed:
     description: Orchestrates chromosome conformation capture analysis with a Bioconductor book and R
       package suite
     name: Orchestrating chromosome conformation capture analysis with Bioconductor
+  orfik:
+    categories: []
+    confidence: high
+    in_scope: false
   pareidolia:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Detects intensity changes in Hi-C patterns between two groups of samples
     name: pareidolia
+  piranha-peak:
+    categories: []
+    confidence: high
+    in_scope: false
+  pombase_motif_search:
+    categories: []
+    confidence: high
+    in_scope: false
   ppi-miner:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24153,6 +27298,10 @@ out_of_scope_confirmed:
     note: 6 samples, 2 families, all out of scope (2026-09-07)
     runs: 6
     unanimous: true
+  protein_sequence_logos:
+    categories: []
+    confidence: high
+    in_scope: false
   protomata:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24161,6 +27310,18 @@ out_of_scope_confirmed:
     note: 6 samples, 2 families, all out of scope (2026-09-07)
     runs: 6
     unanimous: true
+  raaclogo:
+    categories: []
+    confidence: high
+    in_scope: false
+  radar-rna:
+    categories: []
+    confidence: high
+    in_scope: false
+  randomize:
+    categories: []
+    confidence: medium
+    in_scope: false
   rbpbench:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24168,6 +27329,10 @@ out_of_scope_confirmed:
     description: Evaluates CLIP-seq and related genomic region data using known RNA-binding protein binding
       motifs
     name: RBPBench
+  rbscore:
+    categories: []
+    confidence: high
+    in_scope: false
   reactr:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24175,6 +27340,14 @@ out_of_scope_confirmed:
     description: Characterizes gene families from sequence to experimental design using a modularized
       Snakemake workflow
     name: REACTR
+  reptilearn:
+    categories: []
+    confidence: high
+    in_scope: false
+  rew-isa:
+    categories: []
+    confidence: high
+    in_scope: false
   rnamotifscanx:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24183,6 +27356,14 @@ out_of_scope_confirmed:
     note: 6 samples, 2 families, all out of scope (2026-09-07)
     runs: 6
     unanimous: true
+  rppocket:
+    categories: []
+    confidence: high
+    in_scope: false
+  scask:
+    categories: []
+    confidence: high
+    in_scope: false
   scdec-hi-c:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24197,6 +27378,10 @@ out_of_scope_confirmed:
     note: 6 samples, 2 families, all out of scope (2026-09-07)
     runs: 6
     unanimous: true
+  seq2logo:
+    categories: []
+    confidence: high
+    in_scope: false
   shark.capture:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24211,6 +27396,10 @@ out_of_scope_confirmed:
     - deepseek-ai/DeepSeek-V3.1-Terminus
     description: Identifies chromatin loops from multiplexed DNA FISH data using a computational pipeline
     name: SnapFISH
+  snoscan:
+    categories: []
+    confidence: high
+    in_scope: false
   spectraltad:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24218,6 +27407,14 @@ out_of_scope_confirmed:
     description: Defines a hierarchy of topologically associated domains using spectral clustering on
       Hi-C data
     name: SpectralTAD
+  spliceplot:
+    categories: []
+    confidence: high
+    in_scope: false
+  sse-pssm:
+    categories: []
+    confidence: high
+    in_scope: false
   stonemod:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24241,6 +27438,14 @@ out_of_scope_confirmed:
     note: 6 samples, 2 families, all out of scope (2026-09-07)
     runs: 6
     unanimous: true
+  subtype-gan:
+    categories: []
+    confidence: high
+    in_scope: false
+  tdbasedufe:
+    categories: []
+    confidence: medium
+    in_scope: false
   telobase:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash
@@ -24249,6 +27454,14 @@ out_of_scope_confirmed:
     note: 6 samples, 2 families, all out of scope (2026-09-07)
     runs: 6
     unanimous: true
+  trim_galore:
+    categories: []
+    confidence: high
+    in_scope: false
+  uncalled:
+    categories: []
+    confidence: high
+    in_scope: false
   wregex:
     agreed_by:
     - deepseek-ai/DeepSeek-V4-Flash

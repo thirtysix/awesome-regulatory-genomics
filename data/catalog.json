@@ -12,7 +12,7 @@
    "inferred": 108,
    "curated": 255
   },
-  "llm_assisted": 1720,
+  "llm_assisted": 1998,
   "llm_scope_dropped": 21
  },
  "tools": [
@@ -737,7 +737,6 @@
    "name": "SeSAMe",
    "description": "Tools to analyze & visualize Illumina Infinium methylation arrays.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -794,8 +793,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/minfi"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -887,7 +889,6 @@
    "name": "Juicebox",
    "description": "Juicebox is visualization software for Hi-C data.",
    "categories": [
-    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -936,8 +937,11 @@
     "pmid:27467249"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -955,7 +959,6 @@
    "name": "Juicer",
    "description": "Juicer is a platform for analyzing kilobase resolution Hi-C data",
    "categories": [
-    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -1005,8 +1008,11 @@
     "pmid:27467249"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -1094,7 +1100,11 @@
    "id": "rsubread",
    "name": "Rsubread",
    "description": "Alignment, quantification and analysis of RNA sequencing data (including both bulk RNA-seq and scRNA-seq) and DNA sequenicng data (including ATAC-seq, ChIP-seq, WGS, WES etc)",
-   "categories": [],
+   "categories": [
+    "peak-calling",
+    "peak-annotation",
+    "nucleosome-chromatin"
+   ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/Rsubread",
    "repo_url": "",
@@ -1141,8 +1151,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/Rsubread"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "peak-calling",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -2425,7 +2438,6 @@
    "name": "BSMAP",
    "description": "short reads mapping software for bisulfite sequencing",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -2470,8 +2482,11 @@
     "pmid:19635165"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -2614,7 +2629,6 @@
    "name": "wateRmelon",
    "description": "15 flavours of betas and three performance metrics, with methods for objects produced by methylumi and minfi packages.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -2665,8 +2679,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/wateRmelon"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -2976,8 +2993,7 @@
    "name": "PipMaker",
    "description": "Aligns two long DNA sequences to identify conserved segments and produces percent identity plots",
    "categories": [
-    "tfbs-prediction",
-    "regulatory-elements"
+    "comparative"
    ],
    "tier": "core",
    "homepage": "http://bio.cse.psu.edu/",
@@ -3027,10 +3043,11 @@
    ],
    "_registries": {},
    "_llm_applied": [
+    "categories",
     "description"
    ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "comparative",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "PipMaker\u2014A Web Server for Aligning Two Genomic DNA Sequences",
@@ -4142,7 +4159,7 @@
    "name": "cicero",
    "description": "Cicero computes putative cis-regulatory maps from single-cell chromatin accessibility data",
    "categories": [
-    "nucleosome-chromatin",
+    "grn-inference",
     "single-cell"
    ],
    "tier": "core",
@@ -4185,8 +4202,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/cicero"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "Cicero Predicts cis-Regulatory DNA Interactions from Single-Cell Chromatin Accessibility Data",
@@ -5562,8 +5582,8 @@
    "name": "Open Targets Genetics",
    "description": "Open Targets Genetics is a robust tool highlighting variant-centric statistical evidence to allow both prioritisation of candidate causal variants at trait-associated loci and identification of potential drug targets",
    "categories": [
-    "molecular-qtl",
-    "chromatin-3d"
+    "regulatory-variants",
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "https://genetics.opentargets.org",
@@ -5608,8 +5628,11 @@
     "pmid:33045747"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "molecular-qtl",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -7423,7 +7446,6 @@
    "name": "DNA-methyaltion-based age predictor",
    "description": "A chronological age predictor based on DNA methylation",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -7471,8 +7493,11 @@
     "pmid:31443728"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -8325,7 +8350,6 @@
    "name": "ERNE",
    "description": "Extended Randomized Numerical alignEr for accurate alignment of NGS reads",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -8372,8 +8396,11 @@
     "pmid:24376861"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -8526,7 +8553,6 @@
    "name": "Methpipe",
    "description": "The MethPipe software package is a computational pipeline for analyzing bisulfite sequencing data (BS-seq, WGBS and RRBS)",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -8571,8 +8597,11 @@
     "pmid:24324667"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "A Reference Methylome Database and Analysis Pipeline to Facilitate Integrative and Comparative Epigenomics",
@@ -10630,8 +10659,7 @@
    "name": "MotifSampler",
    "description": "MotifSampler tries to find over-represented motifs in the upstream region of a set of co-regulated genes",
    "categories": [
-    "motif-discovery",
-    "motif-scanning"
+    "motif-discovery"
    ],
    "tier": "core",
    "homepage": "http://homes.esat.kuleuven.be/~sistawww/bioi/thijs/Work/MotifSampler.html",
@@ -10678,6 +10706,9 @@
     "pmid:11751219"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "motif-discovery",
    "homepage_status": "",
@@ -10697,7 +10728,6 @@
    "name": "SCZEWAS",
    "description": "Analysis of co-localization of genetic associations and differential DNA methylation.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -10743,8 +10773,11 @@
     "pmid:27572077"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -11372,7 +11405,7 @@
    "description": "This package provides a framework for the quantification and analysis of Short Reads",
    "categories": [
     "peak-calling",
-    "dna-methylation"
+    "chip-resources"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/QuasR",
@@ -11428,6 +11461,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/QuasR"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "peak-calling",
    "homepage_status": "",
@@ -12004,7 +12040,7 @@
    "name": "SNiPA",
    "description": "The tool offers both functional annotations and linkage disequilibrium information for bi-allelic genomic variants (SNPs and SNVs)",
    "categories": [
-    "molecular-qtl"
+    "regulatory-variants"
    ],
    "tier": "core",
    "homepage": "http://snipa.helmholtz-muenchen.de/snipa/",
@@ -12050,8 +12086,11 @@
     "pmid:25431330"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "molecular-qtl",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -13027,7 +13066,6 @@
    "name": "SMART App",
    "description": "an interactive web application for comprehensive DNA methylation analysis and visualization",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -13074,8 +13112,11 @@
     "pmid:31805986"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "unreachable",
    "repo_status": "",
    "publication_title": "",
@@ -13228,7 +13269,6 @@
    "name": "Bis-SNP",
    "description": "A package based on the Genome Analysis Toolkit map-reduce framework for genotyping in bisulfite treated massively parallel sequencing on Illumina platform",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -13277,8 +13317,11 @@
     "pmid:22784381"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -15149,7 +15192,6 @@
    "name": "iDNA-Methyl",
    "description": "This web-server is according to its genetic codes by combining its trinucleotide composition (TNC) and the pseudo amino acid components (PseAAC) of the protein translated from the DNA sample",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -15194,8 +15236,11 @@
     "pmid:25596338"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "unreachable",
    "repo_status": "",
    "publication_title": "",
@@ -16655,7 +16700,6 @@
    "name": "methylGSA",
    "description": "The main functions for methylGSA are methylglm and methylRRA",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -16706,8 +16750,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/methylGSA"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -16725,7 +16772,6 @@
    "name": "MethylSig",
    "description": "MethylSig is a package for testing for differentially methylated cytosines (DMCs) or regions (DMRs) in whole-genome bisulfite sequencing (WGBS) or reduced representation bisulfite sequencing (RRBS) experiments",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -16773,8 +16819,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/methylSig"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -18164,9 +18213,6 @@
    "name": "DNA Methylation Interactive Visualization Database (DNMIVD)",
    "description": "DNMIVD is a comprehensive annotation and interactive visualization database for DNA methylation profile of diverse human cancer constructed with high throughput microarray data from TCGA and GEO databases, and it also integrates some data from Pancan-meQTL and HACER databases",
    "categories": [
-    "chip-resources",
-    "molecular-qtl",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -18214,8 +18260,11 @@
     "pmid:31598709"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -18488,7 +18537,6 @@
    "name": "dmrseq",
    "description": "This package implements an approach for scanning the genome to detect and perform accurate inference on differentially methylated regions from Whole Genome Bisulfite Sequencing data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -18539,8 +18587,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/dmrseq"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -19579,7 +19630,6 @@
    "name": "EpiSmokEr",
    "description": "A robust classifier to determine smoking status from DNA methylation data | Aim: Smoking strongly influences DNA methylation, with current and never smokers exhibiting different methylation profiles",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -19625,8 +19675,11 @@
     "pmid:31466478"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -20950,7 +21003,8 @@
    "name": "Gramene database",
    "description": "This database is a resource for major model and crop plants including Arabidopsis, Brachypodium, maize, sorghum, poplar and grape in addition to several species of rice",
    "categories": [
-    "molecular-qtl"
+    "molecular-qtl",
+    "comparative"
    ],
    "tier": "core",
    "homepage": "http://www.gramene.org",
@@ -20997,6 +21051,9 @@
     "pmid:21076153"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "molecular-qtl",
    "homepage_status": "",
@@ -22731,7 +22788,6 @@
    "name": "epiTOC2",
    "description": "epiTOC2 is an R-script that aims to estimate the mitotic age of a sample profiled genome-wide at the DNA methylation level",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -22781,8 +22837,11 @@
     "pmid:32580750"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -22941,7 +23000,6 @@
    "name": "FEM",
    "description": "This package performs a systems-level integrative analysis of DNA methylation and gene expression data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -22989,8 +23047,11 @@
    "_registries": {
     "bioconductor": "http://bioconductor.org/packages/release/bioc/html/FEM.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "dead",
    "repo_status": "",
    "publication_title": "",
@@ -23008,7 +23069,6 @@
    "name": "FuncEpiMod",
    "description": "Novel functional supervised algorithm for the integrative analysis of Infinium 450k DNA methylation and matched or unmatched gene expression data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -23056,8 +23116,11 @@
     "pmid:24794928"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -23149,8 +23212,7 @@
    "name": "EWAS Catalog",
    "description": "A database of epigenome-wide association studies.",
    "categories": [
-    "chip-resources",
-    "nucleosome-chromatin"
+    "dna-methylation"
    ],
    "tier": "core",
    "homepage": "http://www.ewascatalog.org",
@@ -23201,8 +23263,11 @@
     "pmid:35592546"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -23477,7 +23542,6 @@
    "name": "eDMR",
    "description": "An R program for comprehensive DMR (differentially methylated regions) analysis based on bimodal normal distribution model and cost function for regional methylation analysis.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -23523,8 +23587,11 @@
     "pmid:23735126"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -24503,7 +24570,6 @@
    "name": "Mango",
    "description": "Complete ChIA-PET (Chromatin Interaction Analysis by Paired-End Tag sequencing) data analysis pipeline that provides statistical confidence estimates for interactions and corrects for major sources of bias including differential peak enrichment and genomic proximity.",
    "categories": [
-    "peak-annotation",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -24550,8 +24616,11 @@
     "pmid:26034063"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "peak-annotation",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -25691,7 +25760,6 @@
    "name": "BatMeth2",
    "description": "Integrated package for bisulfite DNA methylation data analysis with Indel-sensitive mapping.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -25740,8 +25808,11 @@
     "pmid:30669962"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -26043,8 +26114,7 @@
    "name": "ProGeM",
    "description": "A framework for the prioritization of candidate causal genes at molecular quantitative trait loci",
    "categories": [
-    "molecular-qtl",
-    "nucleosome-chromatin"
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "https://github.com/ds763/ProGeM",
@@ -26095,6 +26165,9 @@
     "pmid:30239796"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "molecular-qtl",
    "homepage_status": "",
@@ -26590,7 +26663,6 @@
    "name": "MethylNet",
    "description": "An automated and modular deep learning approach for DNA methylation analysis",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -26639,8 +26711,11 @@
     "pmid:32183722"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -26658,7 +26733,6 @@
    "name": "BiQ Analyzer HT",
    "description": "BiQ Analyzer HT is an enhanced version of BiQ Analyzer that supports locus-specific analysis and visualization of high-throughput bisulfite sequencing data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -26707,8 +26781,11 @@
     "pmid:21565797"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "unreachable",
    "repo_status": "",
    "publication_title": "",
@@ -27723,7 +27800,6 @@
    "name": "DMRcaller",
    "description": "Uses Bisulfite sequencing data in two conditions and identifies differentially methylated regions between the conditions in CG and non-CG context",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -27771,8 +27847,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/DMRcaller"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -27858,7 +27937,6 @@
    "name": "shinyMethyl",
    "description": "Interactive tool for visualizing Illumina methylation array data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -27908,8 +27986,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/shinyMethyl"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -28931,7 +29012,11 @@
    "id": "bioconductor-monalisa",
    "name": "monaLisa",
    "description": "Useful functions to work with sequence motifs in the analysis of genomics data",
-   "categories": [],
+   "categories": [
+    "motif-discovery",
+    "motif-scanning",
+    "motif-comparison"
+   ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/monaLisa",
    "repo_url": "https://github.com/fmicompbio/monaLisa",
@@ -28972,8 +29057,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/monaLisa"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "motif-discovery",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "monaLisa: an R/Bioconductor package for identifying regulatory motifs",
@@ -30146,8 +30234,6 @@
    "name": "EWAS Data Hub",
    "description": "A resource of DNA methylation array data and metadata.",
    "categories": [
-    "chip-resources",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -30195,8 +30281,11 @@
     "pmid:31584095"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -30553,8 +30642,6 @@
    "name": "DNA Methylation Database",
    "description": "The database contains information about the occurrence of methylated cytosines in the DNA.",
    "categories": [
-    "chip-resources",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -30600,8 +30687,11 @@
     "pmid:11125109"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -32246,8 +32336,6 @@
    "name": "DiseaseMeth",
    "description": "The Human Disease Methylation Database Version 3.0 is a web-based resource that focuses on the abnormal methylome of human diseases.",
    "categories": [
-    "chip-resources",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -32297,8 +32385,11 @@
     "pmid:34792145"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -32588,7 +32679,7 @@
    "name": "iEnhancer-XG",
    "description": "Interpretable sequence-based enhancers and their strength predictor",
    "categories": [
-    "nucleosome-chromatin"
+    "regulatory-elements"
    ],
    "tier": "core",
    "homepage": "https://github.com/jimmyrate/ienhancer-xg",
@@ -32634,8 +32725,11 @@
     "pmid:33119044"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -33048,7 +33142,6 @@
    "name": "BSBolt",
    "description": "BiSuflite Bolt (BSBolt) is a fast and scalable bisulfite sequencing processing platform",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -33103,8 +33196,11 @@
    "_registries": {
     "pypi": "https://pypi.org/project/BSBolt/"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -33823,7 +33919,6 @@
    "name": "SOCS",
    "description": "SOLiD reference based, un-gapped alignment with bisulfite capability",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -33869,8 +33964,11 @@
     "pmid:18842598"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -34772,7 +34870,6 @@
    "name": "TADCompare",
    "description": "An R Package for Differential and Temporal Analysis of Topologically Associated Domains",
    "categories": [
-    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -34820,8 +34917,11 @@
     "pmid:32211023"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -35051,7 +35151,6 @@
    "description": "Database which focuses on the storage and integration of histone modification datasets that were obtained from laboratory experiments",
    "categories": [
     "chip-resources",
-    "nucleosome-chromatin",
     "histone-marks"
    ],
    "tier": "core",
@@ -35101,6 +35200,9 @@
     "pmid:19892823"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "chip-resources",
    "homepage_status": "",
@@ -35802,7 +35904,6 @@
    "name": "DMRfinder",
    "description": "Identifying differentially methylated regions from MethylC-seq (bisulfite-sequencing) data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -35849,8 +35950,11 @@
     "pmid:29187143"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -36708,7 +36812,6 @@
    "name": "scDART",
    "description": "scDART (single cell Deep learning model for ATAC-Seq and RNA-Seq Trajectory integration) is a scalable deep learning framework that embed the two data modalities of single cells, scRNA-seq and scATAC-seq data, into a shared low-dimensional latent space while preserving cell trajectory structures",
    "categories": [
-    "chromatin-3d",
     "single-cell"
    ],
    "tier": "core",
@@ -36758,8 +36861,11 @@
     "doi:10.1186/s13059-022-02706-x"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chromatin-3d",
+   "primary_category": "single-cell",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -37363,7 +37469,8 @@
    "name": "GATE",
    "description": "Probabilistic model to annotate the genome",
    "categories": [
-    "nucleosome-chromatin"
+    "regulatory-elements",
+    "histone-marks"
    ],
    "tier": "core",
    "homepage": "http://systemsbio.ucsd.edu/GATE/",
@@ -37411,8 +37518,11 @@
     "pmid:23033340"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -38217,7 +38327,6 @@
    "name": "SwDMR",
    "description": "swDMR: a sliding window approach to identify differentially methylated regions based on bisulfite sequencing",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -38263,8 +38372,11 @@
     "pmid:26176536"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -39556,8 +39668,7 @@
    "name": "Decon2",
    "description": "Decon2 is a statistical framework for estimating cell counts using molecular profiling such as expression or methylation data from heterogeneous samples (Decon-cell) and consecutive deconvolution of expression quantitative trait loci (Decon-eQTL) into each cell subpopulation.",
    "categories": [
-    "molecular-qtl",
-    "nucleosome-chromatin"
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "https://github.com/molgenis/systemsgenetics/tree/master/Decon2",
@@ -39607,6 +39718,9 @@
     "pmid:32532224"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "molecular-qtl",
    "homepage_status": "",
@@ -41637,7 +41751,6 @@
    "name": "HOME",
    "description": "HOME (histogram of methylation) is a python package for differential methylation region (DMR) identification.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -41685,8 +41798,11 @@
     "pmid:31096906"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -43709,7 +43825,6 @@
    "name": "SAAP-BS",
    "description": "Streamlined Analysis and Annotation Pipeline for Reduced Representation Bisulfite Sequencing) offers an end-to-end solution for analyzing and interpreting next-generation methylation sequencing data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -43759,8 +43874,11 @@
     "pmid:22689387"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -46544,7 +46662,6 @@
    "name": "ipDMR",
    "description": "Identification of differentially methylated regions with interval p-values",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -46598,9 +46715,12 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/release/bioc/html/ENmix.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "note": "url reviewed 2026-09-03: https://bioconductor.org/packages/release/bioc/html/ENmix.html resolves but serves different software, and no replacement was found; pointing at the paper instead",
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -46928,7 +47048,7 @@
    "name": "DRIMust",
    "description": "DRIMUST is a software implementation of a new statistical and algorithmic approach that we developed to enable efficient motif searches, covering a broader range of motif spaces comparing with state of the art motif searching tools",
    "categories": [
-    "motif-scanning"
+    "motif-discovery"
    ],
    "tier": "core",
    "homepage": "http://drimust.technion.ac.il/",
@@ -46972,8 +47092,11 @@
     "pmid:22416066"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "motif-scanning",
+   "primary_category": "motif-discovery",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -47064,7 +47187,6 @@
    "name": "iDNA-ABT",
    "description": "A generic webserver for predicting DNA methylation sites",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -47112,8 +47234,11 @@
     "pmid:34601568"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -47905,7 +48030,8 @@
    "name": "Rbowtie2",
    "description": "This package provides a framework and complete preset pipeline for quantification and analysis of ATAC-seq Reads",
    "categories": [
-    "peak-calling"
+    "peak-calling",
+    "nucleosome-chromatin"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/Rbowtie2",
@@ -47950,6 +48076,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/Rbowtie2"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "peak-calling",
    "homepage_status": "",
@@ -48186,7 +48315,6 @@
    "name": "hiHMM",
    "description": "New Bayesian non-parametric method to jointly infer chromatin state maps in multiple genomes (different cell types, developmental stages, even multiple species) using genome-wide histone modification data.",
    "categories": [
-    "nucleosome-chromatin",
     "histone-marks"
    ],
    "tier": "core",
@@ -48234,8 +48362,11 @@
     "pmid:25725496"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "histone-marks",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -48973,7 +49104,6 @@
    "name": "methimpute",
    "description": "This package implements functions for calling methylation for all cytosines in the genome.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -49020,8 +49150,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/methimpute"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -49105,7 +49238,6 @@
    "name": "Selfish",
    "description": "discovery of differential chromatin interactions via a self-similarity measure | SELFISH (Discovery of Differential Chromatin Interactions via a Self-Similarity Measure) is a tool for finding differential chromatin interactions between two Hi-C contact maps",
    "categories": [
-    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -49150,8 +49282,11 @@
     "pmid:31510653"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -49529,7 +49664,6 @@
    "name": "MethylToSNP",
    "description": "Identifying SNPs in Illumina DNA methylation array data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -49581,8 +49715,11 @@
     "pmid:31861999"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -53762,7 +53899,6 @@
    "name": "InfiniumPurify",
    "description": "Simple but effective method to estimate purities from the DNA methylation 450k array data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -53808,8 +53944,11 @@
     "pmid:26112293"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -55745,7 +55884,6 @@
    "name": "MethHC",
    "description": "Information repository of DNA methylation and gene expression in human cancer",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -55795,8 +55933,11 @@
     "pmid:33270889"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "unreachable",
    "repo_status": "",
    "publication_title": "",
@@ -57367,9 +57508,7 @@
    "name": "BISCUIT",
    "description": "An efficient, standards-compliant tool suite for simultaneous genetic and epigenetic inference in bulk and single-cell studies.",
    "categories": [
-    "nucleosome-chromatin",
-    "dna-methylation",
-    "single-cell"
+    "dna-methylation"
    ],
    "tier": "core",
    "homepage": "https://huishenlab.github.io/biscuit/",
@@ -57422,8 +57561,11 @@
    "_registries": {
     "bioconductor": "https://www.bioconductor.org/packages/release/bioc/html/biscuiteer.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -58447,7 +58589,8 @@
    "name": "GBAT",
    "description": "A gene-based association test for robust detection of trans-gene regulation",
    "categories": [
-    "nucleosome-chromatin"
+    "regulatory-variants",
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "https://github.com/xuanyao/GBAT",
@@ -58498,8 +58641,11 @@
     "pmid:32831138"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -58660,6 +58806,7 @@
    "name": "LocusFocus",
    "description": "A web-based colocalization tool for the annotation and functional follow-up of GWAS",
    "categories": [
+    "regulatory-variants",
     "molecular-qtl"
    ],
    "tier": "core",
@@ -58710,8 +58857,11 @@
     "doi:10.1371/journal.pcbi.1008336"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "molecular-qtl",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -59124,7 +59274,8 @@
    "name": "CMF",
    "description": "Contrast motif finder that finds motifs with differential enrichment between two datasets",
    "categories": [
-    "motif-discovery"
+    "motif-discovery",
+    "motif-scanning"
    ],
    "tier": "core",
    "homepage": "http://www.stat.ucla.edu/~zhou/CMF/index.html",
@@ -59169,6 +59320,9 @@
     "pmid:20870645"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "motif-discovery",
    "homepage_status": "",
@@ -62868,7 +63022,6 @@
    "name": "methylCC",
    "description": "Technology-independent estimation of cell type composition using differentially methylated regions",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -62918,8 +63071,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/release/methylCC"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -64122,7 +64278,6 @@
    "name": "M3D",
    "description": "This package identifies statistically significantly differentially methylated regions of CpGs",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -64171,8 +64326,11 @@
    "_registries": {
     "bioconductor": "http://bioconductor.org/packages/release/bioc/html/M3D.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -66115,7 +66273,6 @@
    "name": "BEclear",
    "description": "Provides functions to detect and correct for batch effects in DNA methylation data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -66164,8 +66321,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/BEclear"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -66601,7 +66761,6 @@
    "name": "CpGtools",
    "description": "A Python Package for DNA Methylation Analysis",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -66650,8 +66809,11 @@
     "pmid:31808791"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -66741,7 +66903,7 @@
    "name": "Cscan",
    "description": "Web resource that includes a large collection of genome-wide ChIP-Seq experiments performed on TFs, histone modifications, RNA polymerases and others",
    "categories": [
-    "histone-marks"
+    "chip-resources"
    ],
    "tier": "core",
    "homepage": "http://www.beaconlab.it/cscan",
@@ -66783,8 +66945,11 @@
     "pmid:22669907"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "histone-marks",
+   "primary_category": "chip-resources",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "Cscan: finding common regulators of a set of genes by using a collection of genome-wide ChIP-seq datasets",
@@ -66802,7 +66967,6 @@
    "name": "DecompPipeline",
    "description": "DecompPipeline provides a comprehensive list of preprocessing functions for performing reference-free deconvolution of complex DNA methylation data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -66843,8 +67007,11 @@
     "pmid:32978601"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -66918,8 +67085,6 @@
    "name": "EpigenCentral",
    "description": "EpigenCentral provides online analyses of epigenetic patterns related to diseases, intended for the broad biomedical community and clinical practitioners",
    "categories": [
-    "chip-resources",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -66967,8 +67132,11 @@
     "pmid:32623772"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -67042,7 +67210,6 @@
    "name": "GMQN",
    "description": "GMQN is a reference based method that removes unwanted technical variations at signal intensity level between samples for 450K and 850K DNA methylation array",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -67091,8 +67258,11 @@
     "doi:10.1101/2021.09.06.459116"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -67548,7 +67718,7 @@
    "name": "RCAS",
    "description": "RCAS is an R/Bioconductor package designed as a generic reporting tool for the functional analysis of transcriptome-wide regions of interest detected by high-throughput experiments",
    "categories": [
-    "motif-discovery"
+    "peak-annotation"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/RCAS",
@@ -67604,8 +67774,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/RCAS"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "motif-discovery",
+   "primary_category": "peak-annotation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -68650,7 +68823,6 @@
    "name": "scbean",
    "description": "Scbean integrates a range of models for single-cell data analysis, including dimensionality reduction, remvoing batch effects, and transferring well-annotated cell type labels from scRNA-seq to scATAC-seq and spatial resoved transcriptomics.",
    "categories": [
-    "chromatin-3d",
     "single-cell"
    ],
    "tier": "core",
@@ -68700,8 +68872,11 @@
     "pmid:34585247"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chromatin-3d",
+   "primary_category": "single-cell",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -68792,7 +68967,6 @@
    "name": "scTAM-seq",
    "description": "scTAM-seq enables targeted high-confidence analysis of DNA methylation in single cells.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation",
     "single-cell"
    ],
@@ -68845,8 +69019,11 @@
     "pmid:36307828"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -69005,8 +69182,6 @@
    "name": "ASMdb",
    "description": "Allele-Specific DNA Methylation Databases (ASMdb) is a comprehensive database for allele-specific DNA methylation in diverse organisms",
    "categories": [
-    "chip-resources",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -69056,8 +69231,11 @@
     "pmid:34664666"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -69539,7 +69717,6 @@
    "name": "Epiclomal",
    "description": "Epiclomal is a method for probabilistic clustering of sparse single-cell DNA methylation data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation",
     "single-cell"
    ],
@@ -69593,8 +69770,11 @@
     "pmid:32966276"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -69612,7 +69792,6 @@
    "name": "Epigenetic Pacemaker",
    "description": "Epigenetic Pacemaker is a fast conditional expectation maximization algorithm for modeling epigenetic state written in Python.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -69663,8 +69842,11 @@
    "_registries": {
     "pypi": "https://pypi.org/project/EpigeneticPacemaker/"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -69809,7 +69991,6 @@
    "name": "MethGo",
    "description": "Simple and effective tool designed for the analysis of data from whole genome bisulfite sequencing (WGBS) and reduced representation bisulfite sequencing (RRBS).",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -69855,8 +70036,11 @@
     "pmid:26680022"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -69874,7 +70058,6 @@
    "name": "methplotlib",
    "description": "Analysis of modified nucleotides from nanopore sequencing",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -69928,8 +70111,11 @@
    "_registries": {
     "pypi": "https://pypi.org/project/methplotlib/"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -70217,7 +70403,6 @@
    "name": "WGBSSuite",
    "description": "Flexible stochastic simulation tool that generates single-base resolution DNA methylation data genome-wide.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -70264,8 +70449,11 @@
     "pmid:25777524"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "unreachable",
    "repo_status": "",
    "publication_title": "",
@@ -70964,6 +71152,7 @@
    "name": "MICMIC",
    "description": "Identification of DNA methylation of distal regulatory regions with causal effects on tumorigenesis.",
    "categories": [
+    "regulatory-variants",
     "dna-methylation"
    ],
    "tier": "core",
@@ -71008,8 +71197,11 @@
     "pmid:29871649"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "dna-methylation",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -71594,7 +71786,6 @@
    "name": "amplikyzer",
    "description": "Automated methylation analysis of amplicons from bisulfite flowgram sequencing",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -71641,8 +71832,11 @@
     "doi:10.7287/PEERJ.PREPRINTS.122V2"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "dead",
    "repo_status": "dead",
    "publication_title": "",
@@ -72517,8 +72711,7 @@
    "name": "powerEQTL",
    "description": "An R package and shiny application for sample size and power calculation of bulk tissue and single-cell eQTL analysis",
    "categories": [
-    "molecular-qtl",
-    "single-cell"
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "https://bwhbioinfo.shinyapps.io/powerEQTL/",
@@ -72569,6 +72762,9 @@
    "_registries": {
     "cran": "https://cran.r-project.org/web/packages/powerEQTL/"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "molecular-qtl",
    "homepage_status": "",
@@ -73059,7 +73255,7 @@
    "name": "EWAS",
    "description": "Epigenome-wide association study software.",
    "categories": [
-    "nucleosome-chromatin"
+    "dna-methylation"
    ],
    "tier": "core",
    "homepage": "http://www.bioapp.org/ewas/",
@@ -73106,8 +73302,11 @@
     "pmid:29566144"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -74034,7 +74233,6 @@
    "name": "scMET",
    "description": "Bayesian modelling of DNA methylation heterogeneity at single-cell resolution",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation",
     "single-cell"
    ],
@@ -74085,8 +74283,11 @@
     "doi:10.1186/s13059-021-02329-8"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -74617,7 +74818,6 @@
    "name": "EstimAge",
    "description": "EstimAge is a webserver hub for the computation of methylation age.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -74666,8 +74866,11 @@
     "pmid:34038548"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "unreachable",
    "repo_status": "",
    "publication_title": "",
@@ -76171,8 +76374,6 @@
    "name": "MethBank",
    "description": "An updated database of DNA methylation across a variety of species.",
    "categories": [
-    "chip-resources",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -76222,8 +76423,11 @@
     "pmid:36318250"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -76241,9 +76445,7 @@
    "name": "MethylStar",
    "description": "A fast and robust pre-processing pipeline for bulk or single-cell whole-genome bisulfite sequencing data",
    "categories": [
-    "nucleosome-chromatin",
-    "dna-methylation",
-    "single-cell"
+    "dna-methylation"
    ],
    "tier": "core",
    "homepage": "https://github.com/jlab-code/MethylStar",
@@ -76295,8 +76497,11 @@
     "pmid:32660416"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -76381,7 +76586,6 @@
    "name": "NanoMethViz",
    "description": "NanoMethViz is a toolkit for visualising methylation data from Oxford Nanopore sequencing",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -76435,8 +76639,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/NanoMethViz"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -76842,7 +77049,6 @@
    "name": "BCREval",
    "description": "BCR evaluator is used to evaluate bisulfite conversion ratio in whole genome shotgun bisulfite sequencing (WGSBS) experiment",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -76891,8 +77097,11 @@
     "pmid:32005131"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -76910,7 +77119,6 @@
    "name": "BioMethyl",
    "description": "R package for Biological interpretation of DNA methylation data in the TCGA cancers context.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -76958,8 +77166,11 @@
     "pmid:30799505"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -77581,8 +77792,7 @@
    "name": "MUSA",
    "description": "MUSA (Motif finding using an UnSupervised Approach) is a new algorithm that can be used either to autonomously find over-represented complex motifs or to estimate search parameters for modern motif finders.",
    "categories": [
-    "motif-discovery",
-    "motif-scanning"
+    "motif-discovery"
    ],
    "tier": "core",
    "homepage": "http://kdbio.inesc-id.pt/~ndm/software/musa.html",
@@ -77624,6 +77834,9 @@
     "pmid:17068086"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "motif-discovery",
    "homepage_status": "",
@@ -77834,8 +78047,6 @@
    "name": "shinyEPICo",
    "description": "A graphical pipeline to analyze Illumina DNA methylation arrays",
    "categories": [
-    "chip-resources",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -77889,8 +78100,11 @@
    "_registries": {
     "bioconductor": "http://bioconductor.org/packages/shinyepico/"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -80062,7 +80276,6 @@
    "name": "Methpat",
    "description": "Summarises the resultant DNA methylation pattern data from the output of Bismark bismark_methylation_extractor.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -80108,8 +80321,11 @@
     "pmid:26911705"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -80127,7 +80343,6 @@
    "name": "MethylExtract",
    "description": "User friendly tool to generate i) high quality, whole genome methylation maps and ii) to detect sequence variation within the same sample preparation.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -80171,8 +80386,11 @@
     "pmid:24627790"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "dead",
    "repo_status": "",
    "publication_title": "",
@@ -82162,8 +82380,7 @@
    "name": "scHiCTools",
    "description": "scHiCTools is a computational toolbox for analyzing single cell Hi-C (high-throughput sequencing for 3C) data which includes functions for Loading single-cell HiC datasets, Screening valid single-cell data, Smoothing the contact maps with linear convolution, random walk or network enhancing, Calculating pairwise similarity using measures include InnerProduct, HiCRep and Selfish, Calculating embeddings for single cell HiC datasets efficiently with MDS, t-SNE and PHATE, Clustering the cells using scHiCluster, k-means and spectral clustering, and Visualizing embedded cells via 2-D or 3-D scatter plot.",
    "categories": [
-    "chromatin-3d",
-    "single-cell"
+    "chromatin-3d"
    ],
    "tier": "extended",
    "homepage": "https://github.com/liu-bioinfo-lab/scHiCTools",
@@ -82210,6 +82427,9 @@
     "pmid:34003823"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "chromatin-3d",
    "homepage_status": "",
@@ -82632,7 +82852,6 @@
    "name": "wg-blimp",
    "description": "wg-blimp (Whole Genome BisuLfIte sequencing Methylation analysis Pipeline) can be utilised to analyse WGBS data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -82681,8 +82900,11 @@
     "pmid:32357829"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -84086,7 +84308,6 @@
    "name": "PTM-CrossTalkMapper",
    "description": "Visualization of the Dynamics of Histone Modifications and Their Crosstalk Using PTM-CrossTalkMapper",
    "categories": [
-    "nucleosome-chromatin",
     "histone-marks"
    ],
    "tier": "core",
@@ -84135,8 +84356,11 @@
     "doi:10.1016/j.ymeth.2020.01.012"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "histone-marks",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -84354,8 +84578,7 @@
    "name": "VEPAD",
    "description": "Predicting the effect of variants associated with Alzheimer's disease using machine learning",
    "categories": [
-    "histone-marks",
-    "dna-methylation"
+    "regulatory-variants"
    ],
    "tier": "core",
    "homepage": "http://web.iitm.ac.in/bioinfo2/vepad/",
@@ -84399,8 +84622,11 @@
     "pmid:32828070"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "histone-marks",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -84771,7 +84997,6 @@
    "name": "BiQ Analyzer HiMod",
    "description": "BiQ Analyzer HiMod: an interactive software tool for high-throughput locus-specific analysis of 5-methylcytosine and its oxidized derivatives",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -84821,8 +85046,11 @@
     "pmid:24875479"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "unreachable",
    "repo_status": "",
    "publication_title": "",
@@ -85252,7 +85480,6 @@
    "name": "GAMP",
    "description": "Conduct \u201cglobal analysis\u201d of DNA methylation data, particularly from the Illumina 450k Infinium platform",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -85298,8 +85525,11 @@
     "pmid:25537884"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -87229,7 +87459,6 @@
    "name": "iDNA-OpenPrompt",
    "description": "iDNA-OpenPrompt is a software resource utilizing an OpenPrompt learning framework for identifying DNA methylation sites",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -87275,8 +87504,11 @@
     "pmid:38689652"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -87295,7 +87527,6 @@
    "description": "High-powered detection of genetic effects on DNA methylation using integrated methylation QTL mapping and allele-specific analysis",
    "categories": [
     "molecular-qtl",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -87349,6 +87580,9 @@
    "_registries": {
     "cran": "https://cran.r-project.org/web/packages/IMAGE/index.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "molecular-qtl",
    "homepage_status": "",
@@ -87440,7 +87674,6 @@
    "name": "MS-DArT-seq",
    "description": "A cost-effective approach to DNA methylation detection by Methyl Sensitive DArT sequencing",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -87494,8 +87727,11 @@
     "pmid:32497070"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -88373,7 +88609,6 @@
    "name": "Bison",
    "description": "Bison allows users with access to a computer cluster to rapidly align whole-genome bisulfite sequencing or RRBS reads",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -88420,8 +88655,11 @@
     "pmid:25326660"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -88907,7 +89145,6 @@
    "name": "EpiClass",
    "description": "EpiClass is a Optimizing and predicting performance of DNA methylation biomarkers using sequence methylation density information",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -88959,8 +89196,11 @@
     "pmid:33081832"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -90498,9 +90738,8 @@
    "name": "COLOCdb",
    "description": "COLOCdb represents the most comprehensive colocalization analysis by integrating publicly available GWASs, 187 multi-omics datasets from 13 types of xQTL and three different colocalization algorithms.",
    "categories": [
-    "chip-resources",
-    "molecular-qtl",
-    "nucleosome-chromatin"
+    "regulatory-variants",
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "https://ngdc.cncb.ac.cn/colocdb",
@@ -90548,8 +90787,11 @@
     "pmid:37941154"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -90777,7 +91019,6 @@
    "name": "DMRforPairs",
    "description": "This tool compares n>=2 unique samples regarding their methylation profile in either single CpG locus or region based analysis, defining regions of interest as genomic ranges with sufficient probes located in close proximity to each other",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -90827,8 +91068,11 @@
    "_registries": {
     "bioconductor": "http://bioconductor.org/packages/release/bioc/html/DMRforPairs.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "dead",
    "repo_status": "",
    "publication_title": "",
@@ -91181,7 +91425,6 @@
    "name": "methCancer-gen",
    "description": "A DNA methylome dataset generator for user-specified cancer type based on conditional variational autoencoder",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -91232,8 +91475,11 @@
     "pmid:32393170"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -91500,6 +91746,7 @@
    "name": "PheLiGe",
    "description": "PheLiGe is an interactive database of billions of human genotype-phenotype associations",
    "categories": [
+    "regulatory-variants",
     "molecular-qtl"
    ],
    "tier": "core",
@@ -91545,8 +91792,11 @@
     "pmid:33245779"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "molecular-qtl",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -93721,7 +93971,6 @@
    "name": "methVisual",
    "description": "This package allows the visualization of DNA methylation data after bisulfite sequencing.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -93770,8 +94019,11 @@
    "_registries": {
     "bioconductor": "http://bioconductor.org/packages/release/bioc/html/methVisual.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "dead",
    "repo_status": "",
    "publication_title": "",
@@ -94867,7 +95119,6 @@
    "name": "bHiTAIC",
    "description": "Hierarchical tumor artificial intelligence classifier traces tissue of origin and tumor type in primary and metastasized tumors using DNA methylation.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -94916,8 +95167,11 @@
     "pmid:37089814"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -97416,7 +97670,6 @@
    "name": "wenda",
    "description": "Weighted elastic net for unsupervised domain adaptation with application to age prediction from DNA methylation data | Weighted elastic net for domain adaptation | Wenda: Weighted Elastic Net for Unsupervised Domain Adaptation | This repository contains the source code for wenda, a method for unsupervised domain adaptation based on a weighted elastic net",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -97462,8 +97715,11 @@
     "pmid:31510704"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -97692,7 +97948,6 @@
    "name": "BS-virus-finder",
    "description": "Bisulfite Sequencing Virus integration Finder.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -97740,8 +97995,11 @@
     "pmid:29267855"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -98843,7 +99101,6 @@
    "name": "IUSMMT",
    "description": "Intersection-union survival mixture-adjusted mediation test (IUSMMT) is a R procedure for examining whether a set of gene-based methylation loci affects cancer survival through gene expression under the framework of mixed models.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -98894,8 +99151,11 @@
     "pmid:34464378"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -99137,7 +99397,6 @@
    "name": "MethylAction",
    "description": "R package for detecting differentially methylated regions (DMRs) from enrichment-based techniques for sequencing DNA methlyation genome-wide.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -99183,8 +99442,11 @@
     "pmid:26673711"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -99490,7 +99752,7 @@
    "name": "NsRRR",
    "description": "Multivariate regression model capable of using prior biological knowledge expressed as gene interaction networks to guide the search for associations between gene expression and DNA methylation signatures.",
    "categories": [
-    "nucleosome-chromatin",
+    "grn-inference",
     "dna-methylation"
    ],
    "tier": "core",
@@ -99537,8 +99799,11 @@
     "pmid:24919878"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -99741,7 +100006,6 @@
    "name": "PanDM",
    "description": "Pan-cancer analysis of differential DNA methylation patterns",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -99789,8 +100053,11 @@
     "pmid:33087120"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "unreachable",
    "repo_status": "",
    "publication_title": "",
@@ -100056,7 +100323,6 @@
    "name": "pycoMeth",
    "description": "Toolbox for differential methylation testing from nanopore methylation calls.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -100107,8 +100373,11 @@
     "pmid:37081487"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -100325,8 +100594,7 @@
    "name": "SCeQTL",
    "description": "an R package for identifying eQTL from single-cell parallel sequencing data",
    "categories": [
-    "molecular-qtl",
-    "single-cell"
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "https://github.com/XuegongLab/SCeQTL/",
@@ -100373,6 +100641,9 @@
     "pmid:32393315"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "molecular-qtl",
    "homepage_status": "",
@@ -100585,7 +100856,7 @@
    "name": "THInCR",
    "description": "A Suite of Tools for Investigating HPV-Dependent Human Carcinogenesis.",
    "categories": [
-    "nucleosome-chromatin",
+    "regulatory-elements",
     "dna-methylation"
    ],
    "tier": "core",
@@ -100634,8 +100905,11 @@
     "pmid:35950764"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -102131,7 +102405,6 @@
    "name": "methrix",
    "description": "An R/bioconductor package for systematic aggregation and analysis of bisulfite sequencing data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -102180,8 +102453,11 @@
     "pmid:33346800"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -102375,7 +102651,6 @@
    "name": "msPIPE",
    "description": "A pipeline for the analysis and visualization of whole-genome bisulfite sequencing data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -102429,8 +102704,11 @@
    "_registries": {
     "docker": "https://hub.docker.com/r/jkimlab/mspipe"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -102582,7 +102860,6 @@
    "name": "Pentad",
    "description": "A tool for distance-dependent analysis of Hi-C interactions within and between chromatin compartments.",
    "categories": [
-    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "extended",
@@ -102631,8 +102908,11 @@
     "pmid:35366792"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -103517,7 +103797,6 @@
    "name": "ABSP",
    "description": "Automated R tool to efficiently analyse region-specific CpG methylation from bisulfite sequencing PCR.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -103569,8 +103848,11 @@
     "pmid:36629453"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -103653,7 +103935,6 @@
    "name": "BWASP",
    "description": "Tools and applications for integrative analysis of DNA methylation in social insects.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -103706,9 +103987,12 @@
     "doi:10.1111/1755-0998.13566"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "note": "url reviewed 2026-09-03; the previous one served a different site",
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -103796,7 +104080,6 @@
    "name": "CaMelia",
    "description": "CaMelia (CAtboost-based method for predicting MEthyLatIon stAtes) is a computational imputation method based on the CatBoost gradient boosting model for predicting single-cell methylation states to address the sparsity of the data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation",
     "single-cell"
    ],
@@ -103845,8 +104128,11 @@
     "pmid:33459762"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -104196,7 +104482,6 @@
    "name": "DXM",
    "description": "Determining subpopulation methylation profiles from bisulfite sequencing data of heterogeneous samples using DXM",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -104250,8 +104535,11 @@
    "_registries": {
     "docker": "https://hub.docker.com/repository/docker/edwardslab/dxm"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -104522,7 +104810,6 @@
    "name": "HMST-Seq-Analyzer",
    "description": "A new python tool for differential methylation and hydroxymethylation analysis in various DNA methylation sequencing data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -104572,8 +104859,11 @@
     "pmid:33163148"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -105144,7 +105434,6 @@
    "name": "P3BSseq",
    "description": "Parallel processing pipeline software for automatic analysis of bisulfite sequencing data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -105192,8 +105481,11 @@
     "pmid:28172520"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -106074,8 +106366,7 @@
    "name": "Cis-mQTL-mapping-protocol-for-methylome",
    "description": "Cis-mQTL mapping protocol for placental methylome using TensorQTL, providing a step-by-step guide for genotype QC, imputation, and analysis with detailed scripts and commands.",
    "categories": [
-    "molecular-qtl",
-    "dna-methylation"
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "https://github.com/ariadnacilleros/Cis-mQTL-mapping-protocol-for-methylome",
@@ -106117,6 +106408,9 @@
     "pmid:40087310"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "molecular-qtl",
    "homepage_status": "",
@@ -106765,6 +107059,7 @@
    "name": "GGtools",
    "description": "Software and data for analyses in genetics of gene expression and/or DNA methylation.",
    "categories": [
+    "molecular-qtl",
     "dna-methylation"
    ],
    "tier": "core",
@@ -106813,8 +107108,11 @@
    "_registries": {
     "bioconductor": "http://bioconductor.org/packages/release/bioc/html/GGtools.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "dna-methylation",
+   "primary_category": "molecular-qtl",
    "homepage_status": "dead",
    "repo_status": "",
    "publication_title": "",
@@ -107418,7 +107716,6 @@
    "name": "MLML2R",
    "description": "R package for maximum likelihood estimation of DNA methylation and hydroxymethylation proportions.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -107466,8 +107763,11 @@
    "_registries": {
     "cran": "https://cran.r-project.org/package=MLML2R"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -107865,7 +108165,6 @@
    "name": "pymethylprocess",
    "description": "convenient high-throughput preprocessing workflow for DNA methylation data | Preprocessing methylation pipeline, written in python",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -107910,8 +108209,11 @@
     "pmid:31368477"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -108733,7 +109035,7 @@
    "name": "ATACAmp",
    "description": "Tool for detecting ecDNA/HSRs from bulk and single-cell ATAC-seq data.",
    "categories": [
-    "chromatin-3d",
+    "peak-calling",
     "single-cell"
    ],
    "tier": "core",
@@ -108783,8 +109085,11 @@
     "pmid:37950200"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chromatin-3d",
+   "primary_category": "peak-calling",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -109151,7 +109456,8 @@
    "name": "chromswitch",
    "description": "Flexible method to detect chromatin state switches between samples in two biological conditions in a specific genomic region of interest given peaks or chromatin state calls from ChIP-seq data.",
    "categories": [
-    "nucleosome-chromatin"
+    "peak-annotation",
+    "histone-marks"
    ],
    "tier": "core",
    "homepage": "http://bioconductor.org/packages/release/bioc/html/chromswitch.html",
@@ -109199,8 +109505,11 @@
    "_registries": {
     "bioconductor": "http://bioconductor.org/packages/release/bioc/html/chromswitch.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "peak-annotation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -109707,8 +110016,7 @@
    "name": "HiCImpute",
    "description": "A Bayesian hierarchical model for identifying structural zeros and enhancing single cell Hi-C data.",
    "categories": [
-    "chromatin-3d",
-    "single-cell"
+    "chromatin-3d"
    ],
    "tier": "extended",
    "homepage": "https://github.com/sl-lin/HiCImpute",
@@ -109756,6 +110064,9 @@
     "pmid:35696429"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "chromatin-3d",
    "homepage_status": "",
@@ -109775,7 +110086,6 @@
    "name": "HPG-DHunter",
    "description": "An ultrafast, friendly tool for DMR detection and visualization",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -109825,8 +110135,11 @@
     "pmid:32631226"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -110251,7 +110564,6 @@
    "name": "Metheor",
    "description": "Compute DNA methylation heterogeneity levels from Bismark-aligned bisulfite sequencing data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -110305,8 +110617,11 @@
    "_registries": {
     "conda": "https://anaconda.org/dohlee/metheor"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -110324,8 +110639,6 @@
    "name": "mHapBrowser",
    "description": "Comprehensive database for visualization and analysis of DNA methylation haplotypes.",
    "categories": [
-    "chip-resources",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -110372,8 +110685,11 @@
     "pmid:37831137"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -110391,7 +110707,6 @@
    "name": "mHapTools",
    "description": "A simple DNA methylation haplotype format for storing DNA methylation BS-seq data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -110443,8 +110758,11 @@
     "pmid:34179956"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -110639,7 +110957,6 @@
    "name": "PDmethDB",
    "description": "A curated Parkinson's disease associated methylation information database",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -110685,8 +111002,11 @@
     "pmid:33304468"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -110760,7 +111080,6 @@
    "name": "PoDCall",
    "description": "Positive droplet calling and normalization of droplet digital PCR DNA methylation data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -110812,8 +111131,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/PoDCall/"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -110951,7 +111273,6 @@
    "name": "PretiMeth",
    "description": "PretiMeth is a precise computational prediction method of the CpG site-specific methylation level in multiple tissues or cells, it provides continuous methylation prediction values rather than methylation status and provides an independent accuracy for each CpG locus to allow users to screen high quality models(or CpGs).",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -111001,8 +111322,11 @@
     "pmid:32414326"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -111020,7 +111344,6 @@
    "name": "PRISM",
    "description": "> NAME EQUAL TO (PUB",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -111066,8 +111389,11 @@
     "pmid:31510697"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -111642,7 +111968,6 @@
    "name": "Sherman",
    "description": "bisulfite-treated Read FastQ Simulator",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -111688,8 +112013,11 @@
     "pmid:26680746"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -113147,7 +113475,6 @@
    "name": "DISMISS",
    "description": "DISMISS is a new software package that detects strand-associated DNA methylation from existing MeDIP-Seq analyses",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -113194,8 +113521,11 @@
     "pmid:27473283"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -113677,6 +114007,7 @@
    "name": "HiView",
    "description": "First integrative genome browser to leverage Hi-C results for the interpretation of GWAS variants",
    "categories": [
+    "regulatory-variants",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -113720,8 +114051,11 @@
     "pmid:26969411"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chromatin-3d",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -114062,7 +114396,6 @@
    "name": "Loop Catalog",
    "description": "The Loop Catalog is a database of curated HiChIP data from published work, featuring over 1000 human and mouse samples and embedded analysis modules",
    "categories": [
-    "chip-resources",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -114107,8 +114440,11 @@
     "doi:10.1186/s13059-025-03615-5"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -114349,7 +114685,6 @@
    "name": "methInheritSim",
    "description": "Permutation analysis, based on Monte Carlo sampling, for testing the hypothesis that the number of conserved differentially methylated elements, between several generations, is associated to an effect inherited from a treatment and that stochastic effect can be dismissed.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -114399,8 +114734,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/methylInheritance"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -114491,7 +114829,6 @@
    "name": "MethylC-analyzer",
    "description": "Comprehensive downstream pipeline for the analysis of genome-wide DNA methylation.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -114546,8 +114883,11 @@
    "_registries": {
     "docker": "https://hub.docker.com/r/peiyulin/methylc.Fig"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -114565,7 +114905,6 @@
    "name": "methylInheritance",
    "description": "Simulate a multigeneration methylation case versus control experiment with inheritance relation using a real control dataset.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -114614,8 +114953,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/methInheritSim"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -114952,7 +115294,8 @@
    "name": "MPRAscore",
    "description": "Robust and non-parametric analysis of massively parallel reporter assays | MPRAscore: Robust and non-parametric analysis of massively parallel reporter assays (MPRA) | MPRAscore infers allele-specific effects on transcription from MPRA data",
    "categories": [
-    "reporter-assays"
+    "reporter-assays",
+    "regulatory-variants"
    ],
    "tier": "core",
    "homepage": "https://github.com/abhisheknrl/MPRAscore",
@@ -114993,6 +115336,9 @@
     "pmid:31359027"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "reporter-assays",
    "homepage_status": "",
@@ -115012,7 +115358,6 @@
    "name": "Msuite",
    "description": "A High-Performance and Versatile DNA Methylation Data-Analysis Toolkit",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -115067,8 +115412,11 @@
     "pmid:33294868"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -115898,8 +116246,6 @@
    "name": "Structural Genomics of Histone Tail Recognition",
    "description": "The structural genomics of histone tail recognition web server is an open access resource that presents within mini articles all publicly available experimental structures of histone tails in complex with human proteins",
    "categories": [
-    "chip-resources",
-    "nucleosome-chromatin",
     "histone-marks"
    ],
    "tier": "core",
@@ -115947,8 +116293,11 @@
     "pmid:20739309"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "histone-marks",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -117159,7 +117508,6 @@
    "name": "epihet",
    "description": "epihet is an R-package that calculates the epigenetic heterogeneity between cancer cells and/or normal cells",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -117212,8 +117560,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/release/bioc/html/epihet.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "dead",
    "repo_status": "",
    "publication_title": "",
@@ -117991,7 +118342,6 @@
    "name": "IMIX",
    "description": "A multivariate mixture model approach to integrative analysis of multiple types of omics data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -118043,8 +118393,11 @@
     "doi:10.1093/bioinformatics/btaa1001"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -119705,7 +120058,6 @@
    "name": "THUNDER",
    "description": "A reference-free deconvolution method to infer cell type proportions from bulk Hi-C data",
    "categories": [
-    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -119752,8 +120104,11 @@
     "doi:10.1371/journal.pgen.1010102"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -120640,7 +120995,9 @@
    "name": "CSREP",
    "description": "A framework for summarizing chromatin state annotations within and identifying differential annotations across groups of samples.",
    "categories": [
-    "nucleosome-chromatin"
+    "regulatory-elements",
+    "nucleosome-chromatin",
+    "histone-marks"
    ],
    "tier": "core",
    "homepage": "http://github.com/ernstlab/csrep",
@@ -120688,8 +121045,11 @@
     "pmid:36342196"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -121354,7 +121714,8 @@
    "name": "jaxQTL",
    "description": "jaxQTL is a flexible and efficient sc-eQTL mapping framework using count-based models, designed to analyze sparse counts in scRNA-seq data and large datasets",
    "categories": [
-    "molecular-qtl"
+    "molecular-qtl",
+    "single-cell"
    ],
    "tier": "core",
    "homepage": "https://github.com/mancusolab/jaxQTL",
@@ -121403,6 +121764,9 @@
     "doi:10.1101/2025.01.18.25320755"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "molecular-qtl",
    "homepage_status": "",
@@ -121716,7 +122080,6 @@
    "name": "MethCoresProfiler",
    "description": "Tracing and tracking epiallele families in complex DNA populations.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -121767,8 +122130,11 @@
     "pmid:33575640"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -124521,7 +124887,6 @@
    "name": "epialleleR",
    "description": "Fast, epiallele-aware methylation caller and reporter \u2014 an R/Bioconductor package",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -124579,8 +124944,11 @@
    "_registries": {
     "bioconductor": "http://bioconductor.org/packages/epialleleR/"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -124665,10 +125033,7 @@
    "name": "epiregulon",
    "description": "Gene regulatory networks model the underlying gene regulation hierarchies that drive gene expression and observed phenotypes",
    "categories": [
-    "regulatory-elements",
-    "grn-inference",
-    "nucleosome-chromatin",
-    "single-cell"
+    "grn-inference"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/epiregulon",
@@ -124710,8 +125075,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/epiregulon"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "regulatory-elements",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "Epiregulon: Single-cell transcription factor activity inference to predict drug response and drivers of cell states",
@@ -124864,7 +125232,6 @@
    "name": "FFW",
    "description": "Detecting differentially methylated regions using a fast wavelet-based approach to functional association analysis.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -124914,8 +125281,11 @@
     "pmid:33568045"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -125704,7 +126074,6 @@
    "name": "Lambda3",
    "description": "Lambda3 is a local alignment application enabling homology searches for protein, nucleotide, and bisulfite-converted sequences",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -125751,8 +126120,11 @@
     "pmid:38485699"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -125902,7 +126274,6 @@
    "name": "methylGrapher",
    "description": "methylGrapher is a tool for genome-graph-based processing of DNA methylation data from whole genome bisulfite sequencing",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -125950,8 +126321,11 @@
     "pmid:39868538"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -127367,7 +127741,6 @@
    "name": "Aclust2.0",
    "description": "A revamped unsupervised R tool for Infinium methylation beadchips data analyses.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -127416,8 +127789,11 @@
     "pmid:36028931"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -129474,7 +129850,6 @@
    "name": "GenePattern notebook",
    "description": "Analysis of copy number variation using Illumina Infinium DNA methylation arrays.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -129523,8 +129898,11 @@
     "pmid:31105932"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -131462,8 +131840,7 @@
    "name": "scHiCDiff",
    "description": "scHiCDiff software tool provides both nonparametric tests and parametirc models to detect differential chromatin interactions (DCIs) from single-cell Hi-C data.",
    "categories": [
-    "chromatin-3d",
-    "single-cell"
+    "chromatin-3d"
    ],
    "tier": "core",
    "homepage": "https://github.com/wmalab/scHiCDiff",
@@ -131509,6 +131886,9 @@
     "pmid:37847655"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "chromatin-3d",
    "homepage_status": "",
@@ -131528,9 +131908,7 @@
    "name": "scHiCPTR",
    "description": "Unsupervised pseudotime inference through dual graph refinement for single-cell Hi-C data.",
    "categories": [
-    "nucleosome-chromatin",
-    "chromatin-3d",
-    "single-cell"
+    "chromatin-3d"
    ],
    "tier": "core",
    "homepage": "https://github.com/lhqxinghun/scHiCPTR",
@@ -131581,8 +131959,11 @@
     "pmid:36205615"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -133205,7 +133586,6 @@
    "name": "BiSpark",
    "description": "Spark-based highly scalable aligner for bisulfite sequencing data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -133253,8 +133633,11 @@
     "pmid:30526492"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -134578,7 +134961,6 @@
    "name": "iCancer-Pred",
    "description": "A tool for identifying cancer and its type using DNA methylation.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -134625,8 +135007,11 @@
     "pmid:36126833"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -134900,7 +135285,6 @@
    "name": "LuxUS",
    "description": "DNA methylation analysis using generalized linear mixed model with spatial correlation",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -134951,8 +135335,11 @@
     "pmid:32484876"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -135101,7 +135488,6 @@
    "name": "methylFlow",
    "description": "Software of cell-specific methylation pattern reconstruction from high-throughput bisulfite-converted DNA sequencing.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -135148,8 +135534,11 @@
     "pmid:27246923"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -135167,7 +135556,6 @@
    "name": "methylR",
    "description": "Graphical interface for comprehensive DNA methylation array data analysis.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -135223,8 +135611,11 @@
    "_registries": {
     "docker": "https://hub.docker.com/r/jd21/methylr"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -135590,7 +135981,6 @@
    "name": "PRMeth",
    "description": "Deconvolution of tumor composition using partially available DNA methylation data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -135640,8 +136030,11 @@
     "pmid:36002797"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -138197,7 +138590,6 @@
    "name": "diffMeanVar",
    "description": "A collection of functions to detect gene probes with different means or variances between two groups in (epi)-genomic data analysis, including classical F test and Levene's test for equal variance, likelihood ratio test for equal mean and equal variance.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -138244,8 +138636,11 @@
    "_registries": {
     "cran": "https://cran.r-project.org/web/packages/diffMeanVar/index.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -139050,7 +139445,6 @@
    "name": "HiBrowser",
    "description": "Interactive and dynamic browser for synchronous Hi-C data visualization.",
    "categories": [
-    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "extended",
@@ -139095,8 +139489,11 @@
     "pmid:37544661"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -139187,7 +139584,6 @@
    "name": "InfiniumPurify-R",
    "description": "Detection of differentially methylated CpG sites between tumor samples with uneven tumor purities",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -139237,8 +139633,11 @@
     "pmid:31769783"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -139580,7 +139979,6 @@
    "name": "MADA",
    "description": "A web service for analysing DNA methylation array data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -139629,8 +140027,11 @@
     "pmid:33203349"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "unreachable",
    "repo_status": "",
    "publication_title": "",
@@ -139647,7 +140048,9 @@
    "id": "madap",
    "name": "MADAP",
    "description": "MADAP is a clustering tool for the interpretation annotation data mapped onto complete or partial genome sequences",
-   "categories": [],
+   "categories": [
+    "peak-annotation"
+   ],
    "tier": "core",
    "homepage": "https://epd.expasy.org/madap/",
    "repo_url": "https://github.com/fuzhanrahmanian/MADAP",
@@ -139695,8 +140098,11 @@
     "pmid:14681364"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "peak-annotation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -140906,7 +141312,6 @@
    "name": "RLM",
    "description": "Fast and simplified extraction of Read-Level Methylation metrics from bisulfite sequencing data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -140955,8 +141360,11 @@
     "pmid:34601556"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -141120,7 +141528,6 @@
    "name": "scDeconv",
    "description": "An R package to deconvolve bulk DNA methylation data with scRNA-seq data and paired bulk RNA-DNA methylation data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -141170,8 +141577,11 @@
     "pmid:35453146"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -141865,7 +142275,6 @@
    "description": "Fast and scalable eQTM mapper for thousands of molecular phenotypes with graphical processing units.",
    "categories": [
     "molecular-qtl",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -141915,6 +142324,9 @@
     "pmid:38355413"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "molecular-qtl",
    "homepage_status": "",
@@ -142329,7 +142741,6 @@
    "name": "AmpliconDesign",
    "description": "AmpliconDesign is an interactive webserver for the design, documentation and analysis of targeted bisulfite sequencing studies.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -142382,8 +142793,11 @@
     "pmid:33100132"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -142784,7 +143198,6 @@
    "name": "BSXplorer",
    "description": "BSXplorer is a Python package designed for exploratory analysis of bisulfite sequencing data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -142834,8 +143247,11 @@
    "_registries": {
     "pypi": "https://pypi.org/project/bsxplorer/"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -143950,7 +144366,6 @@
    "name": "easyEWAS",
    "description": "easyEWAS is an R package designed for performing epigenome-wide association studies (EWAS) and associated downstream analyses, offering a user-friendly interface for researchers.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -143998,8 +144413,11 @@
     "pmid:40041113"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -144084,7 +144502,6 @@
    "name": "epiGBS2",
    "description": "epiGBS2 is an improved protocol and automated snakemake workflow for highly multiplexed reduced representation bisulfite sequencing.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -144136,8 +144553,11 @@
     "doi:10.1101/2020.06.23.137091"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -145591,7 +146011,6 @@
    "name": "MetaMeth",
    "description": "Meta-analysis of genome-wide DNA methylation and integrative OMICs in human skeletal muscle",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -145642,8 +146061,11 @@
     "doi:10.1101/2020.09.28.315838"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "dead",
    "repo_status": "",
    "publication_title": "",
@@ -146372,7 +146794,6 @@
    "name": "PathMethy",
    "description": "PathMethy is an AI framework that accurately traces the origin of tumors in cancer of unknown primary (CUP) samples based on DNA methylation",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -146418,8 +146839,11 @@
     "pmid:39391931"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -146876,8 +147300,6 @@
    "name": "pWGBSSimla",
    "description": "> HOMEPAGE MISSING! | > CORRECT NAME OF TOOL COULD ALSO BE 'omicssimla' | a profile-based whole-genome bisulfite sequencing data simulator incorporating methylation QTLs, allele-specific methylations and differentially methylated regions | MOTIVATION:DNA methylation plays an important role in regulating gene expression",
    "categories": [
-    "molecular-qtl",
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -146921,8 +147343,11 @@
     "pmid:31397839"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "molecular-qtl",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -148989,8 +149414,7 @@
    "name": "BIRD",
    "description": "Bayesian Estimation of Genetic Regulatory Effects in High-throughput Reporter Assays | Bayesian Inference of Regulatory Differences | Photo by Bill Majoros",
    "categories": [
-    "reporter-assays",
-    "regulatory-variants"
+    "reporter-assays"
    ],
    "tier": "core",
    "homepage": "http://www.geneprediction.org/bird",
@@ -149033,6 +149457,9 @@
     "pmid:31368479"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "reporter-assays",
    "homepage_status": "",
@@ -149125,7 +149552,6 @@
    "name": "BStools",
    "description": "Sequential trimming-and-retrieving alignment approach for investigating DNA methylation patterns, which significantly improves the number of mapped reads and covered CpG sites.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -149176,8 +149602,11 @@
     "pmid:25681254"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -151701,7 +152130,7 @@
    "name": "MAGAR",
    "description": "\"Methylation-Aware Genotype Association in R\" (MAGAR) computes methQTL from DNA methylation and genotyping data from matched samples",
    "categories": [
-    "dna-methylation"
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/MAGAR",
@@ -151743,8 +152172,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/MAGAR"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "dna-methylation",
+   "primary_category": "molecular-qtl",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -151818,7 +152250,6 @@
    "name": "MeHEG",
    "description": "MeHEG is a tool that evaluates intratumoral epigenetic heterogeneity using DNA methylation profiles from bulk tumors, leveraging a support vector machine model and a PCR-based assay.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -151864,8 +152295,11 @@
     "pmid:39844296"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -152065,7 +152499,6 @@
    "name": "MethylSeqDesign",
    "description": "Framework for Methyl-Seq genome-wide power calculation and study design issues.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -152113,8 +152546,11 @@
     "pmid:31107532"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -153409,7 +153845,6 @@
    "name": "spiky",
    "description": "Sensitive and reproducible cell-free methylome quantification with synthetic spike-in controls.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -153460,8 +153895,11 @@
     "doi:10.1101/2021.02.12.430289"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -154002,7 +154440,6 @@
    "name": "3DChrom",
    "description": "3DChrom is a web application for reconstructing three-dimensional structures of chromatins and TADs using Hi-C data and multidimensional scaling.",
    "categories": [
-    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -154051,8 +154488,11 @@
     "pmid:31787081"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -155954,7 +156394,6 @@
    "name": "CUE",
    "description": "CpG impUtation Ensemble (CUE) is a method, which leverages multiple classical statistical and modern machine learning methods, to impute from the Illumina HumanMethylation450 (HM450) BeadChip to the Illumina HumanMethylationEPIC (HM850) BeadChip",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -156006,8 +156445,11 @@
     "doi:10.1080/15592294.2020.1827716"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -157509,7 +157951,6 @@
    "name": "idDMR",
    "description": "idDMR is an R package for detecting differentially methylated regions (DMRs) that uses a normalized kernel-weighted model and is array-adaptive to account for differences in probe spacing between Illumina platforms",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -157557,8 +157998,11 @@
     "pmid:38941289"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -157633,7 +158077,8 @@
    "name": "iNucs",
    "description": "Given nucleosome genomic coordinates, ligation junctions (in pairs format) produced by the Pairtools program, the inucs command line tool identifies interactions falling into different nucleosomes and counts them.",
    "categories": [
-    "nucleosome-chromatin"
+    "nucleosome-chromatin",
+    "chromatin-3d"
    ],
    "tier": "core",
    "homepage": "https://github.com/Karimi-Lab/inucs/",
@@ -157680,6 +158125,9 @@
     "pmid:34623394"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "nucleosome-chromatin",
    "homepage_status": "",
@@ -157769,7 +158217,10 @@
    "id": "ledpred",
    "name": "LedPred",
    "description": "This package aims at creating a predictive model of regulatory sequences used to score unknown sequences based on the content of DNA motifs, next-generation sequencing (NGS) peaks and signals and other numerical scores of the sequences using supervised classification",
-   "categories": [],
+   "categories": [
+    "tfbs-prediction",
+    "regulatory-elements"
+   ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/LedPred",
    "repo_url": "https://github.com/aitgon/LedPred",
@@ -157816,8 +158267,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/LedPred"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "tfbs-prediction",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "LedPred: an R/bioconductor package to predict regulatory sequences using support vector machines",
@@ -158056,7 +158510,6 @@
    "name": "LuxHMM",
    "description": "DNA methylation analysis with genome segmentation via hidden Markov model.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -158107,8 +158560,11 @@
     "pmid:36810075"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -159140,7 +159596,6 @@
    "name": "ramr",
    "description": "ramr is an R package for detection of epimutations (i.e., infrequent aberrant DNA methylation events) in large data sets obtained by methylation profiling using array or high-throughput methylation sequencing",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -159189,8 +159644,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/ramr"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -159264,7 +159722,9 @@
    "id": "bioconductor-sarks",
    "name": "sarks",
    "description": "Suffix Array Kernel Smoothing (see https://academic.oup.com/bioinformatics/article-abstract/35/20/3944/5418797), or SArKS, identifies sequence motifs whose presence correlates with numeric scores (such as differential expression statistics) assigned to the sequences (such as gene promoters)",
-   "categories": [],
+   "categories": [
+    "motif-discovery"
+   ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/sarks",
    "repo_url": "https://github.com/denniscwylie/sarks",
@@ -159305,8 +159765,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/sarks"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "motif-discovery",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "SArKS: de novo discovery of gene expression regulatory motif sites and domains by suffix array kernel smoothing",
@@ -159454,7 +159917,6 @@
    "name": "scHiCcompare",
    "description": "This package provides functions for differential chromatin interaction analysis between two single-cell Hi-C data groups",
    "categories": [
-    "nucleosome-chromatin",
     "chromatin-3d",
     "single-cell"
    ],
@@ -159503,8 +159965,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/scHiCcompare"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -160818,7 +161283,6 @@
    "name": "BiocMAP",
    "description": "Bioconductor-friendly, GPU-accelerated pipeline for bisulfite-sequencing data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -160871,8 +161335,11 @@
     "pmid:37704947"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -162013,7 +162480,6 @@
    "name": "cvlr",
    "description": "A tool for finding heterogeneously methylated genomic regions using ONT reads.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -162062,8 +162528,11 @@
     "pmid:36726731"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "dead",
    "repo_status": "dead",
    "publication_title": "",
@@ -162359,7 +162828,8 @@
    "name": "DegCre",
    "description": "DegCre generates associations between differentially expressed genes (DEGs) and cis-regulatory elements (CREs) based on non-parametric concordance between differential data",
    "categories": [
-    "regulatory-elements"
+    "regulatory-elements",
+    "peak-annotation"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/DegCre",
@@ -162401,6 +162871,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/DegCre"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "regulatory-elements",
    "homepage_status": "",
@@ -162759,9 +163232,8 @@
    "name": "eaQTLdb",
    "description": "An atlas of enhancer activity quantitative trait loci across cancer types.",
    "categories": [
-    "chip-resources",
-    "molecular-qtl",
-    "nucleosome-chromatin"
+    "regulatory-variants",
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "http://www.bioailab.com:3838/eaQTLdb",
@@ -162811,8 +163283,11 @@
     "pmid:36840614"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "chip-resources",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -163137,7 +163612,6 @@
    "name": "gbdmr",
    "description": "Identifying differentially methylated CpG regions in the human genome via generalized beta regressions.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -163187,8 +163661,11 @@
     "pmid:38443825"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -163992,7 +164469,6 @@
    "name": "iRRBS",
    "description": "iRRBS is a Python package designed to correct the 3' trimming of reduced representation sequencing (RRBS) reads, which can lead to false positive differentially methylated site (DMS) identifications",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -164042,8 +164518,11 @@
    "_registries": {
     "pypi": "https://pypi.org/project/iRRBS/"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -164450,7 +164929,6 @@
    "name": "MethPanel",
    "description": "A parallel pipeline and interactive analysis tool for multiplex bisulphite PCR sequencing to assess DNA methylation biomarker panels for disease detection",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -164503,8 +164981,11 @@
     "doi:10.1093/bioinformatics/btaa1060"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -166512,9 +166993,8 @@
    "name": "TENET",
    "description": "TENET identifies key transcription factors (TFs) and regulatory elements (REs) linked to a specific cell type by finding significantly correlated differences in gene expression and RE DNA methylation between case and control input datasets, and identifying the top genes by number of significant RE DNA methylation site links",
    "categories": [
-    "motif-scanning",
-    "regulatory-elements",
-    "chromatin-3d",
+    "grn-inference",
+    "regulatory-variants",
     "dna-methylation"
    ],
    "tier": "core",
@@ -166557,8 +167037,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/TENET"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "motif-scanning",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -167604,7 +168087,6 @@
    "name": "BAllCools",
    "description": "BAllCools is a software toolkit designed for efficient parsing, indexing, and querying of single-cell DNA methylation data stored in the BAllC format, addressing the challenges of storage and processing associated with large methylation datasets.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation",
     "single-cell"
    ],
@@ -167649,8 +168131,11 @@
     "pmid:38905499"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -168593,7 +169078,6 @@
    "name": "cola",
    "description": "Subgroup classification is a basic task in genomic data analysis, especially for gene expression and DNA methylation data analysis",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -168646,8 +169130,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/cola"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -168732,7 +169219,6 @@
    "name": "CpelTdm.jl",
    "description": "CpelTdm is a julia package designed to perform DNA methylation differential analysis",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -168779,8 +169265,11 @@
     "doi:10.1101/2020.10.17.343020"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -169032,7 +169521,6 @@
    "name": "CTexploreR",
    "description": "CTexploreR is an R/Bioconductor package that redefines the list of Cancer Testis/Germline genes by integrating publicly available RNAseq databases and methylation data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -169084,8 +169572,11 @@
    "_registries": {
     "bioconductor": "http://www.bioconductor.org/packages/release/bioc/html/CTexploreR.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -169560,7 +170051,6 @@
    "name": "epimutacions",
    "description": "The package includes some statistical outlier detection methods for epimutations detection in DNA methylation data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -169600,8 +170090,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/epimutacions"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -170507,7 +171000,6 @@
    "name": "GEMDeCan",
    "description": "GEMDeCan (Gene Expression and Methylation based Deconvolution for Cancer) is a tool for improved tumor immune microenvironment profiling through novel gene expression and DNA methylation signatures predicts immunotherapy response.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -170558,8 +171050,11 @@
     "doi:10.1101/2021.04.09.439207"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -171096,7 +171591,6 @@
    "name": "iepimutacions",
    "description": "The package includes some statistical outlier detection methods for epimutations detection in DNA methylation data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -171149,8 +171643,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/epimutacions"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -171380,9 +171877,7 @@
    "name": "knowYourCG",
    "description": "KnowYourCG (KYCG) is a supervised learning framework designed for the functional analysis of DNA methylation data",
    "categories": [
-    "histone-marks",
-    "dna-methylation",
-    "single-cell"
+    "dna-methylation"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/knowYourCG",
@@ -171424,8 +171919,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/knowYourCG"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "histone-marks",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -171497,8 +171995,7 @@
    "name": "LightCpG",
    "description": "Multi-view CpG sites detection on single-cell whole genome sequence data.",
    "categories": [
-    "dna-methylation",
-    "single-cell"
+    "dna-methylation"
    ],
    "tier": "core",
    "homepage": "https://github.com/guofei-tju/LightCpG",
@@ -171540,6 +172037,9 @@
     "pmid:31084602"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "dna-methylation",
    "homepage_status": "",
@@ -171559,7 +172059,6 @@
    "name": "LuxRep",
    "description": "LuxRep is a genome wide methylation analysis tool that models different bisulphite-converted DNA libraries from the same biological replicate (i.e., technical replicates) thereby allowing use of libraries of even low bisulphite conversion rates.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -171609,8 +172108,11 @@
     "pmid:35030989"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -173774,7 +174276,7 @@
    "name": "SeqEnhDL",
    "description": "sequence-based classification of cell type-specific enhancers using deep learning models",
    "categories": [
-    "single-cell"
+    "regulatory-elements"
    ],
    "tier": "core",
    "homepage": "https://github.com/wyp1125/SeqEnhDL",
@@ -173823,8 +174325,11 @@
     "doi:10.1101/2020.05.13.093997"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "single-cell",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -175291,7 +175796,6 @@
    "name": "AlphaBeta",
    "description": "AlphaBeta is a computational method for estimating epimutation rates and spectra from high-throughput DNA methylation data in plants",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -175341,8 +175845,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/AlphaBeta"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -175414,7 +175921,7 @@
    "name": "AMARETTO",
    "description": "Integrating an increasing number of available multi-omics cancer data remains one of the main challenges to improve our understanding of cancer",
    "categories": [
-    "dna-methylation"
+    "grn-inference"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/AMARETTO",
@@ -175456,8 +175963,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/AMARETTO"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "dna-methylation",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -175733,7 +176243,6 @@
    "name": "ARPEGGIO",
    "description": "ARPEGGIO (Automated Reproducible Polyploid EpiGenetic GuIdance workflOw) is a snakemake workflow that analyzes whole genome bisulfite sequencing (WGBS) data coming from (allo)polyploid species",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -175786,8 +176295,11 @@
     "doi:10.1101/2020.07.16.206193"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -175805,7 +176317,6 @@
    "name": "ARPEGGIO",
    "description": "ARPEGGIO is a snakemake workflow that analyzes whole genome bisulfite sequencing (WGBS) data coming from (allo)polyploid species",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -175858,8 +176369,11 @@
     "doi:10.1101/2020.07.16.206193"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -176008,6 +176522,8 @@
    "name": "ATACseqTFEA",
    "description": "Assay for Transpose-Accessible Chromatin using sequencing (ATAC-seq) is a technique to assess genome-wide chromatin accessibility by probing open chromatin with hyperactive mutant Tn5 Transposase that inserts sequencing adapters into open regions of the genome",
    "categories": [
+    "footprinting",
+    "peak-calling",
     "nucleosome-chromatin"
    ],
    "tier": "core",
@@ -176050,8 +176566,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/ATACseqTFEA"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "footprinting",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -176663,7 +177182,6 @@
    "name": "BCurve",
    "description": "R package that can be used to detect differentially methylated CG sites and differentially methylated regions using a Bayesian smoothing curve method.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -176713,8 +177231,11 @@
     "pmid:35505215"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -176732,7 +177253,6 @@
    "name": "BEAT",
    "description": "Model-based analysis of single-cell methylation data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation",
     "single-cell"
    ],
@@ -176780,8 +177300,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/BEAT"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -178341,7 +178864,7 @@
    "name": "Catalogue - Blood eQTMs in children",
    "description": "Web application to download correlations between DNA methylation and expression of nearby genes (eQTMs) in child blood",
    "categories": [
-    "dna-methylation"
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "https://helixomics.isglobal.org/",
@@ -178374,8 +178897,11 @@
    "_select_reason": "curated: fetched by ID",
    "_identifiers": [],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "dna-methylation",
+   "primary_category": "molecular-qtl",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -178890,7 +179416,6 @@
    "name": "cfTools",
    "description": "The cfTools R package provides methods for cell-free DNA (cfDNA) methylation data analysis to facilitate cfDNA-based studies",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -178940,8 +179465,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/cfTools"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -182580,7 +183108,7 @@
    "name": "dinoR",
    "description": "dinoR tests for significant differences in NOMe-seq footprints between two conditions, using genomic regions of interest (ROI) centered around a landmark, for example a transcription factor (TF) motif",
    "categories": [
-    "nucleosome-chromatin"
+    "footprinting"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/dinoR",
@@ -182622,8 +183150,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/dinoR"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "footprinting",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -183010,7 +183541,6 @@
    "name": "DNAmClassMeta",
    "description": "Source code for paper \"Disease classification for whole blood DNA methylation: meta-analysis, missing values imputation, and XAI\" by A",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -183054,8 +183584,11 @@
    "_select_reason": "text:\\bDNA methylation|\\bdifferentially m",
    "_identifiers": [],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -183481,7 +184014,6 @@
    "name": "ENmix",
    "description": "Tools for quanlity control, analysis and visulization of Illumina DNA methylation array data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -183529,8 +184061,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/ENmix"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -183732,7 +184267,8 @@
    "description": "epigraHMM provides a set of tools for the analysis of epigenomic data based on hidden Markov Models",
    "categories": [
     "peak-calling",
-    "peak-annotation"
+    "nucleosome-chromatin",
+    "histone-marks"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/epigraHMM",
@@ -183774,6 +184310,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/epigraHMM"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "peak-calling",
    "homepage_status": "",
@@ -183793,7 +184332,6 @@
    "name": "EpiMix",
    "description": "EpiMix is a comprehensive tool for the integrative analysis of high-throughput DNA methylation data and gene expression data",
    "categories": [
-    "regulatory-elements",
     "dna-methylation"
    ],
    "tier": "core",
@@ -183836,8 +184374,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/EpiMix"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "regulatory-elements",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -183974,10 +184515,7 @@
    "name": "epiregulon.extra",
    "description": "Gene regulatory networks model the underlying gene regulation hierarchies that drive gene expression and observed phenotypes",
    "categories": [
-    "regulatory-elements",
-    "grn-inference",
-    "nucleosome-chromatin",
-    "single-cell"
+    "grn-inference"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/epiregulon.extra",
@@ -184019,8 +184557,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/epiregulon.extra"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "regulatory-elements",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -185184,7 +185725,7 @@
    "name": "FOG",
    "description": "FOG can help mapping important genomic features to the latest version of the human genome and also to annotate new features",
    "categories": [
-    "dna-methylation"
+    "peak-annotation"
    ],
    "tier": "core",
    "homepage": "http://www.bioinformatics.org/webfog/wiki/",
@@ -185233,8 +185774,11 @@
     "pmid:20869951"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "dna-methylation",
+   "primary_category": "peak-annotation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -185312,7 +185856,9 @@
    "id": "garfield",
    "name": "garfield",
    "description": "GARFIELD is a non-parametric functional enrichment analysis approach described in the paper GARFIELD: GWAS analysis of regulatory or functional information enrichment with LD correction",
-   "categories": [],
+   "categories": [
+    "regulatory-variants"
+   ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/garfield",
    "repo_url": "",
@@ -185357,8 +185903,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/garfield"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "uncategorised",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -185523,7 +186072,7 @@
    "name": "geneAttribution",
    "description": "Identification of the most likely gene or genes through which variation at a given genomic locus in the human genome acts",
    "categories": [
-    "molecular-qtl"
+    "regulatory-variants"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/geneAttribution",
@@ -185570,8 +186119,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/geneAttribution"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "molecular-qtl",
+   "primary_category": "regulatory-variants",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -186983,7 +187535,7 @@
    "name": "hiAnnotator",
    "description": "Set of functions to annotate a GRanges object with custom set of annotations",
    "categories": [
-    "dna-methylation"
+    "peak-annotation"
    ],
    "tier": "core",
    "homepage": "http://bioconductor.org/packages/release/bioc/html/hiAnnotator.html",
@@ -187029,8 +187581,11 @@
    "_registries": {
     "bioconductor": "http://bioconductor.org/packages/release/bioc/html/hiAnnotator.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "dna-methylation",
+   "primary_category": "peak-annotation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "Orchestrating high-throughput genomic analysis with Bioconductor",
@@ -187157,7 +187712,6 @@
    "name": "HiCDOC",
    "description": "HiCDOC normalizes intrachromosomal Hi-C matrices, uses unsupervised learning to predict A/B compartments from multiple replicates, and detects significant compartment changes between experiment conditions",
    "categories": [
-    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -187205,8 +187759,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/HiCDOC"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -188277,9 +188834,7 @@
    "name": "InterTADs",
    "description": "Integration of Multi-Omics Data on Topological Associated Domains",
    "categories": [
-    "nucleosome-chromatin",
-    "chromatin-3d",
-    "dna-methylation"
+    "chromatin-3d"
    ],
    "tier": "core",
    "homepage": "https://github.com/BiodataAnalysisGroup/InterTADs",
@@ -188329,8 +188884,11 @@
     "doi:10.21203/RS.3.RS-54194/V1"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -189138,7 +189696,7 @@
    "name": "LimeNex",
    "description": "LiMeNEx (Lipid Metabolic Network Explorer) is an interactive webserver for exploring lipid biochemical gene-regulatory networks",
    "categories": [
-    "tfbs-prediction"
+    "grn-inference"
    ],
    "tier": "core",
    "homepage": "https://limenex.raylab.iiitd.edu.in/",
@@ -189182,8 +189740,11 @@
     "pmid:42306852"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "tfbs-prediction",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -189711,7 +190272,6 @@
    "name": "magrene",
    "description": "magrene allows the identification and analysis of graph motifs in (duplicated) gene regulatory networks (GRNs), including lambda, V, PPI V, delta, and bifan motifs",
    "categories": [
-    "motif-scanning",
     "grn-inference"
    ],
    "tier": "core",
@@ -189754,8 +190314,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/magrene"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "motif-scanning",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -189976,7 +190539,6 @@
    "name": "MassArray",
    "description": "This package is designed for the import, quality control, analysis, and visualization of methylation data generated using Sequenom's MassArray platform",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -190027,8 +190589,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/MassArray"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -190243,7 +190808,6 @@
    "name": "MEAL",
    "description": "Package to integrate methylation and expression data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -190294,8 +190858,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/MEAL"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -190375,7 +190942,6 @@
    "name": "MEDIPS",
    "description": "MEDIPS was developed for analyzing data derived from methylated DNA immunoprecipitation (MeDIP) experiments followed by sequencing (MeDIP-seq)",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -190422,8 +190988,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/MEDIPS"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -190945,7 +191514,6 @@
    "name": "MethTargetedNGS",
    "description": "Perform step by step methylation analysis of Next Generation Sequencing data.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -190993,8 +191561,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/MethTargetedNGS"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -191012,7 +191583,6 @@
    "name": "methyAnalysis",
    "description": "This package aims for the DNA methylation data analysis and visualization",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -191061,8 +191631,11 @@
    "_registries": {
     "bioconductor": "http://bioconductor.org/packages/release/bioc/html/methyAnalysis.html"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "dead",
    "repo_status": "",
    "publication_title": "Orchestrating high-throughput genomic analysis with Bioconductor",
@@ -191080,7 +191653,6 @@
    "name": "MethylAid",
    "description": "A visual and interactive web application using RStudio's shiny package",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -191129,8 +191701,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/MethylAid"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -191333,7 +191908,6 @@
    "name": "methylKit",
    "description": "methylKit is an R package for DNA methylation analysis and annotation from high-throughput bisulfite sequencing",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -191380,8 +191954,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/methylKit"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -191399,7 +191976,6 @@
    "name": "MethylMix",
    "description": "MethylMix is an algorithm implemented to identify hyper and hypomethylated genes for a disease",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -191447,8 +192023,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/MethylMix"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -191466,7 +192045,6 @@
    "name": "methylMnM",
    "description": "To give the exactly p-value and q-value of MeDIP-seq and MRE-seq data for different samples comparation.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -191515,8 +192093,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/methylMnM"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -191663,7 +192244,6 @@
    "name": "methylumi",
    "description": "This package provides classes for holding and manipulating Illumina methylation data",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -191712,8 +192292,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/methylumi"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -191731,7 +192314,6 @@
    "name": "metilene3",
    "description": "metilene\u00b3 is a computational tool for identifying Differentially Methylated Regions (DMRs) across multiple conditions, supporting both supervised and unsupervised analyses, and enables the construction of Differentially Methylated Trees for epigenetic relationship inference and sample clustering.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -191778,8 +192360,11 @@
     "pmid:42401582"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -192052,7 +192637,6 @@
    "name": "missMethyl",
    "description": "Normalisation, testing for differential variability and differential methylation and gene set testing for data from Illumina's Infinium HumanMethylation arrays",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -192100,8 +192684,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/missMethyl"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -193362,7 +193949,6 @@
    "name": "MPFE",
    "description": "Estimate distribution of methylation patterns from a table of counts from a bisulphite sequencing experiment given a non-conversion rate and read error rate.",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -193411,8 +193997,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/MPFE"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -194052,7 +194641,7 @@
    "name": "newcpgreport",
    "description": "Identify CpG islands in nucleotide sequence(s).",
    "categories": [
-    "dna-methylation"
+    "regulatory-elements"
    ],
    "tier": "core",
    "homepage": "http://emboss.open-bio.org/rel/rel6/apps/newcpgreport.html",
@@ -194097,8 +194686,11 @@
     "doi:10.1017/CBO9781139151405"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "dna-methylation",
+   "primary_category": "regulatory-elements",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "EMBOSS: The European Molecular Biology Open Software Suite",
@@ -196787,7 +197379,6 @@
    "name": "POWEREDBiSeq",
    "description": "This tool is for maximizing power and sensitivity to identify between-group differences in DNA methylation",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -196838,8 +197429,11 @@
     "doi:10.1101/2021.01.22.427791"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -197055,7 +197649,7 @@
    "name": "profileplyr",
    "description": "Quick and straightforward visualization of read signal over genomic intervals is key for generating hypotheses from sequencing data sets (e.g. ChIP-seq, ATAC-seq, bisulfite/methyl-seq)",
    "categories": [
-    "dna-methylation"
+    "peak-annotation"
    ],
    "tier": "core",
    "homepage": "https://bioconductor.org/packages/profileplyr",
@@ -197097,8 +197691,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/profileplyr"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "dna-methylation",
+   "primary_category": "peak-annotation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -197379,7 +197976,6 @@
    "name": "Pylluminator",
    "description": "Pylluminator is a Python-based toolkit for Illumina methylation array analysis, providing pre-processing tools, quality control, differential methylation analysis, and visualizations",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "extended",
@@ -197425,8 +198021,11 @@
     "doi:10.1093/bioadv/vbag146"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -197585,6 +198184,7 @@
    "name": "qpgraph",
    "description": "Estimate gene and eQTL networks from high-throughput expression and genotyping assays.",
    "categories": [
+    "grn-inference",
     "molecular-qtl"
    ],
    "tier": "core",
@@ -197634,8 +198234,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/qpgraph"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "molecular-qtl",
+   "primary_category": "grn-inference",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -198641,7 +199244,6 @@
    "name": "REMP",
    "description": "Machine learning-based tools to predict DNA methylation of locus-specific repetitive elements (RE) by learning surrounding genetic and epigenetic information",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -198691,8 +199293,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/REMP"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -200063,7 +200668,6 @@
    "description": "scMultiSim simulates paired single cell RNA-seq, single cell ATAC-seq and RNA velocity data, while incorporating mechanisms of gene regulatory networks, chromatin accessibility and cell-cell interactions",
    "categories": [
     "grn-inference",
-    "nucleosome-chromatin",
     "single-cell"
    ],
    "tier": "core",
@@ -200106,6 +200710,9 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/scMultiSim"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "grn-inference",
    "homepage_status": "",
@@ -200520,7 +201127,6 @@
    "name": "segmenter",
    "description": "Chromatin segmentation analysis transforms ChIP-seq data into signals over the genome",
    "categories": [
-    "nucleosome-chromatin",
     "histone-marks"
    ],
    "tier": "core",
@@ -200563,8 +201169,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/segmenter"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "histone-marks",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -202031,8 +202640,6 @@
    "name": "SPICEY",
    "description": "SPICEY (SPecificity Index for Coding and Epigenetic activitY) is an R package designed to quantify cell-type specificity in single-cell transcriptomic and epigenomic data, particularly scRNA-seq and scATAC-seq",
    "categories": [
-    "regulatory-elements",
-    "nucleosome-chromatin",
     "single-cell"
    ],
    "tier": "core",
@@ -202075,8 +202682,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/SPICEY"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "regulatory-elements",
+   "primary_category": "single-cell",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -202094,7 +202704,6 @@
    "name": "SssI",
    "description": "A model of pulldown alignments from SssI-treated DNA improves DNA methylation prediction | This is our model of MBD pulldown alignments generated from SssI-treated DNA proposed in the publication entitled \"A model of pulldown alignments from SssI-treated DNA improves DNA methylation prediction\"",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -202138,8 +202747,11 @@
     "pmid:31426747"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "unreachable",
    "repo_status": "",
    "publication_title": "",
@@ -203071,7 +203683,6 @@
    "name": "TAPIOCA",
    "description": "TAPIOCA (Topological Attention and Predictive Inference of Chromatin Arrangement Using Epigenetic Features) is a tool for prediction of Topologically associated domains using epigenetic data as inputs.",
    "categories": [
-    "nucleosome-chromatin",
     "chromatin-3d"
    ],
    "tier": "core",
@@ -203120,8 +203731,11 @@
     "doi:10.1101/2021.05.16.444378"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "chromatin-3d",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -203690,11 +204304,8 @@
    "name": "TFBSFootprinter",
    "description": "Predicts transcription factor binding sites in up to 316 vertebrate species by scoring JASPAR matrices against Ensembl promoter sequences and combining the match with seven contextual experimental datapoints, including evolutionary conservation, CAGE-defined transcription start sites, eQTLs, ChIP-seq peaks, ATAC-seq accessibility, DNase footprints and gene expression correlation, into a single score per site.",
    "categories": [
-    "motif-scanning",
     "tfbs-prediction",
-    "regulatory-elements",
     "footprinting",
-    "molecular-qtl",
     "comparative"
    ],
    "tier": "core",
@@ -203747,8 +204358,11 @@
     "conda": "https://anaconda.org/thirtysix/tfbs-footprinting3",
     "docker": "https://hub.docker.com/r/thirtysix/tfbs_footprinting"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "motif-scanning",
+   "primary_category": "tfbs-prediction",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "TFBSFootprinter: a multiomics tool for prediction of transcription factor binding sites in vertebrate species",
@@ -204218,7 +204832,6 @@
    "name": "TOAST",
    "description": "This package is devoted to analyzing high-throughput data (e.g. gene expression microarray, DNA methylation microarray, RNA-seq) from complex tissues",
    "categories": [
-    "nucleosome-chromatin",
     "dna-methylation"
    ],
    "tier": "core",
@@ -204264,8 +204877,11 @@
    "_registries": {
     "bioconductor": "https://bioconductor.org/packages/TOAST"
    },
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
-   "primary_category": "nucleosome-chromatin",
+   "primary_category": "dna-methylation",
    "homepage_status": "",
    "repo_status": "",
    "publication_title": "",
@@ -205597,8 +206213,7 @@
    "name": "xQTLImp",
    "description": "xQTLImp is an open source software that implements imputation of xQTL(such as eQTL, mQTL, haQTL et",
    "categories": [
-    "molecular-qtl",
-    "nucleosome-chromatin"
+    "molecular-qtl"
    ],
    "tier": "core",
    "homepage": "https://github.com/hitbc/xQTLimp",
@@ -205645,6 +206260,9 @@
     "doi:10.1101/726182"
    ],
    "_registries": {},
+   "_llm_applied": [
+    "categories"
+   ],
    "featured": "",
    "primary_category": "molecular-qtl",
    "homepage_status": "",
