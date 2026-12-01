@@ -1358,6 +1358,19 @@
    ]
   },
   {
+   "biotoolsID": "mirlab",
+   "name": "miRLAB",
+   "reason": "excluded:\\bmiRNA[- ]target|\\bmicroRNA tar",
+   "description": "Provide tools exploring miRNA-mRNA relationships, including popular miRNA target prediction methods, ensemble methods that integrate individual methods, functions to get data from online resources, fu",
+   "operations": [
+    "Pathway or network analysis",
+    "Pathway or network prediction",
+    "Statistical modelling",
+    "Transcriptional regulatory element prediction",
+    "miRNA expression analysis"
+   ]
+  },
+  {
    "biotoolsID": "lrsomatic",
    "name": "LRSomatic",
    "reason": "excluded:\\bstructural variant|\\bcopy[- ]n",
@@ -1379,19 +1392,6 @@
     "Gene regulatory network prediction",
     "Protein interaction network prediction",
     "Transcriptional regulatory element prediction"
-   ]
-  },
-  {
-   "biotoolsID": "mirlab",
-   "name": "miRLAB",
-   "reason": "excluded:\\bmiRNA[- ]target|\\bmicroRNA tar",
-   "description": "Provide tools exploring miRNA-mRNA relationships, including popular miRNA target prediction methods, ensemble methods that integrate individual methods, functions to get data from online resources, fu",
-   "operations": [
-    "Pathway or network analysis",
-    "Pathway or network prediction",
-    "Statistical modelling",
-    "Transcriptional regulatory element prediction",
-    "miRNA expression analysis"
    ]
   },
   {
@@ -1801,10 +1801,10 @@
    ]
   },
   {
-   "biotoolsID": "exomepeak2",
-   "name": "exomePeak2",
+   "biotoolsID": "tress",
+   "name": "TRESS",
    "reason": "excluded:\\bepitranscriptom|\\bRNA methylat",
-   "description": "exomePeak2 is a computational tool for comprehensively analyzing the m6A epitranscriptome using MeRIP-seq data. It features a novel statistical model to detect m6A sites and perform differential methy",
+   "description": "This package is devoted to analyzing MeRIP-seq data. Current functionalities include 1. detect transcriptome wide m6A methylation regions 2. detect transcriptome wide differential m6A methylation regi",
    "operations": [
     "Gene expression profiling",
     "Methylation calling",
@@ -1812,10 +1812,10 @@
    ]
   },
   {
-   "biotoolsID": "tress",
-   "name": "TRESS",
+   "biotoolsID": "exomepeak2",
+   "name": "exomePeak2",
    "reason": "excluded:\\bepitranscriptom|\\bRNA methylat",
-   "description": "This package is devoted to analyzing MeRIP-seq data. Current functionalities include 1. detect transcriptome wide m6A methylation regions 2. detect transcriptome wide differential m6A methylation regi",
+   "description": "exomePeak2 is a computational tool for comprehensively analyzing the m6A epitranscriptome using MeRIP-seq data. It features a novel statistical model to detect m6A sites and perform differential methy",
    "operations": [
     "Gene expression profiling",
     "Methylation calling",
@@ -2659,6 +2659,37 @@
    ]
   },
   {
+   "biotoolsID": "undo",
+   "name": "UNDO",
+   "reason": "no-match",
+   "description": "UNDO is an R package for unsupervised deconvolution of tumor and stromal mixed expression data. It detects marker genes and deconvolutes the mixing expression data without any prior knowledge.",
+   "operations": [
+    "Expression profile clustering",
+    "Gene expression QTL analysis"
+   ]
+  },
+  {
+   "biotoolsID": "gem",
+   "name": "GEM",
+   "reason": "no-match",
+   "description": "Tools for analyzing EWAS, methQTL and GxE genome widely.",
+   "operations": [
+    "Gene expression QTL analysis",
+    "Genotyping"
+   ]
+  },
+  {
+   "biotoolsID": "CNVRanger",
+   "name": "CNVRanger",
+   "reason": "no-match",
+   "description": "The CNVRanger package implements a comprehensive tool suite for CNV analysis. This includes functionality for summarizing individual CNV calls across a population, assessing overlap with functional ge",
+   "operations": [
+    "Gene expression QTL analysis",
+    "RNA-Seq quantification",
+    "SNP detection"
+   ]
+  },
+  {
    "biotoolsID": "easyomics",
    "name": "EasyOmics",
    "reason": "no-match",
@@ -2704,37 +2735,6 @@
     "Gene expression QTL analysis",
     "Genetic mapping",
     "Genotyping"
-   ]
-  },
-  {
-   "biotoolsID": "gem",
-   "name": "GEM",
-   "reason": "no-match",
-   "description": "Tools for analyzing EWAS, methQTL and GxE genome widely.",
-   "operations": [
-    "Gene expression QTL analysis",
-    "Genotyping"
-   ]
-  },
-  {
-   "biotoolsID": "CNVRanger",
-   "name": "CNVRanger",
-   "reason": "no-match",
-   "description": "The CNVRanger package implements a comprehensive tool suite for CNV analysis. This includes functionality for summarizing individual CNV calls across a population, assessing overlap with functional ge",
-   "operations": [
-    "Gene expression QTL analysis",
-    "RNA-Seq quantification",
-    "SNP detection"
-   ]
-  },
-  {
-   "biotoolsID": "undo",
-   "name": "UNDO",
-   "reason": "no-match",
-   "description": "UNDO is an R package for unsupervised deconvolution of tumor and stromal mixed expression data. It detects marker genes and deconvolutes the mixing expression data without any prior knowledge.",
-   "operations": [
-    "Gene expression QTL analysis",
-    "Gene expression clustering"
    ]
   },
   {
@@ -3619,6 +3619,26 @@
    ]
   },
   {
+   "biotoolsID": "viper",
+   "name": "viper",
+   "reason": "no-match",
+   "description": "Inference of protein activity from gene expression data, including the VIPER and msVIPER algorithms",
+   "operations": [
+    "Gene expression profiling",
+    "Network simulation",
+    "Protein quantification"
+   ]
+  },
+  {
+   "biotoolsID": "Ularcirc",
+   "name": "Ularcirc",
+   "reason": "hard-excluded:\\bcircular RNA|\\bcircRNA",
+   "description": "visualization and enhanced analysis of circular RNAs via back and canonical forward splicing | An R-shiny app that provides backsplice and canonical splicing analysis for both circRNA and parental tra",
+   "operations": [
+    "Visualisation"
+   ]
+  },
+  {
    "biotoolsID": "tximeta",
    "name": "tximeta",
    "reason": "no-match",
@@ -3627,6 +3647,50 @@
     "De-novo assembly",
     "Protein quantification",
     "RNA-Seq quantification"
+   ]
+  },
+  {
+   "biotoolsID": "rnadecay",
+   "name": "RNAdecay",
+   "reason": "no-match",
+   "description": "RNA degradation is monitored through measurement of RNA abundance after inhibiting RNA synthesis. This package has functions and example scripts to facilitate (1) data normalization, (2) data modeling",
+   "operations": [
+    "Differential gene expression profiling",
+    "Regression analysis",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "rfarm",
+   "name": "rfaRm",
+   "reason": "no-match",
+   "description": "rfaRm provides a client interface to the Rfam database of RNA families. Data that can be retrieved include RNA families, secondary structure images, covariance models, sequences within each family, al",
+   "operations": [
+    "Data retrieval",
+    "Multiple sequence alignment",
+    "Phylogenetic analysis",
+    "RNA structure covariance model generation"
+   ]
+  },
+  {
+   "biotoolsID": "pipets",
+   "name": "PIPETS",
+   "reason": "no-match",
+   "description": "PIPETS provides statistically robust analysis for 3'-seq/term-seq data. It utilizes a sliding window approach to apply a Poisson Distribution test to identify genomic positions with termination read c",
+   "operations": [
+    "Gene expression profiling",
+    "Read depth analysis"
+   ]
+  },
+  {
+   "biotoolsID": "ogre",
+   "name": "OGRE",
+   "reason": "no-match",
+   "description": "OGRE calculates overlap between user defined genomic region datasets. Any regions can be supplied i.e. genes, SNPs, or reads from sequencing experiments. Key numbers help analyse the extend of overlap",
+   "operations": [
+    "Data parsing",
+    "Genome annotation",
+    "Visualisation"
    ]
   },
   {
@@ -4791,39 +4855,6 @@
    ]
   },
   {
-   "biotoolsID": "rnadecay",
-   "name": "RNAdecay",
-   "reason": "no-match",
-   "description": "RNA degradation is monitored through measurement of RNA abundance after inhibiting RNA synthesis. This package has functions and example scripts to facilitate (1) data normalization, (2) data modeling",
-   "operations": [
-    "Differential gene expression profiling",
-    "Regression analysis",
-    "Standardisation and normalisation"
-   ]
-  },
-  {
-   "biotoolsID": "ogre",
-   "name": "OGRE",
-   "reason": "no-match",
-   "description": "OGRE calculates overlap between user defined genomic region datasets. Any regions can be supplied i.e. genes, SNPs, or reads from sequencing experiments. Key numbers help analyse the extend of overlap",
-   "operations": [
-    "Data parsing",
-    "Genome annotation",
-    "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "viper",
-   "name": "viper",
-   "reason": "no-match",
-   "description": "Inference of protein activity from gene expression data, including the VIPER and msVIPER algorithms",
-   "operations": [
-    "Gene expression profiling",
-    "Network simulation",
-    "Protein quantification"
-   ]
-  },
-  {
    "biotoolsID": "deepnci",
    "name": "DeepNCI",
    "reason": "no-match",
@@ -4832,28 +4863,6 @@
     "Network analysis",
     "Protein structure validation",
     "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "rfarm",
-   "name": "rfaRm",
-   "reason": "no-match",
-   "description": "rfaRm provides a client interface to the Rfam database of RNA families. Data that can be retrieved include RNA families, secondary structure images, covariance models, sequences within each family, al",
-   "operations": [
-    "Data retrieval",
-    "Multiple sequence alignment",
-    "Phylogenetic analysis",
-    "RNA structure covariance model generation"
-   ]
-  },
-  {
-   "biotoolsID": "pipets",
-   "name": "PIPETS",
-   "reason": "no-match",
-   "description": "PIPETS provides statistically robust analysis for 3'-seq/term-seq data. It utilizes a sliding window approach to apply a Poisson Distribution test to identify genomic positions with termination read c",
-   "operations": [
-    "Gene expression profiling",
-    "Read depth analysis"
    ]
   },
   {
@@ -6811,15 +6820,6 @@
    "operations": [
     "Genotyping",
     "Regression analysis"
-   ]
-  },
-  {
-   "biotoolsID": "Ularcirc",
-   "name": "Ularcirc",
-   "reason": "hard-excluded:\\bcircular RNA|\\bcircRNA",
-   "description": "visualization and enhanced analysis of circular RNAs via back and canonical forward splicing | An R-shiny app that provides backsplice and canonical splicing analysis for both circRNA and parental tra",
-   "operations": [
-    "Visualisation"
    ]
   },
   {
@@ -14156,6 +14156,125 @@
    ]
   },
   {
+   "biotoolsID": "padog",
+   "name": "PADOG",
+   "reason": "no-match",
+   "description": "This package implements a general purpose gene set analysis method called PADOG that downplays the importance of genes that apear often accross the sets of genes to be analyzed. The package provides a",
+   "operations": [
+    "Gene-set enrichment analysis"
+   ]
+  },
+  {
+   "biotoolsID": "oscope",
+   "name": "Oscope",
+   "reason": "no-match",
+   "description": "Oscope is a statistical pipeline developed to identifying and recovering the base cycle profiles of oscillating genes in an unsynchronized single cell RNA-seq experiment. The Oscope pipeline includes ",
+   "operations": [
+    "Expression analysis",
+    "Statistical calculation"
+   ]
+  },
+  {
+   "biotoolsID": "omicrexposome",
+   "name": "omicRexposome",
+   "reason": "no-match",
+   "description": "omicRexposome systematizes the association evaluation between exposures and omic data, taking advantage of MultiDataSet for coordinated data management, rexposome for exposome data definition and limm",
+   "operations": [
+    "Comparison",
+    "DMR identification",
+    "Differential gene expression profiling",
+    "Regression analysis",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "ocplus",
+   "name": "OCplus",
+   "reason": "no-match",
+   "description": "This package allows to characterize the operating characteristics of a microarray experiment, i.e. the trade-off between false discovery rate and the power to detect truly regulated genes. The package",
+   "operations": [
+    "Expression analysis"
+   ]
+  },
+  {
+   "biotoolsID": "macorrplot",
+   "name": "maCorrPlot",
+   "reason": "no-match",
+   "description": "Graphically displays correlation in microarray data that is due to insufficient normalization",
+   "operations": [
+    "Expression correlation analysis"
+   ]
+  },
+  {
+   "biotoolsID": "gsri",
+   "name": "GSRI",
+   "reason": "no-match",
+   "description": "The GSRI package estimates the number of differentially expressed genes in gene sets, utilizing the concept of the Gene Set Regulation Index (GSRI).",
+   "operations": [
+    "Expression analysis",
+    "Gene set testing"
+   ]
+  },
+  {
+   "biotoolsID": "genomicdistributions",
+   "name": "GenomicDistributions",
+   "reason": "no-match",
+   "description": "An R package that provides functions for calculating and visualizing a variety of statistics for a collection of genomic ranges.",
+   "operations": [
+    "Data editing",
+    "Standardisation and normalisation",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "differentialregulation",
+   "name": "DifferentialRegulation",
+   "reason": "no-match",
+   "description": "DifferentialRegulation is a method for detecting differentially regulated genes between two groups of samples (e.g., healthy vs. disease, or treated vs. untreated samples), by targeting differences in",
+   "operations": [
+    "Alternative splicing prediction",
+    "Gene expression profiling",
+    "RNA-Seq quantification"
+   ]
+  },
+  {
+   "biotoolsID": "csdr",
+   "name": "csdR",
+   "reason": "no-match",
+   "description": "This package contains functionality to run differential gene co-expression across two different conditions. The algorithm is inspired by Voigt et al. 2017 and finds Conserved, Specific and Differentia",
+   "operations": []
+  },
+  {
+   "biotoolsID": "bumhmm",
+   "name": "BUMHMM",
+   "reason": "no-match",
+   "description": "This is a probabilistic modelling pipeline for computing per- nucleotide posterior probabilities of modification from the data collected in structure probing experiments. The model supports multiple e",
+   "operations": [
+    "Classification",
+    "Regression analysis"
+   ]
+  },
+  {
+   "biotoolsID": "bcseq",
+   "name": "bcSeq",
+   "reason": "no-match",
+   "description": "This Rcpp-based package implements a highly efficient data structure and algorithm for performing alignment of short reads from CRISPR or shRNA screens to reference barcode library. Sequencing error a",
+   "operations": [
+    "Mapping"
+   ]
+  },
+  {
+   "biotoolsID": "anota2seq",
+   "name": "anota2seq",
+   "reason": "no-match",
+   "description": "It provides analysis of translational efficiency and differential expression analysis for polysome-profiling and ribosome-profiling studies (two or more sample classes) quantified by RNA sequencing or",
+   "operations": [
+    "Differential gene expression profiling",
+    "Regression analysis",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
    "biotoolsID": "bacteria.guru",
    "name": "bacteria.guru",
    "reason": "no-match",
@@ -14210,64 +14329,6 @@
    ]
   },
   {
-   "biotoolsID": "genomicdistributions",
-   "name": "GenomicDistributions",
-   "reason": "no-match",
-   "description": "An R package that provides functions for calculating and visualizing a variety of statistics for a collection of genomic ranges.",
-   "operations": [
-    "Data editing",
-    "Standardisation and normalisation",
-    "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "differentialregulation",
-   "name": "DifferentialRegulation",
-   "reason": "no-match",
-   "description": "DifferentialRegulation is a method for detecting differentially regulated genes between two groups of samples (e.g., healthy vs. disease, or treated vs. untreated samples), by targeting differences in",
-   "operations": [
-    "Alternative splicing prediction",
-    "Gene expression profiling",
-    "RNA-Seq quantification"
-   ]
-  },
-  {
-   "biotoolsID": "csdr",
-   "name": "csdR",
-   "reason": "no-match",
-   "description": "This package contains functionality to run differential gene co-expression across two different conditions. The algorithm is inspired by Voigt et al. 2017 and finds Conserved, Specific and Differentia",
-   "operations": []
-  },
-  {
-   "biotoolsID": "bcseq",
-   "name": "bcSeq",
-   "reason": "no-match",
-   "description": "This Rcpp-based package implements a highly efficient data structure and algorithm for performing alignment of short reads from CRISPR or shRNA screens to reference barcode library. Sequencing error a",
-   "operations": [
-    "Mapping"
-   ]
-  },
-  {
-   "biotoolsID": "anota2seq",
-   "name": "anota2seq",
-   "reason": "no-match",
-   "description": "It provides analysis of translational efficiency and differential expression analysis for polysome-profiling and ribosome-profiling studies (two or more sample classes) quantified by RNA sequencing or",
-   "operations": [
-    "Differential gene expression profiling",
-    "Regression analysis",
-    "Standardisation and normalisation"
-   ]
-  },
-  {
-   "biotoolsID": "padog",
-   "name": "PADOG",
-   "reason": "no-match",
-   "description": "This package implements a general purpose gene set analysis method called PADOG that downplays the importance of genes that apear often accross the sets of genes to be analyzed. The package provides a",
-   "operations": [
-    "Gene-set enrichment analysis"
-   ]
-  },
-  {
    "biotoolsID": "imas",
    "name": "IMAS",
    "reason": "no-match",
@@ -14275,67 +14336,6 @@
    "operations": [
     "Differential gene expression analysis",
     "Regression analysis"
-   ]
-  },
-  {
-   "biotoolsID": "gsri",
-   "name": "GSRI",
-   "reason": "no-match",
-   "description": "The GSRI package estimates the number of differentially expressed genes in gene sets, utilizing the concept of the Gene Set Regulation Index (GSRI).",
-   "operations": [
-    "Gene expression analysis",
-    "Gene set testing"
-   ]
-  },
-  {
-   "biotoolsID": "oscope",
-   "name": "Oscope",
-   "reason": "no-match",
-   "description": "Oscope is a statistical pipeline developed to identifying and recovering the base cycle profiles of oscillating genes in an unsynchronized single cell RNA-seq experiment. The Oscope pipeline includes ",
-   "operations": [
-    "Gene expression analysis",
-    "Statistical calculation"
-   ]
-  },
-  {
-   "biotoolsID": "omicrexposome",
-   "name": "omicRexposome",
-   "reason": "no-match",
-   "description": "omicRexposome systematizes the association evaluation between exposures and omic data, taking advantage of MultiDataSet for coordinated data management, rexposome for exposome data definition and limm",
-   "operations": [
-    "Comparison",
-    "Differential gene expression analysis",
-    "Differentially-methylated region identification",
-    "Regression analysis",
-    "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "ocplus",
-   "name": "OCplus",
-   "reason": "no-match",
-   "description": "This package allows to characterize the operating characteristics of a microarray experiment, i.e. the trade-off between false discovery rate and the power to detect truly regulated genes. The package",
-   "operations": [
-    "Gene expression analysis"
-   ]
-  },
-  {
-   "biotoolsID": "bumhmm",
-   "name": "BUMHMM",
-   "reason": "no-match",
-   "description": "This is a probabilistic modelling pipeline for computing per- nucleotide posterior probabilities of modification from the data collected in structure probing experiments. The model supports multiple e",
-   "operations": [
-    "Classification",
-    "Regression analysis"
-   ]
-  },
-  {
-   "biotoolsID": "macorrplot",
-   "name": "maCorrPlot",
-   "reason": "no-match",
-   "description": "Graphically displays correlation in microarray data that is due to insufficient normalization",
-   "operations": [
-    "Gene expression correlation"
    ]
   },
   {
@@ -15139,6 +15139,15 @@
    ]
   },
   {
+   "biotoolsID": "segmentseq",
+   "name": "segmentSeq",
+   "reason": "no-match",
+   "description": "High-throughput sequencing technologies allow the production of large volumes of short sequences, which can be aligned to the genome to create a set of matches to the genome. By looking for regions of",
+   "operations": [
+    "Sequence alignment"
+   ]
+  },
+  {
    "biotoolsID": "genomicfeatures",
    "name": "GenomicFeatures",
    "reason": "no-match",
@@ -15146,6 +15155,17 @@
    "operations": [
     "Data handling",
     "Data retrieval"
+   ]
+  },
+  {
+   "biotoolsID": "bootranges",
+   "name": "bootRanges",
+   "reason": "no-match",
+   "description": "Modular package for generation of sets of ranges representing the null hypothesis. These can take the form of bootstrap samples of ranges (using the block bootstrap framework of Bickel et al 2010), or",
+   "operations": [
+    "Expression correlation analysis",
+    "Gene-set enrichment analysis",
+    "Statistical calculation"
    ]
   },
   {
@@ -15190,26 +15210,6 @@
     "Aggregation",
     "Genome annotation",
     "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "segmentseq",
-   "name": "segmentSeq",
-   "reason": "no-match",
-   "description": "High-throughput sequencing technologies allow the production of large volumes of short sequences, which can be aligned to the genome to create a set of matches to the genome. By looking for regions of",
-   "operations": [
-    "Sequence alignment"
-   ]
-  },
-  {
-   "biotoolsID": "bootranges",
-   "name": "bootRanges",
-   "reason": "no-match",
-   "description": "Modular package for generation of sets of ranges representing the null hypothesis. These can take the form of bootstrap samples of ranges (using the block bootstrap framework of Bickel et al 2010), or",
-   "operations": [
-    "Expression correlation analysis",
-    "Gene-set enrichment analysis",
-    "Statistical calculation"
    ]
   },
   {
@@ -15869,6 +15869,70 @@
    ]
   },
   {
+   "biotoolsID": "spatialexperiment",
+   "name": "SpatialExperiment",
+   "reason": "no-match",
+   "description": "Defines an S4 class for storing data from spatial -omics experiments. The class extends SingleCellExperiment to support storage and retrieval of additional information from spot-based and molecule-bas",
+   "operations": [
+    "Data retrieval",
+    "Visualisation"
+   ]
+  },
+  {
+   "biotoolsID": "smite",
+   "name": "SMITE",
+   "reason": "no-match",
+   "description": "This package builds on the Epimods framework which facilitates finding weighted subnetworks (\"modules\") on Illumina Infinium 27k arrays using the SpinGlass algorithm, as implemented in the iGraph pack",
+   "operations": [
+    "DMR identification",
+    "Differential gene expression profiling",
+    "Genome annotation"
+   ]
+  },
+  {
+   "biotoolsID": "sctensor",
+   "name": "scTensor",
+   "reason": "no-match",
+   "description": "scTensor detects many-to-many cell\u2013cell interactions from single cell RNA-sequencing data.\nThe algorithm is based on the non-negative tucker decomposition (NTD2) of nnTensor.",
+   "operations": [
+    "Data formatting",
+    "Relation extraction",
+    "Standardisation and normalisation"
+   ]
+  },
+  {
+   "biotoolsID": "podkat",
+   "name": "podkat",
+   "reason": "no-match",
+   "description": "This package provides an association test that is capable of dealing with very rare and even private variants. This is accomplished by a kernel-based approach that takes the positions of the variants ",
+   "operations": [
+    "Variant calling",
+    "Variant classification"
+   ]
+  },
+  {
+   "biotoolsID": "nipalsmcia",
+   "name": "nipalsMCIA",
+   "reason": "no-match",
+   "description": "Computes Multiple Co-Inertia Analysis (MCIA), a dimensionality reduction (jDR) algorithm, for a multi-block dataset using a modification to the Nonlinear Iterative Partial Least Squares method (NIPALS",
+   "operations": [
+    "Clustering",
+    "Dimensionality reduction",
+    "Essential dynamics"
+   ]
+  },
+  {
+   "biotoolsID": "mpac",
+   "name": "MPAC",
+   "reason": "no-match",
+   "description": "Multi-omic Pathway Analysis of Cells (MPAC), integrates multi-omic data for understanding cellular mechanisms. It predicts novel patient groups with distinct pathway profiles as well as identifying ke",
+   "operations": [
+    "Gene expression profiling",
+    "Gene-set enrichment analysis",
+    "Pathway analysis"
+   ]
+  },
+  {
    "biotoolsID": "the_genomic_hyperbrowser",
    "name": "The Genomic HyperBrowser",
    "reason": "no-match",
@@ -16008,70 +16072,6 @@
     "Expression correlation analysis",
     "Gene expression profiling",
     "Scatter plot plotting"
-   ]
-  },
-  {
-   "biotoolsID": "sctensor",
-   "name": "scTensor",
-   "reason": "no-match",
-   "description": "scTensor detects many-to-many cell\u2013cell interactions from single cell RNA-sequencing data.\nThe algorithm is based on the non-negative tucker decomposition (NTD2) of nnTensor.",
-   "operations": [
-    "Data formatting",
-    "Relation extraction",
-    "Standardisation and normalisation"
-   ]
-  },
-  {
-   "biotoolsID": "spatialexperiment",
-   "name": "SpatialExperiment",
-   "reason": "no-match",
-   "description": "Defines an S4 class for storing data from spatial -omics experiments. The class extends SingleCellExperiment to support storage and retrieval of additional information from spot-based and molecule-bas",
-   "operations": [
-    "Data retrieval",
-    "Visualisation"
-   ]
-  },
-  {
-   "biotoolsID": "smite",
-   "name": "SMITE",
-   "reason": "no-match",
-   "description": "This package builds on the Epimods framework which facilitates finding weighted subnetworks (\"modules\") on Illumina Infinium 27k arrays using the SpinGlass algorithm, as implemented in the iGraph pack",
-   "operations": [
-    "Differential gene expression analysis",
-    "Differentially-methylated region identification",
-    "Genome annotation"
-   ]
-  },
-  {
-   "biotoolsID": "nipalsmcia",
-   "name": "nipalsMCIA",
-   "reason": "no-match",
-   "description": "Computes Multiple Co-Inertia Analysis (MCIA), a dimensionality reduction (jDR) algorithm, for a multi-block dataset using a modification to the Nonlinear Iterative Partial Least Squares method (NIPALS",
-   "operations": [
-    "Clustering",
-    "Dimensionality reduction",
-    "Essential dynamics"
-   ]
-  },
-  {
-   "biotoolsID": "mpac",
-   "name": "MPAC",
-   "reason": "no-match",
-   "description": "Multi-omic Pathway Analysis of Cells (MPAC), integrates multi-omic data for understanding cellular mechanisms. It predicts novel patient groups with distinct pathway profiles as well as identifying ke",
-   "operations": [
-    "Gene expression profiling",
-    "Gene-set enrichment analysis",
-    "Pathway analysis"
-   ]
-  },
-  {
-   "biotoolsID": "podkat",
-   "name": "podkat",
-   "reason": "no-match",
-   "description": "This package provides an association test that is capable of dealing with very rare and even private variants. This is accomplished by a kernel-based approach that takes the positions of the variants ",
-   "operations": [
-    "Variant calling",
-    "Variant classification"
    ]
   },
   {
@@ -17202,6 +17202,13 @@
    ]
   },
   {
+   "biotoolsID": "damidbind",
+   "name": "damidBind: Differential DamID Analysis",
+   "reason": "no-match",
+   "description": "damidBind is an R/Bioconductor package designed for genome-wide profiling and identifying differentially bound or accessible loci and genes using DamID techniques.",
+   "operations": []
+  },
+  {
    "biotoolsID": "cell-id",
    "name": "Cell-ID",
    "reason": "no-match",
@@ -17244,13 +17251,6 @@
     "Imputation",
     "Visualisation"
    ]
-  },
-  {
-   "biotoolsID": "damidbind",
-   "name": "damidBind: Differential DamID Analysis",
-   "reason": "no-match",
-   "description": "damidBind is an R/Bioconductor package designed for genome-wide profiling and identifying differentially bound or accessible loci and genes using DamID techniques.",
-   "operations": []
   },
   {
    "biotoolsID": "sccigen",
@@ -17392,6 +17392,15 @@
    ]
   },
   {
+   "biotoolsID": "medme",
+   "name": "MEDME",
+   "reason": "no-match",
+   "description": "MEDME allows the prediction of absolute and relative methylation levels based on measures obtained by MeDIP-microarray experiments",
+   "operations": [
+    "DMR identification"
+   ]
+  },
+  {
    "biotoolsID": "reseq",
    "name": "ReSeq",
    "reason": "no-match",
@@ -17421,15 +17430,6 @@
     "Gene expression profiling",
     "Genotyping",
     "Sequence trimming"
-   ]
-  },
-  {
-   "biotoolsID": "medme",
-   "name": "MEDME",
-   "reason": "no-match",
-   "description": "MEDME allows the prediction of absolute and relative methylation levels based on measures obtained by MeDIP-microarray experiments",
-   "operations": [
-    "Differentially-methylated region identification"
    ]
   },
   {
@@ -17763,6 +17763,25 @@
    ]
   },
   {
+   "biotoolsID": "regsplice",
+   "name": "regsplice",
+   "reason": "no-match",
+   "description": "Statistical methods for detection of differential splicing (differential exon usage) in RNA-seq and exon microarray data, using L1-regularization (lasso) to improve power.",
+   "operations": [
+    "Exonic splicing enhancer prediction"
+   ]
+  },
+  {
+   "biotoolsID": "dexseq",
+   "name": "DEXSeq",
+   "reason": "no-match",
+   "description": "The package is focused on finding differential exon usage using RNA-seq exon counts between samples with different experimental designs. It provides functions that allows the user to make the necessar",
+   "operations": [
+    "Enrichment analysis",
+    "Exonic splicing enhancer prediction"
+   ]
+  },
+  {
    "biotoolsID": "rs-waterquality_mapper",
    "name": "RS-WaterQualityMapper",
    "reason": "no-match",
@@ -17783,25 +17802,6 @@
     "Exonic splicing enhancer prediction",
     "Gene prediction",
     "Splice site prediction"
-   ]
-  },
-  {
-   "biotoolsID": "dexseq",
-   "name": "DEXSeq",
-   "reason": "no-match",
-   "description": "The package is focused on finding differential exon usage using RNA-seq exon counts between samples with different experimental designs. It provides functions that allows the user to make the necessar",
-   "operations": [
-    "Enrichment analysis",
-    "Exonic splicing enhancer prediction"
-   ]
-  },
-  {
-   "biotoolsID": "regsplice",
-   "name": "regsplice",
-   "reason": "no-match",
-   "description": "Statistical methods for detection of differential splicing (differential exon usage) in RNA-seq and exon microarray data, using L1-regularization (lasso) to improve power.",
-   "operations": [
-    "Exonic splicing enhancer prediction"
    ]
   },
   {
@@ -18255,17 +18255,17 @@
    ]
   },
   {
-   "biotoolsID": "bioconductor-cosmosr",
-   "name": "cosmosR",
-   "reason": "hard-excluded:\\bmass spectrometr|\\bLC-MS\\b|\\",
-   "description": "COSMOS (Causal Oriented Search of Multi-Omic Space) is a method that integrates phosphoproteomics, transcriptomics, and metabolomics data sets based on prior knowledge of signaling, metabolic, and gen",
-   "operations": []
-  },
-  {
    "biotoolsID": "bioconductor-graphexperiment",
    "name": "GraphExperiment",
    "reason": "hard-excluded:\\bmass spectrometr|\\bLC-MS\\b|\\",
    "description": "GraphExperiment provides users and developers with an S4 class that extends `SingleCellExperiment` by offering infrastructure to store and retrieve networks (`igraph` objects) representing how assay f",
+   "operations": []
+  },
+  {
+   "biotoolsID": "bioconductor-cosmosr",
+   "name": "cosmosR",
+   "reason": "hard-excluded:\\bmass spectrometr|\\bLC-MS\\b|\\",
+   "description": "COSMOS (Causal Oriented Search of Multi-Omic Space) is a method that integrates phosphoproteomics, transcriptomics, and metabolomics data sets based on prior knowledge of signaling, metabolic, and gen",
    "operations": []
   },
   {
@@ -18326,13 +18326,6 @@
    ]
   },
   {
-   "biotoolsID": "bioconductor-pmscanr",
-   "name": "PMScanR",
-   "reason": "hard-excluded:\\bprotein (sequence )?motif|\\b",
-   "description": "Provides tools for large-scale protein motif analysis and visualization in R. PMScanR facilitates the identification of motifs using external tools like PROSITE's ps_scan (handling necessary file down",
-   "operations": []
-  },
-  {
    "biotoolsID": "msa",
    "name": "msa",
    "reason": "no-match",
@@ -18341,6 +18334,13 @@
     "Multiple sequence alignment",
     "Sequence visualisation"
    ]
+  },
+  {
+   "biotoolsID": "bioconductor-pmscanr",
+   "name": "PMScanR",
+   "reason": "hard-excluded:\\bprotein (sequence )?motif|\\b",
+   "description": "Provides tools for large-scale protein motif analysis and visualization in R. PMScanR facilitates the identification of motifs using external tools like PROSITE's ps_scan (handling necessary file down",
+   "operations": []
   },
   {
    "biotoolsID": "msaviewer",
@@ -18473,6 +18473,15 @@
    ]
   },
   {
+   "biotoolsID": "rcpi",
+   "name": "Rcpi",
+   "reason": "no-match",
+   "description": "A molecular informatics toolkit with an integration of bioinformatics and chemoinformatics tools for drug discovery.",
+   "operations": [
+    "Protein-ligand docking"
+   ]
+  },
+  {
    "biotoolsID": "convert",
    "name": "convert",
    "reason": "no-match",
@@ -18481,15 +18490,6 @@
     "Conversion",
     "Data formatting",
     "Statistical calculation"
-   ]
-  },
-  {
-   "biotoolsID": "rcpi",
-   "name": "Rcpi",
-   "reason": "no-match",
-   "description": "A molecular informatics toolkit with an integration of bioinformatics and chemoinformatics tools for drug discovery.",
-   "operations": [
-    "Protein-ligand docking"
    ]
   },
   {
