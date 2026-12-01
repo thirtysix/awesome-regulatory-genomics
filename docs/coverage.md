@@ -1,10 +1,10 @@
 # Coverage audit
 
-Generated 2026-11-19 by `make audit`, against [`curation/benchmark.yaml`](../curation/benchmark.yaml).
+Generated 2026-12-01 by `make audit`, against [`curation/benchmark.yaml`](../curation/benchmark.yaml).
 
 The benchmark is a hand-written list of resources the field treats as standard. It is not a ranking and not exhaustive. It exists so that "did the pipeline find the obvious things?" is a measurement rather than an impression.
 
-**179 of 221 benchmark tools present (81%).** Catalog size: 3115 tools.
+**179 of 221 benchmark tools present (81%).** Catalog size: 3019 tools.
 
 ## Misses
 

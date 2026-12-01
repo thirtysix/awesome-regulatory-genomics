@@ -4373,6 +4373,16 @@
   "stars": 2,
   "tool_desc": "EpiMix is a comprehensive tool for the integrative analysis of high-throughput DNA methylation data and gene expression data. EpiMix enables"
  },
+ "bioconductor-generegulation": {
+  "accepted": false,
+  "name": "generegulation",
+  "reason": "name matches but only 0 shared terms ()",
+  "repo_desc": "",
+  "slug": "rukon-uddin/GeneRegulation",
+  "source": "github-search",
+  "stars": 0,
+  "tool_desc": "The binding of transcription factor proteins (TFs) to DNA promoter regions upstream of gene transcription start sites (TSSs) is one of the m"
+ },
  "bioconductor-gigsea": {
   "accepted": false,
   "name": "GIGSEA",
@@ -5422,6 +5432,16 @@
   "source": "",
   "stars": null,
   "tool_desc": "Quality metrics for ChIPseq data."
+ },
+ "chipseeker": {
+  "accepted": true,
+  "name": "ChIPseeker",
+  "reason": "name match + 4 shared terms (annotation, comparison, peak, visualization)",
+  "repo_desc": ":dart: ChIP peak Annotation, Comparison and Visualization",
+  "slug": "YuLab-SMU/ChIPseeker",
+  "source": "bioconductor",
+  "stars": 259,
+  "tool_desc": "This package implements functions to analyze multi-omics epigenetic data. Data of fragment type and base type are supported by epiSeeker. It"
  },
  "chipseeker_R": {
   "accepted": true,
@@ -7402,6 +7422,16 @@
   "source": "",
   "stars": null,
   "tool_desc": "ES-ARCNN is a tool for identifying enhancers' strength by using data augmentation and residual convolutional neural network"
+ },
+ "esatac": {
+  "accepted": false,
+  "name": "esATAC",
+  "reason": "name matches but only 0 shared terms ()",
+  "repo_desc": "Bioconductor package esATAC: an Easy-to-use Systematic pipeline for ATAC-seq data analysis",
+  "slug": "wzthu/esATAC",
+  "source": "bioconductor",
+  "stars": 24,
+  "tool_desc": "This package provides an R wrapper of the popular bowtie2 sequencing reads aligner and AdapterRemoval, a convenient tool for rapid adapter t"
  },
  "escdb": {
   "accepted": false,
@@ -11692,6 +11722,16 @@
   "source": "",
   "stars": null,
   "tool_desc": "Addresses both the positional heterogeneity across cells and experimental biases by seeking nucleosomes consistently positioned in a cell po"
+ },
+ "nucler": {
+  "accepted": false,
+  "name": "nucleR",
+  "reason": "name matches but only 1 shared terms (nucleosome)",
+  "repo_desc": "R package for nucleosome positioning",
+  "slug": "nucleosome-dynamics/nucleR",
+  "source": "github-search",
+  "stars": 2,
+  "tool_desc": "This package compares genomic positions and genomic ranges from multiple experiments to extract common regions. The size of the analyzed reg"
  },
  "nucmap_20": {
   "accepted": false,

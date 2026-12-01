@@ -1,13 +1,13 @@
 # Repository resolution review
 
-Generated 2026-11-19 by `make repos`.
+Generated 2026-12-01 by `make repos`.
 
 bio.tools records whatever links a submitter supplied, which for older entries is often only an institutional homepage. This stage looks for the source repository in bioconda recipes, Bioconductor DESCRIPTION fields, PyPI metadata and the tool's own homepage.
 
 **Every candidate is validated.** Guessing by name alone is dangerous: a bare PyPI lookup returns `katylava/memepy` for MEME and `shyal/vulcan`, a flashcard app, for vulcan. A wrong repository link is the same class of error as a wrong DOI, so a candidate is accepted only on an exact name match or real vocabulary overlap between repository and tool.
 
-- **129 accepted** and applied to the catalog.
-- **316 held for review** below; none of these are applied.
+- **130 accepted** and applied to the catalog.
+- **319 held for review** below; none of these are applied.
 - **943 records yielded no candidate at all** from any source. These are cached as such so the monthly refresh does not re-fetch the same third-party homepages to learn nothing new; `--refresh` reconsiders them.
 
 ## Held for review
@@ -118,6 +118,7 @@ bio.tools records whatever links a submitter supplied, which for older entries i
 | EPIXplorer | [bioinfomaticsCSU/LoopPredictor](https://github.com/bioinfomaticsCSU/LoopPredictor) | homepage | no name match and only 1 shared terms (enhancer) | LoopPredictor: Predicting unknown enhancer-mediated genome topology by an ensem… |
 | EPSILON | [twisted/epsilon](https://github.com/twisted/epsilon) | pypi | name matches but only 0 shared terms () | Library of utility modules, used by ex-Divmod projects |
 | eQTL Catalogue | [eQTL-Catalogue/eQTL-Catalogue-resources](https://github.com/eQTL-Catalogue/eQTL-Catalogue-resources) | homepage | no name match and only 3 shared terms (catalogue, eqtl, qtl… |  |
+| esATAC | [wzthu/esATAC](https://github.com/wzthu/esATAC) | bioconductor | name matches but only 0 shared terms () | Bioconductor package esATAC: an Easy-to-use Systematic pipeline for ATAC-seq da… |
 | FastMap | [r-lib/fastmap](https://github.com/r-lib/fastmap) | cran | name matches but only 0 shared terms () | Fast map implementation for R |
 | figeno | [CompEpigen/figeno](https://github.com/CompEpigen/figeno) | pypi | name matches but only 1 shared terms (data) | Tool for plotting sequencing data along genomic coordinates. |
 | FIRE | [google/python-fire](https://github.com/google/python-fire) | pypi | no name match and only 0 shared terms () | Python Fire is a library for automatically generating command line interfaces (… |
@@ -133,6 +134,7 @@ bio.tools records whatever links a submitter supplied, which for older entries i
 | gCUP | [fajfer/gcups](https://github.com/fajfer/gcups) | github-search | name matches but only 0 shared terms () | Green Cell UPS software in container |
 | GeneCodis | [GENyO-BioInformatics/GeneCodis](https://github.com/GENyO-BioInformatics/GeneCodis) | homepage | name matches but only 1 shared terms (genecodis) |  |
 | Geneious | [SmithsonianWorkshops/GeneiousLIMS](https://github.com/SmithsonianWorkshops/GeneiousLIMS) | github-search | no name match and only 0 shared terms () | Materials for a series on how to use Geneious and its LIMS plugin to document t… |
+| generegulation | [rukon-uddin/GeneRegulation](https://github.com/rukon-uddin/GeneRegulation) | github-search | name matches but only 0 shared terms () |  |
 | getintrons | [TecharoHQ/anubis](https://github.com/TecharoHQ/anubis) | homepage | no name match and only 0 shared terms () | Weighs the soul of incoming HTTP requests to stop AI crawlers |
 | GGB | [reshalfahsi/ggb](https://github.com/reshalfahsi/ggb) | pypi | name matches but only 1 shared terms (ggb) | Implementation of GGB color space |
 | GGEA | [clement-alexandre/TotemBionet](https://github.com/clement-alexandre/TotemBionet) | pypi | no name match and only 0 shared terms () | Interactive Jupyter notebook for an accessible and reproducible computational a… |
@@ -215,6 +217,7 @@ bio.tools records whatever links a submitter supplied, which for older entries i
 | Non-B DB | [abcsFrederick/non-B_gfa](https://github.com/abcsFrederick/non-B_gfa) | homepage | no name match and only 3 shared terms (forming, motifs, non) | Identify non-B forming motifs |
 | Novoalign | [jsquaredosquared/novocraft-sv-benchmarking](https://github.com/jsquaredosquared/novocraft-sv-benchmarking) | homepage | no name match and only 0 shared terms () | Comparing performance of SV callers when using NovoAlign vs other aligners. |
 | NovoalignCS | [jsquaredosquared/novocraft-sv-benchmarking](https://github.com/jsquaredosquared/novocraft-sv-benchmarking) | homepage | no name match and only 0 shared terms () | Comparing performance of SV callers when using NovoAlign vs other aligners. |
+| nucleR | [nucleosome-dynamics/nucleR](https://github.com/nucleosome-dynamics/nucleR) | github-search | name matches but only 1 shared terms (nucleosome) | R package for nucleosome positioning |
 | NucPosDB | [TeifLab/ChromHL](https://github.com/TeifLab/ChromHL) | homepage | no name match and only 1 shared terms (dna) | Predicting microdomain formation in chromatin from the DNA sequence and protein… |
 | ODIN | [python-odin/odin](https://github.com/python-odin/odin) | pypi | name matches but only 1 shared terms (data) | Data-structure definition/validation/traversal, mapping and serialisation toolk… |
 | oPOSSUM | [jgitr/opossum](https://github.com/jgitr/opossum) | pypi | name matches but only 1 shared terms (opossum) |  |
